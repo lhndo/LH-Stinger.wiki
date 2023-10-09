@@ -1,9 +1,9 @@
 ## Assembly Tips
-> **[Frame](url)**  
-> **[Z]()**   
-> **[Y]()**  
-> **[X]()**  
-> **[Toolhead]()**  
-> **[Ebox]()** 
+> **[Frame](Frame)**  
+> **[Z](Z)**   
+> **[Y](Y)**  
+> **[X](X)**  
+> **[Toolhead](Toolhead)**  
+> **[Ebox](Ebox)** 
 
 ## Build Log
