@@ -1,10 +1,10 @@
-### Assembly Tips
-> [Frame](url)  
-> [Z]()  
-> [Y]()  
-> [X]()  
-> [Toolhead]()  
-> [Ebox]()  
+## Assembly Tips
+> ### [Frame](url)  
+> ### [Z]()  
+> ### [Y]()  
+> ### [X]()  
+> ### [Toolhead]()  
+> ### [Ebox]()  
 
 
-### Build Log
+## Build Log
