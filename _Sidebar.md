@@ -3,7 +3,7 @@
 > **[Z]()**   
 > **[Y]()**  
 > **[X]()**  
-> **[Toolhead]**  
-> **[Ebox]()**  
+> **[Toolhead]()**  
+> [Ebox]() 
 
 ## Build Log
