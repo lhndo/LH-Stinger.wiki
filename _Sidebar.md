@@ -1,5 +1,5 @@
 ## Assembly Tips
-> ### **[Frame](url)**  
+> **[Frame](url)**  
 > **[Z]()**   
 > **[Y]()**  
 > **[X]()**  
