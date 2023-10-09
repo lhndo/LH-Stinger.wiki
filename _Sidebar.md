@@ -4,6 +4,6 @@
 > **[Y]()**  
 > **[X]()**  
 > **[Toolhead]()**  
-> [Ebox]() 
+> **[Ebox]()** 
 
 ## Build Log
