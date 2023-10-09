@@ -1,7 +1,9 @@
-# asd
-# asd2
-## asd
-## asd
-# asd4
-asdsadsa
-_dsdssds_
+### Assembly Tips
+> Frame  
+> Z  
+> Y  
+> X  
+> Toolhead  
+> Ebox  
+
+### Build Log
