@@ -1,11 +1,11 @@
 ## Assembly Tips
-> **[Frame](wiki/Frame)**  
-> **[Z](wiki/Z)**   
-> **[Y](wiki/Y)**  
-> **[X](wiki/X)**  
-> **[Toolhead](wiki/Toolhead)**  
-> **[Ebox](wiki/Ebox)** 
+> **[Frame](Frame)**  
+> **[Z](Z)**   
+> **[Y](Y)**  
+> **[X](X)**  
+> **[Toolhead](Toolhead)**  
+> **[Ebox](Ebox)** 
 
 ## Build Log
 
-> **[Posts](wiki/Build-Log)** 
+> **[Posts](Build-Log)** 
