@@ -1,5 +1,5 @@
 ## Assembly Tips
-> **[Frame](wiki/Frame)**  
+> **[Frame](https://github.com/lhndo/LH-Stinger/wiki/Frame)**  
 > **[Z](Z)**   
 > **[Y](Y)**  
 > **[X](X)**  
