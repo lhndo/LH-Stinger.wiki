@@ -1,3 +1,3 @@
 # Frame
 
-![frame drill guide](frame_drill_guide.png)
+![frame drill guide](images/frame_drill_guide.png)
