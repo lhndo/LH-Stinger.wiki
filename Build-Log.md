@@ -35,3 +35,9 @@
 ![](Images/Log/toolhead_a.jpg)
 ![](Images/Log/toolhead_b.jpg)
 ![](Images/Log/toolhead_c.jpg)
+
+### Frame - Z Drive
+
+![](Images/Log/z_a.png)
+![](Images/Log/z_b.png)
+![](Images/Log/z_c.png)
