@@ -17,14 +17,14 @@
 <!--te-->
 <br>
 
-### Printer CAD Design 
+### Printer Design 
 <p float="left">
   <img src="Images/Log/cad_frame_front.png" />
   <img src="Images/Log/cad_frame_back.png" /> 
 </p>
 <br>
 
-### Electronic Box CAD Design
+### Electronic Box Design
 <p float="left">
   <img src="Images/Log/cad_ebox_a.png" width="49%" />
   <img src="Images/Log/cad_ebox_c.png" width="49%"/> 
