@@ -1,5 +1,5 @@
 ## Assembly Tips
-> **[[Frame]]**  
+> **[[Frame|Assembly-Tips#Frame]]**  
 > **[[Z]]**   
 > **[[Y]]**  
 > **[[X]]**  
