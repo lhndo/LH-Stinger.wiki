@@ -1,4 +1,4 @@
-## Assembly Tips
+## [[Assembly Tips]]
 > **[[Frame|Assembly Tips#Frame]]**  
 > **[[Z]]**   
 > **[[Y]]**  
