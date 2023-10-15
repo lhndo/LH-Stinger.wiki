@@ -6,6 +6,4 @@
 > **[[Toolhead]]**  
 > **[[Ebox]]** 
 
-## Build Log
-
-> **[[Log]]** 
+## **[[Build Log]]** 
