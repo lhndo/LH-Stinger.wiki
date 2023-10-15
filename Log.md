@@ -1,9 +1,19 @@
 
-
+Printer Cad Design 
 <p float="left">
   <img src="Images/Log/cad_frame_front.png" />
-  <img src="Images/Log/cad_frame_front.png" /> 
-
+  <img src="Images/Log/cad_frame_back.png" /> 
 </p>
+
+Electronic Box Design
+<p float="left">
+  <img src="Images/Log/cad_ebox_a.png" />
+  <img src="Images/Log/cad_ebox_b.png" /> 
+</p>
+<p float="left">
+  <img src="Images/Log/cad_ebox_c.png" />
+  <img src="Images/Log/cad_ebox_d.png" /> 
+</p>
+
 
 ![](Images/Log/cad_frame_front.png)
