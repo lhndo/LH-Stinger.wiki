@@ -1,1 +1,1 @@
-.
+![](Images/Log/toolhead_a.png)
