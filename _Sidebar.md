@@ -1,11 +1,11 @@
 ## Assembly Tips
-> **[Frame](https://github.com/lhndo/LH-Stinger/wiki/Frame)**  
-> **[Z](Z)**   
-> **[Y](Y)**  
-> **[X](X)**  
-> **[Toolhead](Toolhead)**  
-> **[Ebox](Ebox)** 
+> **[[Frame]]**  
+> **[[Z]]**   
+> **[[Y]]**  
+> **[[X]]**  
+> **[[Toolhead]]**  
+> **[[Ebox]]** 
 
 ## Build Log
 
-> **[Posts]()** 
+> **[[Log]]** 
