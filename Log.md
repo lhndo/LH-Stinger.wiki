@@ -10,9 +10,6 @@
   <img src="Images/Log/cad_ebox_b.png" width="49%"/> 
 </p>
 <p float="left">
-  <img src="Images/Log/cad_ebox_c.png" />
-  <img src="Images/Log/cad_ebox_d.png" /> 
+  <img src="Images/Log/cad_ebox_c.png" width="49%" />
+  <img src="Images/Log/cad_ebox_d.png" width="49%" /> 
 </p>
-
-
-![](Images/Log/cad_frame_front.png)
