@@ -29,3 +29,9 @@
 ![](Images/Log/hotend_c.jpg)
 ![](Images/Log/hotend_d.jpg)
 ![](Images/Log/hotend_e.jpg)
+
+### Toolhead
+
+![](Images/Log/toolhead_a.jpg)
+![](Images/Log/toolhead_b.jpg)
+![](Images/Log/toolhead_c.jpg)
