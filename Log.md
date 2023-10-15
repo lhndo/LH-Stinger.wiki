@@ -20,3 +20,4 @@
 ![](Images/Log/ebox_c.png)
 ![](Images/Log/ebox_d.png)
 ![](Images/Log/ebox_e.png)
+![](Images/Log/ebox_wiring.png)
