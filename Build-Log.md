@@ -21,3 +21,11 @@
 ![](Images/Log/ebox_d.png)
 ![](Images/Log/ebox_e.png)
 ![](Images/Log/ebox_wiring.png)
+
+### Hotend
+
+![](Images/Log/hotend_a.jpg)
+![](Images/Log/hotend_b.jpg)
+![](Images/Log/hotend_c.jpg)
+![](Images/Log/hotend_d.jpg)
+![](Images/Log/hotend_e.jpg)
