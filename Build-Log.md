@@ -1,8 +1,8 @@
 ## Contents:
 <!--ts-->
 - [Contents:](#contents)
-  - [Printer CAD Design](#printer-cad-design)
-  - [Electronic Box CAD Design](#electronic-box-cad-design)
+  - [Printer Design](#printer-cad-design)
+  - [Electronic Box Design](#electronic-box-cad-design)
   - [Electronic Box Build](#electronic-box-build)
   - [Hotend](#hotend)
   - [Toolhead](#toolhead)
