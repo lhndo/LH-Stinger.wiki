@@ -93,6 +93,7 @@
 <br>
 
 ### Frame - Y
+![](Images/Log/press_washer.jpg)
 ![](Images/Log/yc_a.jpg)
 ![](Images/Log/yc_b.jpg)
 ![](Images/Log/yc_c.jpg)
