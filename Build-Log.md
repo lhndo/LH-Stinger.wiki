@@ -1,8 +1,8 @@
 ## Contents:
 <!--ts-->
 - [Contents:](#contents)
-  - [Printer Design](#printer-cad-design)
-  - [Electronic Box Design](#electronic-box-cad-design)
+  - [Printer Design](#printer-design)
+  - [Electronic Box Design](#electronic-box-design)
   - [Electronic Box Build](#electronic-box-build)
   - [Hotend](#hotend)
   - [Toolhead](#toolhead)
@@ -10,7 +10,7 @@
   - [Frame - X](#frame---x)
   - [Frame - Y](#frame---y)
   - [Y Carriage](#y-carriage)
-  - [Y Bed](#y-bed)
+  - [Bed](#bed)
   - [Wiring](#wiring)
   - [Drybox](#drybox)
  
@@ -121,7 +121,7 @@
 
 <br>
 
-### Y Bed
+### Bed
 ![](Images/Log/bed_a.jpg)
 ![](Images/Log/bed_b.jpg)
 ![](Images/Log/bed_c.jpg)
