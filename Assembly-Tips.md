@@ -20,7 +20,7 @@
 
 ### Assembly
 
-:grey_exclamation: **Please check the CAD and pre-insert the Square T-Nuts prior to closing the ends of the frame members.**
+:exclamation: **Please check the CAD and pre-insert the Square T-Nuts prior to closing the ends of the frame members.**
 
 <br>
 
@@ -32,7 +32,7 @@
 
 <br>
 
-- The printed parts have markings on them to help with alignment and installation. Please consult the CAD model for guidance.
+:exclamation: **The printed parts have markings on them to help with alignment and installation. Please consult the CAD model for guidance.**
 
 ![](Images/Guide/z_mount_mark.png)
 
@@ -41,7 +41,7 @@
 
 <br>
 
-:grey_exclamation: The printed parts have markings on them to help with alignment and installation. Please consult the CAD model for guidance.
+:exclamation: **The printed parts have markings on them to help with alignment and installation. Please consult the CAD model for guidance.**
 
 ![](Images/Guide/z_tension_mark.png)
   
@@ -67,13 +67,16 @@
 ![](Images/Log/yc_b.jpg)
 <br>
 
-- Leave a small gap for the pulley not to rub against the stepper motor, and tighten the grub screws.  
+- Insert the pulley onto the shaft
 
 
 ![](Images/Log/yc_c.jpg)
 <br>
+
+- Leave a small gap for the pulley not to rub against the stepper motor, and tighten the grub screws.  
+
 - Position the bearing on top of the assembly.  
-  The bearing might not stay in postion when inserting the assembly, If inserting the bearing first into the mount, make sure not to push it in all the way in.  
+  The bearing might not stay in postion when inserting the assembly. If inserting the bearing first into the mount, make sure not to push it in all the way in.  
   By pressing the stepper in the mount, the shaft and the pulley should set the bearing into the final position into the plastic mount.  
 
 
