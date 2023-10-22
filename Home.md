@@ -1,6 +1,6 @@
 Welcome to the LH-Stinger wiki!
 
-Please check the sidebar on the right for [[Assembly Tips]] or the [[Build Log]] for the first prototype.
+Please check the sidebar on the right for [[Assembly Guide]] or the [[Build Log]] for the first prototype.
 
 <br>
 
