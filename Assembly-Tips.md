@@ -1,16 +1,16 @@
 ## Contents:
 <!--ts-->
-- [Frame](#frame)
+- **[Frame](#frame)**
     - [Drill and Tap Guide](#drill-and-tap-guide)
     - [Assembly](#assembly)
-- [Z](#z)
+- **[Z](#z)**
     - [Z Mount Assembly](#z-mount-assembly)
     - [Z Tensioners](#z-tensioners)
-- [Y](#y)
+- **[Y](#y)**
     - [Stepper motor and pulley preparation](#stepper-motor-and-pulley-preparation)
     - [Y Belt Installation and Tensioning](#y-belt-installation-and-tensioning)
-- [X](#x)
-- [Cable Routing](#cable-routing)
+- **[X](#x)**
+- **[Cable Routing](#cable-routing)**
 <!--te-->
 # Frame
 
