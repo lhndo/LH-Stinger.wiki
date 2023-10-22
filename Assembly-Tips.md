@@ -114,7 +114,7 @@
 
 <br>
 
-- Pull the belt tight and hold it with one finger on ribbed part. The belt needs to be slightly pre-tentioned. 
+- Pull the belt tight and hold it with one finger on ribbed part. The belt needs to be pre-tensioned. 
 
 ![](Images/Log/c_g.jpg)
 
