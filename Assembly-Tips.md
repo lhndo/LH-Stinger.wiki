@@ -1,7 +1,6 @@
 ## Contents:
 <!--ts-->
 - [Frame](#frame)
-    - [Drill and Tap Guide](#drill-and-tap-guide)
 - [Z](#z)
 - [Y](#y)
 - [X](#x)
