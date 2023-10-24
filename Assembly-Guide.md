@@ -8,6 +8,7 @@
     - [Z Tensioners](#z-tensioners)
 - **[Y](#y)**
     - [Stepper motor and pulley preparation](#stepper-motor-and-pulley-preparation)
+    - [Carriage](#carriage)
     - [Y Belt Installation and Tensioning](#y-belt-installation-and-tensioning)
 - **[X](#x)**
 - **[Cable Routing](#cable-routing)**
@@ -114,7 +115,7 @@ Prepare the pulley press and insert a washer, not bigger than the pulley outer r
 
 <br>
 
-:exclamation: Cutting, drilling or sanding carbon fiber has to be done in a well ventilated space and wearing a respirator mask. Wetting the surface helps to minimise the airborn particles. Please research the safety recommendations regarding processing carbon fiber. 
+:exclamation: Cutting, drilling, or sanding carbon fiber has to be done in a well ventilated space and wearing a respirator mask. Wetting the surface helps to minimise the airborn particles. Please research the safety recommendations regarding processing carbon fiber composites. 
 
 - Cut the extra pieces by using a small handsaw, Dremel or Jigsaw.
 - Sand the places where the cuts were made.  
