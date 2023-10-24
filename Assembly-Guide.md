@@ -24,6 +24,12 @@
 
 <br>
 
+- Use the printed inserts to hold the square T-nuts into position. You can move the inserts using a hex key inserted into the circular hole.  
+
+![](/Images/Guide/nut_clamp.jpg)
+
+<br>
+
 # Z
 
 <br>
@@ -53,15 +59,24 @@
 ### Stepper motor and pulley preparation  
 <br>
 
-:grey_exclamation: Prepare the pulley press and insert a washer, not bigger than the pulley outer ring's inner diameter, to block the screw.  
+:grey_exclamation: Note: The removal of the pulley's outer ring is optional.  
+  This is done to maximise the contact area between the shaft and the supporting bearing. This way the bearing can sit flush with the pulley.
+
+  :grey_exclamation: If you skip this step, then make sure that you insert the bearing first, flush into the mount, and leave a small gap between the pulley and the bearing. 
+
+  ![](Images/Guide/y_shaft.png)
+
+Prepare the pulley press and insert a washer, not bigger than the pulley outer ring's inner diameter, to block the screw.  
   
 ![](Images/Log/press_washer.jpg)
+
+
 ![](Images/Log/yc_a.jpg)
 
 <br>
 
 - Remove the outer ring.  
-    Due to the shortness of the shaft, we need to use any space available to maximise the contact area between the shaft and the supporting bearing. This way the bearing can sit flush with the pulley. 
+  
   
 
 ![](Images/Log/yc_b.jpg)
@@ -91,6 +106,35 @@
 
 ![](Images/Log/yc_e.jpg)
 
+
+<br>
+
+
+### Carriage
+
+<br>
+
+:exclamation: Cutting, drilling or sanding carbon fiber has to be done in a well ventilated space and wearing a respirator mask. Wetting the surface helps to minimise the airborn particles. Please research the safety recommendations regarding processing carbon fiber. 
+
+- Cut the extra pieces by using a small handsaw, Dremel or Jigsaw.
+- Sand the places where the cuts were made.  
+
+![](Images/Log/c_a.jpg)
+
+- Put the plates together and trace the outlines where the plates overlap using a visible pen.
+- Sand the overlapping areas that will make contact together.
+- Clean the surfaces very well using Isopropyl Alcohol.
+- Prepare a couple of screws, washers, clamps and Vaseline 
+- Add a thin layer of epoxy to one of the sanded areas. 
+- Position the pieces together precisely and clamp them.
+- Add Vaseline to the screws as an epoxy release agent, and secure the plates together, while double checking for alignment
+- Leave to cure according to the instructions.
+
+![](Images/Log/c_b.jpg) 
+
+<br>
+
+![](Images/Log/c_c.jpg) 
 
 <br>
 
