@@ -144,7 +144,7 @@ Prepare the pulley press and insert a washer, not bigger than the pulley outer r
 
 <br>
 
-- Attaching a screw to the hex nuts helps positioning them inside the tensioner (right). Some force, or heat might be needed.
+- Attach a screw to the hex nut and push it inside the tensioner (right). Some force, or heat might be needed.
 - Glue the hex nuts into the sockets of the belt clamp (left) to prevent them from falling during installation.   
 
 ![](Images/Guide/tensioners.JPEG)
