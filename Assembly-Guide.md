@@ -60,7 +60,7 @@
 ### Stepper motor and pulley preparation  
 <br>
 
-:grey_exclamation: Note: The removal of the pulley's outer ring is optional.  
+:exclamation: Note: The removal of the pulley's outer ring is optional.  
   This is done to maximise the contact area between the shaft and the supporting bearing. This way the bearing can sit flush with the pulley.
 
   :grey_exclamation: If you skip this step, then make sure that you insert the bearing first, flush into the mount, and leave a small gap between the pulley and the bearing. 
