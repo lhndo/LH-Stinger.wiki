@@ -144,7 +144,14 @@ Prepare the pulley press and insert a washer, not bigger than the pulley outer r
 
 <br>
 
-- For ease of instalation, insert a piece of tape though the carriage hole and attach it to the belt. Make sure that you attach a strip of tape on the underside of the belt as well.  
+- Attaching a screw to the hex nuts helps positioning them inside the tensioner (right). Some force, or heat might be needed.
+- Glue the hex nuts into the sockets of the belt clamp (left) to prevent them from falling during installation.   
+
+![](Images/Guide/tensioners.JPEG)
+
+<br>
+
+- For ease of installation, insert a piece of tape though the carriage hole and attach it to the belt. Make sure that you attach a strip of tape on the underside of the belt as well.  
   Pull the belt though.
 
 ![](Images/Log/c_e.jpg)
