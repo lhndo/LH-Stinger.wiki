@@ -88,6 +88,9 @@
 
 ![](Images/Log/yc_e.jpg)
 
+<br>
+
+*Note: An optional pulley mod is available here: [[Y-Pulley-Mod]]*
 
 <br>
 
