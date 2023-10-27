@@ -66,7 +66,9 @@
 ![](Images/Guide/y_mount_screw.png)
 
 <br>
+
 **Pulleys**  
+
 - Insert the bearing into the mount first.  
 - Attach the pulley to the shaft and leave some gap not to rub with the stepper motor's face.  
 - Insert the stepper with the pulley attached into the mount and bearing.  
