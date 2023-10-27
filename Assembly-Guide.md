@@ -73,7 +73,7 @@
 - Attach the pulley to the shaft and leave some gap not to rub with the stepper motor's face.  
 - Insert the stepper with the pulley attached into the mount and bearing.  
 
-❗ Note: For the front Y pulley I recommend attaching the grub screws on the smooth side of the shaft. This will be used to sync the steppers
+❗ Note: For the front Y pulley, I recommend attaching the grub screws on the smooth side of the shaft. This will be used to sync the AWD steppers.
 
 
 ![](Images/Guide/y_shaft.png)
