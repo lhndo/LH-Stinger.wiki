@@ -60,9 +60,21 @@
 ### Stepper motor and pulley preparation  
 <br>
 
-- Make sure that you insert the bearing first, flush into the mount, and leave a small gap between the pulley, bearing and the stepper face plate. 
+**Mount**  
+- Make sure to insert that small screw that attaches the stepper beforehand. This is tightened onto the stepper though the side access hole.  
 
-  ![](Images/Guide/y_shaft.png)
+![](Images/Guide/y_mount_screw.png)
+
+<br>
+**Pulleys**  
+- Insert the bearing into the mount first.  
+- Attach the pulley to the shaft and leave some gap not to rub with the stepper motor's face.  
+- Insert the stepper with the pulley attached into the mount and bearing.  
+
+❗ Note: For the front Y pulley I recommend attaching the grub screws on the smooth side of the shaft. This will be used to sync the steppers
+
+
+![](Images/Guide/y_shaft.png)
 
 
 <br>
