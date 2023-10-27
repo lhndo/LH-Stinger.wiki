@@ -35,7 +35,11 @@ Prepare the pulley press and insert a washer, not bigger than the pulley outer r
   The bearing might not stay in postion when inserting the assembly. If inserting the bearing first into the mount, make sure not to push it in all the way in.  
   By pressing the stepper in the mount, the shaft and the pulley should set the bearing into the final position into the plastic mount.  
 
+<br>
 
-![](Images/Log/yc_d.jpg)
+- For extra clearance you can remove both rings and file 1mm of material from both sides.
+- :exclamation Note: This is needed only for the front Y pulley which will be used to sync the steppers. 
+
+![](Images/Guide/pulley_file.jpg)
 
 <br>
