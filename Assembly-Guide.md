@@ -82,7 +82,7 @@
 <br>
 
 - If the bearing is too loose into the mount, you can attach a piece of tape to decrease the tolerance.  
-  The same can be done on the stepper motor inner face plate to change the alignment if necesarry. 
+  The same can be done on the stepper motor inner face plate to change the alignment if necessary. 
 
 <br>
 
