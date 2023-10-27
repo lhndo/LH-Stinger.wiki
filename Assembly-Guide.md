@@ -11,6 +11,7 @@
     - [Carriage](#carriage)
     - [Y Belt Installation and Tensioning](#y-belt-installation-and-tensioning)
 - **[X](#x)**
+- **[Belt Tension](#Belt-Tension)**
 - **[Cable Routing](#cable-routing)**
 <!--te-->
 # Frame
@@ -187,6 +188,16 @@
 <br>
 
 # X
+
+<br>
+
+# Belt Tension
+
+- The recommended belt tensions are the following:  
+
+**X - 106hz**  
+**Y - 110hz**  
+**Z - 85hz**   
 
 <br>
 
