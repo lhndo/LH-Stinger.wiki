@@ -11,7 +11,9 @@
     - [Carriage](#carriage)
     - [Y Belt Installation and Tensioning](#y-belt-installation-and-tensioning)
 - **[X](#x)**
+     - [X Belt Installation](#x-belt-installation)
 - **[Belt Tension](#Belt-Tension)**
+- **[Endstops](#endstops)**
 - **[Cable Routing](#cable-routing)**
 <!--te-->
 # Frame
@@ -57,6 +59,13 @@
 <br>
 
 # Y
+
+
+### Feet assembly
+<br>
+
+
+![](Images/Guide/feet.JPEG)  
 
 ### Stepper motor and pulley preparation  
 <br>
@@ -189,6 +198,12 @@
 
 # X
 
+### X Belt Installation
+
+<br>
+
+![](Images/Guide/x_belt.png)
+
 <br>
 
 # Belt Tension
@@ -197,7 +212,24 @@
 
 **X - 106hz**  
 **Y - 110hz**  
-**Z - 85hz**   
+**Z - 90hz**   
+
+<br>
+
+# Endstops
+
+**Microswitch installation:**
+
+- Test that the microswitch fits into the mount. There are usually backside holes in the mounts to push it back out.
+- Insert two cables though the mount channels (I did it though the cable exit towards the microswitch socket)
+- Solder the outside pins of the microswitch to the cable
+- Insert the microswitch into the mount and attach the M2 screws (if the mount has holes and your microswitch holes are 2mm diameter)
+- Zip tie the cable tot the mount
+- Leave 10cm of cable in the back and crimp a two pin female Molex micro-fit  
+
+<br>
+
+![](Images/Log/w_a.jpg)
 
 <br>
 
