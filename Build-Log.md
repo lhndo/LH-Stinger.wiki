@@ -59,7 +59,7 @@
 ![](Images/Log/hotend_e.jpg)
 <br>
 
-### Toolhead
+### Toolhead  
 
 ![](Images/Log/toolhead_print.jpg)
 ![](Images/Log/toolhead_b.jpg)
