@@ -10,8 +10,10 @@
     - [Stepper motor and pulley preparation](#stepper-motor-and-pulley-preparation)
     - [Carriage](#carriage)
     - [Y Belt Installation and Tensioning](#y-belt-installation-and-tensioning)
+    - [Bed](#bed)
 - **[X](#x)**
      - [X Belt Installation](#x-belt-installation)
+     - 
 - **[Belt Tension](#Belt-Tension)**
 - **[Endstops](#endstops)**
 - **[Cable Routing](#cable-routing)**
@@ -114,7 +116,15 @@
 - Cut the extra pieces using a small handsaw, Dremel or Jigsaw.
 - Sand the places where the cuts were made.  
 
-![](Images/Log/c_a.jpg)
+![](Images/Log/c_a.jpg)  
+
+<br>
+
+- Use a file and sandpaper to round the holes in which the belt loops around, to avoid the possibility of the belt being cut by the sharp edge.
+  
+![](Images/Guide/filec.png)  
+
+<br>
 
 - Put the plates together and trace the outlines where the plates overlap using a visible pen.
 - Sand the overlapping areas that will make contact together.
@@ -130,6 +140,12 @@
 <br>
 
 ![](Images/Log/c_c.jpg) 
+
+<br>
+
+- Sand flat the mating side the Y cart mounts.
+  
+![](Images/Guide/sady.png)
 
 <br>
 
@@ -193,6 +209,21 @@
 
 ![](Images/Log/c_k.jpg)
 ![](Images/Log/c_l.jpg)
+
+<br>
+
+
+### Bed 
+
+:exclamation: **Double check if there is enought clearance between the bed and the heater. Insert spacers or washers to increase the distance to a safe margin where there is no change of the heater rubbing with the screws. 
+If the screws come into contact with the bed heater, they will rub the polyimide layer, cause a short and start a fire!  **
+
+![](Images/Guide/bedclearance.png)  
+
+<br>
+
+**For heater installation instructions check the [[Bed Heater]] guide.**
+
 
 <br>
 

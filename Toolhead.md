@@ -22,6 +22,12 @@
 
 ![](/Images/Guide/thins.png)  
 
+
+- Sand flat the mating area of the tensioner block
+  
+![](/Images/Guide/sandx.png)  
+
+
 - If you have difficulties inserting the belt loop on the left side of the belt tensioner, then try wetting the belt, or dipping it in soapy water to decrease the friction.
   
 ![](/Images/Guide/x_belt.png)  
