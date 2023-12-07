@@ -13,7 +13,6 @@
     - [Bed](#bed)
 - **[X](#x)**
      - [X Belt Installation](#x-belt-installation)
-     - 
 - **[Belt Tension](#Belt-Tension)**
 - **[Endstops](#endstops)**
 - **[Cable Routing](#cable-routing)**
@@ -215,14 +214,14 @@
 
 ### Bed 
 
-:exclamation: **Double check if there is enought clearance between the bed and the heater. Insert spacers or washers to increase the distance to a safe margin where there is no change of the heater rubbing with the screws. 
-If the screws come into contact with the bed heater, they will rub the polyimide layer, cause a short and start a fire!  **
+:exclamation: **Double check if there is enough clearance between the bed and the heater. Insert spacers or washers to increase the distance to a safe margin where there is no change of the heater rubbing with the screws. 
+If the screws come into contact with the bed heater, they will rub the polyimide layer, cause a short and start a fire!**  
 
 ![](Images/Guide/bedclearance.png)  
 
 <br>
 
-**For heater installation instructions check the [[Bed Heater]] guide.**
+**For the bed heater installation instructions please check the [[Bed Heater]] guide.**
 
 
 <br>
