@@ -12,6 +12,7 @@
     - [Y Belt Installation and Tensioning](#y-belt-installation-and-tensioning)
     - [Bed](#bed)
 - **[X](#x)**
+     - [X Mounts](#x-mounts)
      - [X Belt Installation](#x-belt-installation)
 - **[Belt Tension](#Belt-Tension)**
 - **[Endstops](#endstops)**
@@ -287,8 +288,16 @@ The X Gantry requires a series of special steps to ensure a proper installation.
 **Y - 110hz**  
 **Z - 90hz**   
 
+
+
 - To measure the belt frequency you can use the [Prusa Belt Tool](https://belt.connect.prusa3d.com/) on your phone.
 - Or you find a musical tuner app that displays frequency e.g Pano Tuner ([iOS](https://apps.apple.com/us/app/pano-tuner-lite/id449780743)/[Android](https://play.google.com/store/apps/details?id=com.soundlim.panotuner&hl=en&gl=US))
+
+  <br>
+- To calculate your own belt tension requirments you can use the following calculator: 
+  https://docs.google.com/spreadsheets/d/1mgBJEO6Ef19EgX-LgE-lGDI9BayG98oX33mT0myVEUg/edit?usp=drive_link
+
+
 
 <br>
 
