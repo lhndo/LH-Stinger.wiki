@@ -1,3 +1,15 @@
 ## Octopus Pro Wiring
 
 ![octopus wiring](Images/ebox_wiring.png)
+
+## Assembly
+
+- The following part groups have to be glued together with CA glue.
+
+![ebox glue](Images/Guide/eboxglue.png)
+
+<br>
+
+- The hinges are connected using a filament segment as a pin
+  
+![ebox glue](Images/Guide/eboxhinge.png)
