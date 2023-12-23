@@ -280,6 +280,10 @@ The X Gantry requires a series of special steps to ensure a proper installation.
 
 <br>
 
+**For more information please consult the [[Toolhead]] guide.**
+
+<br>
+
 # Belt Tension
 
 - The recommended belt tensions are the following:  
