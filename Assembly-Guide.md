@@ -201,7 +201,7 @@
 
 - Now you can start tensioning the belt.
 - Alternate the screws little by little making sure the block stays aligned and both screws hold the same amount of force.
-- Please consult the **[Belt Tension](#Belt-Tension)** section for tensioning information.
+- Please consult the **[Belt Tension](#Belt-Tension)** section for additional information.
 
 ![](Images/Log/c_j.jpg)
 
