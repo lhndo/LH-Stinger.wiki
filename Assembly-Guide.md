@@ -13,6 +13,7 @@
     - [Bed](#bed)
 - **[X](#x)**
      - [X Mounts](#x-mounts)
+     - [X Gantry](#x-gantry)
      - [X Belt Installation](#x-belt-installation)
 - **[Belt Tension](#Belt-Tension)**
 - **[Endstops](#endstops)**
