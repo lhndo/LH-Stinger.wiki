@@ -249,12 +249,14 @@ If the screws come into contact with the bed heater, they will rub the polyimide
 
 <br>
   
+- Make sure to leave a gap in the following places. This is so it permites movement during the Z tilt procedure.  
 
 ![](Images/Guide/xgap.png)  
 
 <br>
 
-The X Gantry requires a series of special steps to ensure a proper installation.
+**The X Gantry requires a series of special steps to ensure a proper installation.  
+Please read them carefully. **
 
 * Preload the extrusion with two 2020 M5 square nuts on each side.
 * Insert the X extrusion into the mounts.
