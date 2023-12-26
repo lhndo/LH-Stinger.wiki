@@ -201,6 +201,7 @@
 
 - Now you can start tensioning the belt.
 - Alternate the screws little by little making sure the block stays aligned and both screws hold the same amount of force.
+- Please consult the **[Belt Tension](#Belt-Tension)** section for tensioning information.
 
 ![](Images/Log/c_j.jpg)
 
@@ -300,13 +301,21 @@ If the screws come into contact with the bed heater, they will rub the polyimide
 
 - The recommended belt tensions are the following:  
 
-**X - 106hz**  
-**Y - 110hz**  
-**Z - 90hz**   
+**X - 106hz**  (Carriage all the way to the left)  
+**Y - 110hz**  (Carriage all the way to the back)  
+**Z - 90hz**   (Pluck the rear belt segment)  
 
+<br>
 
+**Y Axis Tensioning**
+- Move the carriage all the way to the back.  
+- Loosen up the front motor pulley grub screws.  
+- Insert the tensioning aid tool.  
+- Adjust the screws while verifying the belt frequency.  
 
-- To measure the belt frequency you can use the [Prusa Belt Tool](https://belt.connect.prusa3d.com/) on your phone.
+<br>
+
+- To measure the belt frequency you can use the [Prusa Belt Tool](https://belt.connect.prusa3d.com/) on your phone.  
 - Or you find a musical tuner app that displays frequency e.g Pano Tuner ([iOS](https://apps.apple.com/us/app/pano-tuner-lite/id449780743)/[Android](https://play.google.com/store/apps/details?id=com.soundlim.panotuner&hl=en&gl=US))
 
   <br>
