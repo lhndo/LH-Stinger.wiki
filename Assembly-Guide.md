@@ -256,7 +256,7 @@ If the screws come into contact with the bed heater, they will rub the polyimide
 
 <br>
 
-**The X Gantry requires a series of special steps to ensure a proper installation.**   
+**The X Gantry requires a series of special steps to ensure a proper installation.**  
 **Please read them carefully.**  
 
 * Preload the extrusion with two 2020 M5 square nuts on each side.
