@@ -247,6 +247,13 @@ If the screws come into contact with the bed heater, they will rub the polyimide
 
 ### X Gantry
 
+<br>
+  
+
+![](Images/Guide/xgap.png)  
+
+<br>
+
 The X Gantry requires a series of special steps to ensure a proper installation.
 
 * Preload the extrusion with two 2020 M5 square nuts on each side.
@@ -257,7 +264,7 @@ The X Gantry requires a series of special steps to ensure a proper installation.
 * Attach the endstop mount. Leave a small gap on the left side to account for the extrusion tilt motion. 
 * Run a Home and Z tilt procedure in klipper
 * After the Z tilt has been set, and the gantry is aligned to the bed, start tightening the screws
-* The front 1,2 screws require a medium-low torque, while the rear ones, 3, 4, require a low torque. This is to ensure that the gantry can tilt freely without putting a lot of stress on the mounts.
+* :Exclamation The front 1,2 screws require a **medium-low torque**, while the rear ones, 3, 4, require a **low torque**. This is to ensure that the gantry can tilt freely without putting a lot of stress on the mounts.
 * Ensure that the screws sit on washers, and then tighten them in the following order: 1,4,2,3
 * From time to time check the torque of the screws. It is possible that they will tigthen themselves due to the gantry tilt motion.   
 
@@ -267,6 +274,8 @@ The X Gantry requires a series of special steps to ensure a proper installation.
   
 
 ![](Images/Guide/x_gantry.png)
+
+
 
 <br>
 

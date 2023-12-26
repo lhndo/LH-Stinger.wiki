@@ -44,7 +44,11 @@
 
 ![](Images/Guide/xclamp.png)
 
+<br>
 
+- The QuickDraw Probe wire is inserted though the following holes and secured with a zip cable tie.
+  
+![](Images/Guide/qdwire.png) 
 
 <br>
 
