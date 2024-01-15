@@ -95,7 +95,7 @@ Spending too much time heating up the pads might damage the PI sheet and adhesiv
 
 <br><br>
 
-- Heat up the wire until the solder start melting. 
+- Heat up the wire separately until the solder starts melting. 
 - Start heating up the pad. 
 - When the solder starts becoming liquid, alternated between heating up the wire and the pad.
 - Insert the wire into the solder pool, apply heat for two seconds and keep holding until the solder cools down and solidifies. 
