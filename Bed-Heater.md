@@ -49,7 +49,7 @@ https://www.youtube.com/watch?v=eeDYUymM3XI
 - Tin the power cable and fill the XT60 connector with solder.
 
 
-|![](Images/heater/1.png )
+|![](Images/Heater/1.png )
 |-
 
 <br><br>
@@ -58,22 +58,22 @@ https://www.youtube.com/watch?v=eeDYUymM3XI
 - Insert the wire into the solder terminal, and keep applying heat for two seconds.
 - The temperature in the connector is very high, so let it cool for a while before continuing with the other side.
 
-|![](Images/heater/2.png )
+|![](Images/Heater/2.png )
 |-
 
 <br><br>
 
 - Heat up and secure the heat shrink.   
 
-|![](Images/heater/3.png )
+|![](Images/Heater/3.png )
 |-
-|![](Images/heater/4.png )
+|![](Images/Heater/4.png )
 
 <br><br>
 
 - Clean the pads with isopropyl alcohol.
 
-|![](Images/heater/5.png )
+|![](Images/Heater/5.png )
 |-
 
 
@@ -81,7 +81,7 @@ https://www.youtube.com/watch?v=eeDYUymM3XI
 
 - Add flux to the pads.
 
-|![](Images/heater/6.png )
+|![](Images/Heater/6.png )
 |-
 
 
@@ -91,7 +91,7 @@ https://www.youtube.com/watch?v=eeDYUymM3XI
 Speding too much time heating up the pads might damage the PI sheet and adhesive.
 - Let the surfaces cool down to room temperature.
 
-|![](Images/heater/7.png )
+|![](Images/Heater/7.png )
 |-
 
 
@@ -106,7 +106,7 @@ Speding too much time heating up the pads might damage the PI sheet and adhesive
 - Clean up the surfaces with isopropyl alcohol.
 
 
-|![](Images/heater/8.png )
+|![](Images/Heater/8.png )
 |-
 
 
@@ -114,7 +114,7 @@ Speding too much time heating up the pads might damage the PI sheet and adhesive
 
 - Clean the surfaces and apply a layer or two of Kapton tape.
 
-|![](Images/heater/9.png )
+|![](Images/Heater/9.png )
 |-
 
 
@@ -123,7 +123,7 @@ Speding too much time heating up the pads might damage the PI sheet and adhesive
 - Verify the continuity of the circuit by testing the end of the cable with a multimiter.
 - Now the heater is ready to be glued onto the carbon fiber bed.
 
-|![](Images/heater/10.png )
+|![](Images/Heater/10.png )
 |-
 
 
@@ -136,7 +136,7 @@ Speding too much time heating up the pads might damage the PI sheet and adhesive
  https://github.com/lhndo/LH-Stinger/blob/main/STL/Other/Bed%20Heater%20Alignment%20Jig.stl
 - Place the CF bed with the screw holes into the alignment pins (1). The top side of the bed should face downwards.
 
-|![](Images/heater/11.png )
+|![](Images/Heater/11.png )
 |-
 
 
@@ -146,7 +146,7 @@ Speding too much time heating up the pads might damage the PI sheet and adhesive
 - Start by peeling off a bit of the adhesive from the edge opposite of the one with the wire pads and insert it into this gap.
 - The alignment lines (2) should help you mount the heater precisely.
 
-|![](Images/heater/12.png )
+|![](Images/Heater/12.png )
 |-
 
 
@@ -157,7 +157,7 @@ Speding too much time heating up the pads might damage the PI sheet and adhesive
   https://www.youtube.com/shorts/Hy14AWyfAY4
 
 
-![](Images/heater/13.png )
+![](Images/Heater/13.png )
 
 
 <br><br>
@@ -173,7 +173,7 @@ Speding too much time heating up the pads might damage the PI sheet and adhesive
 - Add a blob of thermal paste onto the carbon fiber through the round opening.
 - Insert the glass bead thermistor into the thermal paste.
 
-|![](Images/heater/14.png )
+|![](Images/Heater/14.png )
 |-
 
 <br><br>
@@ -182,7 +182,7 @@ Speding too much time heating up the pads might damage the PI sheet and adhesive
 - Cover the area with Kapton tape to secure the thermal paste and thermistor.
 
 
-|![](Images/heater/15.png )
+|![](Images/Heater/15.png )
 |-
 
 <br><br>
@@ -190,7 +190,7 @@ Speding too much time heating up the pads might damage the PI sheet and adhesive
 
 - Secure the cable with Kapton tape towards the location of the cable strain relief
 
-|![](Images/heater/16.png )
+|![](Images/Heater/16.png )
 |-
 
 <br><br>
