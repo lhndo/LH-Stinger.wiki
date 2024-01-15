@@ -52,7 +52,7 @@ _This guide covers the steps required for soldering and installing the PI flex P
 
 <br><br>
 
-- Heat up the pool of solder inside the connector and the wire. Alternate between eachother.    
+- Heat up the pool of solder inside the connector and the wire. Alternate between each other.    
 - Insert the wire into the solder terminal, and keep applying heat for two seconds.
 - The temperature in the connector is very high, so let it cool for a while before continuing with the other side.
 
@@ -86,7 +86,7 @@ _This guide covers the steps required for soldering and installing the PI flex P
 <br><br>
 
 - Heat up the pads and then apply solder until a pool is created.  
-Speding too much time heating up the pads might damage the PI sheet and adhesive.
+Spending too much time heating up the pads might damage the PI sheet and adhesive.
 - Let the surfaces cool down to room temperature.
 
 |![](Images/Heater/7.png )
@@ -118,7 +118,7 @@ Speding too much time heating up the pads might damage the PI sheet and adhesive
 
 <br><br>
 
-- Verify the continuity of the circuit by testing the end of the cable with a multimiter.
+- Verify the continuity of the circuit by testing the end of the cable with a multimeter.
 - Now the heater is ready to be glued onto the carbon fiber bed.
 
 |![](Images/Heater/10.png )
@@ -130,7 +130,7 @@ Speding too much time heating up the pads might damage the PI sheet and adhesive
 <br><br>
 
 - Clean up the CF bed surface with isopropyl alcohol and make sure not to touch it with bare fingers.
-- Use the Bed Heater Alignmenet Jig for mounting the heater.  
+- Use the Bed Heater Alignment Jig for mounting the heater.  
  https://github.com/lhndo/LH-Stinger/blob/main/STL/Other/Bed%20Heater%20Alignment%20Jig.stl
 - Place the CF bed with the screw holes into the alignment pins (1). The top side of the bed should face downwards.
 
@@ -196,10 +196,10 @@ Speding too much time heating up the pads might damage the PI sheet and adhesive
 # Adhesive Curing
 
 >[!CAUTION]
->- Ensure that there is no conductivity between the heater wires and the carbon fiber plate. Test with a multimiter! 
+>- Ensure that there is no conductivity between the heater wires and the carbon fiber plate. Test with a multimeter! 
 >- Carbon Fiber has high electrical conductivity. Any damage to the PCB can cause a short circuit and potentially start a fire.
->- When mounting the bed onto the carriage, ensure that no other components like screws are close to rubbing or touching any parts ofthe PCB.   
-If you find that the gap is not sufficent for safe operations, add some washers/spacers to increase the distance between the bed and the carriage.
+>- When mounting the bed onto the carriage, ensure that no other components like screws are close to rubbing or touching any parts of the PCB.   
+If you find that the gap is not sufficient for safe operations, add some washers/spacers to increase the distance between the bed and the carriage.
 >- Do not leave the heater unattended and have a smoke detector in the vicinity of the printer.
 
 <br>
@@ -215,13 +215,13 @@ The following procedure is described by [Róbert Lőrincz](https://www.orbiterpr
 <br>
 
 >[!CAUTION]
->**Piercing the heater to remove air bubbles is absolutely not recommended! The traces are very close to eachother and there is a very high chances of shorting the traces against the carbon fiber surface!**
+>**Piercing the heater to remove air bubbles is absolutely not recommended! The traces are very close to each other and there is a very high chances of shorting the traces against the carbon fiber surface!**
 
 <br>
 
 - Set temperature to ~40°C degrees and leave it at 40°C for about 2 hours.
 - Increase temperature to 60°C, let it for about 2 hours.
 - Increase temperature to 80 degrees, let it for about 2 hours.
-- You’re done, let It cool down and perform PID tunning.
+- You’re done, let It cool down and perform PID tuning.
 
 <br>
