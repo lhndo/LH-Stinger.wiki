@@ -1,6 +1,17 @@
 # Bed Heater
 **LH Stinger PI Bed heater Installation**  
 
+
+## Contents:
+<!--ts-->
+- [Contents:](#contents)
+  - [General Tips](#General-Tips)
+  - [Soldering](#Soldering)
+  - [Mounting](#Mounting)
+  - [Thermistor](#Thermistor)
+  - [Adhesive Curing](#Adhesive-Curing)
+
+
 <br>
 
 <center>
@@ -12,7 +23,7 @@
 _This guide covers the steps required for soldering and installing the PI flex PCB heater._  
 <br> 
 
-
+#### General Tips
 
 >[!WARNING]
 >> This is a DIY (Do-It-Yourself) project. By participating, you acknowledge and assume the associated risks. Please adhere to the following safety guidelines:
@@ -23,8 +34,8 @@ _This guide covers the steps required for soldering and installing the PI flex P
 >> 5. **Liability:** The author of this guide, and other affiliates, are not responsible for any damage caused by the items and instructions listed here.
 
 <br>
+<br>
 
-#### General Tips
 - Use an appropriate soldering iron capable of delivering and sustaining 400C.
 - The process should be done as quickly as possible, exposing the components to heat for the shortest duration possible.  
 - If something doesn't work out. Let things cool down, evaluate your approach and try again.
