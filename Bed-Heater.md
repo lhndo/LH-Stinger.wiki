@@ -42,8 +42,6 @@ _This guide covers the steps required for soldering and installing the PI flex P
     
 # Soldering
 
-https://www.youtube.com/watch?v=eeDYUymM3XI
-
 - Insert the heat shrink tubes. 
 - Clean and apply flux to the surfaces.  
 - Tin the power cable and fill the XT60 connector with solder.
