@@ -217,8 +217,9 @@
 
 ### Bed 
 
-:exclamation: **Double check if there is enough clearance between the bed and the heater. Insert spacers or washers to increase the distance to a safe margin where there is no change of the heater rubbing with the screws. 
-If the screws come into contact with the bed heater, they will rub the polyimide layer, cause a short and start a fire!**  
+>[!CAUTION]
+> :exclamation: **Double check if there is enough clearance between the bed and the heater. Insert spacers or washers to increase the distance to a safe margin where there is no change of the heater rubbing with the screws.  
+>If the screws come into contact with the bed heater, they will rub the polyimide layer, cause a short and start a fire!**  
 
 ![](Images/Guide/bedclearance.png)  
 
