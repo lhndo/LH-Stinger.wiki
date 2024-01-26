@@ -92,5 +92,6 @@
 - Or you find a musical tuner app that displays frequency e.g Pano Tuner ([iOS](https://apps.apple.com/us/app/pano-tuner-lite/id449780743)/[Android](https://play.google.com/store/apps/details?id=com.soundlim.panotuner&hl=en&gl=US))
 
   <br>
-- To calculate your own belt tension requirments you can use the following calculator: 
-  https://docs.google.com/spreadsheets/d/1mgBJEO6Ef19EgX-LgE-lGDI9BayG98oX33mT0myVEUg/edit?usp=drive_link
+➡️ To check the latest recommandations or to calculate your own belt tension requirments you can use the following link: [LHS Belt Tension Calculator](https://docs.google.com/spreadsheets/d/1mgBJEO6Ef19EgX-LgE-lGDI9BayG98oX33mT0myVEUg/edit?usp=drive_link)  
+
+  <br>
