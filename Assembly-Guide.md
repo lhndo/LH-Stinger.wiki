@@ -35,7 +35,6 @@
 
 ![](/Images/Guide/nut_clamp.jpg)
 
-<br>
 
 # Z
 
@@ -303,7 +302,7 @@
 
 # Cable Routing
 
-* Please check the [LH Stinger CAD](https://github.com/lhndo/LH-Stinger/tree/main/CAD/Printer) mode for the recommended cable routing setup. 
+➡️  Please check the [LH Stinger CAD](https://github.com/lhndo/LH-Stinger/tree/main/CAD/Printer) mode for the recommended cable routing setup. 
 
 ![](Images/Guide/p1.JPEG)
 ![](Images/Guide/p2.JPEG)
