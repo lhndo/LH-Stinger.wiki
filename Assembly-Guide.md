@@ -153,63 +153,9 @@
 ### Y Belt Installation and Tensioning 
 
 
-<br>
+:arrow_right: **For the bed heater installation instructions please check the [[Belt Installation Y Axis]] guide.**
 
-- Attach a screw to the hex nut and push it inside the tensioner (right). Some force, or heat might be needed.
-- Glue the hex nuts into the sockets of the belt clamp (left) to prevent them from falling during installation.   
 
-![](Images/Guide/tensioners.JPEG)
-
-<br>
-
-- For ease of installation, insert a piece of tape though the carriage hole and attach it to the belt. Make sure that you attach a strip of tape on the underside of the belt as well.  
-  Pull the belt though.
-
-![](Images/Log/c_e.jpg)
-
-<br>
-
-- This is the belt setup and tightening tool.
-- One side helps with securing the nuts in place for attaching the top tensioning plate.
-- The other side is helps aligning the hex key for tensioning the belt with the bed mounted. 
-
-![](Images/Log/c_f.jpg)
-
-<br>
-
-- Pull the belt tight and hold it with one finger on ribbed part. The belt needs to be pre-tensioned. 
-
-![](Images/Log/c_g.jpg)
-
-<br>
-
-- Make sure the tensioning screws are inserted into the tensioner, but not screwed all the way though
-- Place the tensioner onto the belt making sure that the teeth align, and hold it in place with the other finger.
-
-![](Images/Log/c_h.jpg)
-
-<br>
-
-- Place the tensioner top plate, and hold it pressed onto the tensioner block.  
-- Start securing the first screw.
-
-> Note: I decided to upgrade the top plate from the printed version to a very thin PCB. This was done for the higher stiffness of the FR4 material.   
-
-![](Images/Log/c_i.jpg)
-
-<br>
-
-- Now you can start tensioning the belt.
-- Alternate the screws little by little making sure the block stays aligned and both screws hold the same amount of force.
-- Please consult the **[Belt Tension](#Belt-Tension)** section for additional information.
-
-![](Images/Log/c_j.jpg)
-
-<br>
-
-- This is how the tool is used on the tensioning side for when the bed is attached and access to the tensioner is difficult (or impossible). 
-
-![](Images/Log/c_k.jpg)
 ![](Images/Log/c_l.jpg)
 
 <br>
@@ -221,11 +167,15 @@
 > :exclamation: **Double check if there is enough clearance between the bed and the heater. Insert spacers or washers to increase the distance to a safe margin where there is no change of the heater rubbing with the screws.  
 >If the screws come into contact with the bed heater, they will rub the polyimide layer, cause a short and start a fire!**  
 
+![](Images/Guide/heatershort.png)  
+
+* At minimum use one 3mm CF spacer + 1mm washer and check for clearance. Best to use 2x 3mm CF spacers.
+
 ![](Images/Guide/bedclearance.png)  
 
 <br>
 
-**For the bed heater installation instructions please check the [[Bed Heater]] guide.**
+:arrow_right: **For the bed heater installation instructions please check the [[Bed Heater]] guide.**
 
 
 <br>
@@ -246,6 +196,14 @@
   * Preload the four cart screws thought the round opening.
   * Screw the mount to the cart by using the hex key access holes from the right side.
   * Attach the stepper motor. 
+  * Attach the Double Shear insert, make sure it cleares all the inner components, and tighten it.
+    * If you are using a regular 24mm shaft, then it is not neccesary to install a bearing since the mount will only functionas a single shear joint.  
+  
+  <br>
+
+![](Images/Guide/x2.png)
+![](Images/Guide/x1.png)
+
 
 
 ### X Gantry
@@ -294,7 +252,7 @@
 
 <br>
 
-**For more information please consult the [[Toolhead]] guide.**
+:arrow_right: **For more information please consult the [[Toolhead]] guide.**
 
 <br>
 
@@ -320,8 +278,7 @@
 - Or you find a musical tuner app that displays frequency e.g Pano Tuner ([iOS](https://apps.apple.com/us/app/pano-tuner-lite/id449780743)/[Android](https://play.google.com/store/apps/details?id=com.soundlim.panotuner&hl=en&gl=US))
 
   <br>
-- To calculate your own belt tension requirments you can use the following calculator: 
-  https://docs.google.com/spreadsheets/d/1mgBJEO6Ef19EgX-LgE-lGDI9BayG98oX33mT0myVEUg/edit?usp=drive_link
+:arrow_right: To check the latest recommandations or to calculate your own belt tension requirments you can use the following link: [**LHS Belt Tension Calculator**](https://docs.google.com/spreadsheets/d/1mgBJEO6Ef19EgX-LgE-lGDI9BayG98oX33mT0myVEUg/edit?usp=drive_link)
 
 
 
@@ -346,7 +303,7 @@
 
 # Cable Routing
 
-
+* Please check the [LH Stinger CAD](https://github.com/lhndo/LH-Stinger/tree/main/CAD/Printer) mode for the recommended cable routing setup. 
 
 ![](Images/Guide/p1.JPEG)
 ![](Images/Guide/p2.JPEG)

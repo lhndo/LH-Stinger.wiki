@@ -1,7 +1,11 @@
 ## [[Assembly Guide]]
 ## **[[Toolhead]]**  
-## **[[Ebox]]** 
 ## **[[Bed Heater]]** 
+## **[[Belt Installation Y Axis]]** 
+## **[[Stepper Sync]]** 
+## **[[Ebox]]** 
+## **[[Aux Fan]]** 
+
 
 <br>
 
