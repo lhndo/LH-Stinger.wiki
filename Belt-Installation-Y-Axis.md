@@ -3,7 +3,7 @@
 - **[Belt Installation - Y Axis](#Belt-Installation)**
 - **[Belt Tension](#belt-tension)**
 
-<br><br>
+<br>
 
 # Belt Installation - Y Axis
 
