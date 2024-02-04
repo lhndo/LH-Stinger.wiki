@@ -304,8 +304,8 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 
 - The recommended belt tensions are the following:  
 
-**X - 106hz**  (Carriage all the way to the left)  
-**Y - 110hz**  (Carriage all the way to the back)  
+**X - 108hz**  (Carriage all the way to the left)  
+**Y - 111hz**  (Carriage all the way to the back)  
 **Z - 90hz**   (Pluck the rear belt segment)  
 
 <br>
