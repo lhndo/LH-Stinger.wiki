@@ -4,6 +4,9 @@
 - **[Frame](#frame)**
     - [Drill and Tap Guide](#drill-and-tap-guide)
     - [Assembly](#assembly)
+    - [Preloading T-Nuts](#preloading-square-t-nuts)
+
+
 - **[Z](#z)**
     - [Z Mount Assembly](#z-mount-assembly)
     - [Z Tensioners](#z-tensioners)
@@ -50,15 +53,16 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 ### Assembly
 
 * Due to the modular nature of the design, you are free to build the main assemblies in any order you like.
-* My personal preference was the build them in the following sequence: EBox, Toolhead, Main Frame, X axis, T axis.
+* My personal preference was the build them in the following sequence: EBox, Toolhead, Main Frame, X axis, Y axis.
 
 ![assemblies](Images/Guide/assemblies.png)
 
-### Preloading Square-Nuts 
-
 <br>
 
-* Preload the following Square T-Nuts before closing the extrusion members.
+### Preloading Square T-Nuts 
+
+
+* Preload the following Square T-Nuts before closing the extrusion members.  
 
 :warning: The Linear Rails have to be inserted prior to closing access to the extrusion t-slot.  
 * Attach the square t-nuts loosely to the rail, then slide the rail into the extrusion t-slot.   
@@ -74,9 +78,11 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 ![nut clamp](Images/Guide/nut_clamp.jpg)
 ![nut clamp](Images/Guide/nut_clamp2.jpg)
 
+<br>
+
 # Z
 
-<br>
+
 
 ### Z Mount Assembly
 
