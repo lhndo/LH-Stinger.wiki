@@ -127,7 +127,7 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 **Pulleys**  
 
 - Insert the bearing into the mount first.  
-- Attach the pulley to the shaft and leave some gap not to rub with the stepper motor's face.  
+- Attach the pulley to the shaft and _**leave a very small gap not to rub with the stepper motor's face**_.  
 - Insert the stepper with the pulley attached into the mount and bearing.  
 
 ❗ Note: For the front Y pulley, I recommend attaching the grub screws on the smooth side of the shaft. This will be used to sync the AWD steppers.
