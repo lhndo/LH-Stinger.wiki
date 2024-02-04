@@ -1,5 +1,6 @@
 ## Contents:
 <!--ts-->
+- **[General Notes](#general-notes)**
 - **[Frame](#frame)**
     - [Drill and Tap Guide](#drill-and-tap-guide)
     - [Assembly](#assembly)
@@ -19,22 +20,58 @@
 - **[Endstops](#endstops)**
 - **[Cable Routing](#cable-routing)**
 <!--te-->
+
+# General Notes
+
+It is recommended to load [**CAD Models**](https://github.com/lhndo/LH-Stinger/tree/main/CAD) into **Fusion 360** and study them closely during assembly.  
+The CAD models have been designed to reflect a real build as close as possible. 
+
+If you don't have access to **Fusion 360** yet, then you can download a free version for personal use from here: https://www.autodesk.com/products/fusion-360/personal
+
+
+As an alternative you can use the following **Online CAD Viewers** in your browser: 
+
+[**Printer - Online CAD Viewer**  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c995e544902a3da36e0?mode=embed)  
+[**Toolhead - Online CAD Viewer**  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c997cd77d01dc404337?mode=embed)  
+[**Ebox - Online CAD Viewer**  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c99017bc93465881edb?mode=embed)  
+
+Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) server to ask for advice, or to study other **LH Stinger [**Build Logs**](https://github.com/lhndo/LH-Stinger/wiki/Build-Log)**.  
+
 # Frame
 
 ### Drill and Tap Guide
+
+* If your extrusions did not come pre-tapped, then the following areas will have to be tapped to accomodate M8 screws.
+* The brackets are usually not made to take M8 screws, so the holes marked in blue will have to be enlarged with a drill.    
 
 ![frame drill guide](Images/frame_drill_guide.png)
 
 ### Assembly
 
-:exclamation: **Please check the CAD and pre-insert the Square T-Nuts prior to closing the ends of the frame members.**
+* Due to the modular nature of the design, you are free to build the main assemblies in any order you like.
+* My personal preference was the build them in the following sequence: EBox, Toolhead, Main Frame, X axis, T axis.
+
+![assemblies](Images/Guide/assemblies.png)
+
+### Preloading Square-Nuts 
+
+<br>
+
+* Preload the following Square T-Nuts before closing the extrusion members.
+
+:warning: The Linear Rails have to be inserted prior to closing access to the extrusion t-slot.  
+* Attach the square t-nuts loosely to the rail, then slide the rail into the extrusion t-slot.   
+  * Z Axis - Insert the rails before enclosing the frame with the top extrusion.
+  * Y Axis - Insert the rails before adding the motor mounts at the end of the extrusion. 
+
+![Nut Preloading](Images/Guide/nut_preload.jpg)
 
 <br>
 
 - Use the printed inserts to hold the square T-nuts into position. You can move the inserts using a hex key inserted into the circular hole.  
 
-![](/Images/Guide/nut_clamp.jpg)
-
+![nut clamp](Images/Guide/nut_clamp.jpg)
+![nut clamp](Images/Guide/nut_clamp2.jpg)
 
 # Z
 

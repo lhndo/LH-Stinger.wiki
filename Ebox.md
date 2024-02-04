@@ -5,6 +5,7 @@
 ## Assembly
 
 - The following part groups have to be glued together with CA glue.
+>Note: The latest EBox revision contains screw-in hinges that don't require gluing. 
 
 ![ebox glue](Images/Guide/eboxglue.png)
 
