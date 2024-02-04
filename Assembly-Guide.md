@@ -23,13 +23,14 @@
 
 # General Notes
 
-It is recommended to load [**CAD Models**](https://github.com/lhndo/LH-Stinger/tree/main/CAD) into **Fusion 360** and study them closely during assembly.  
-The CAD models have been designed to reflect a real build as close as possible. 
+It is recommended to load the [**CAD Models**](https://github.com/lhndo/LH-Stinger/tree/main/CAD) into **Fusion 360** and study them closely during assembly.  
+The models have been designed to reflect a real build as close as possible. 
 
-If you don't have access to **Fusion 360** yet, then you can download a free version for personal use from here: https://www.autodesk.com/products/fusion-360/personal
+If you don't have access to **Fusion 360**, then you can download a free version for personal use from here: https://www.autodesk.com/products/fusion-360/personal
 
 
-As an alternative you can use the following **Online CAD Viewers** in your browser: 
+As an alternative, you can use the following **Online CAD Viewers** in your browser.
+Inside the viewer you can open the *model browser* to identify the components needed.
 
 [**Printer - Online CAD Viewer**  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c995e544902a3da36e0?mode=embed)  
 [**Toolhead - Online CAD Viewer**  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c997cd77d01dc404337?mode=embed)  

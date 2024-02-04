@@ -10,6 +10,4 @@
 <br>
 
 ## **[[Build Log]]**  
-<br>  
-
 ## **[[Dimensions]]** 
