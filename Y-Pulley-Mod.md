@@ -38,7 +38,6 @@ Prepare the pulley press and insert a washer, not bigger than the pulley outer r
 <br>
 
 - For extra clearance you can remove both rings and file 1mm of material from both sides.
-- :exclamation: Note: This is needed only for the front Y pulley which will be used to sync the steppers. 
 
 ![](Images/Guide/pulley_file.jpg)
 
