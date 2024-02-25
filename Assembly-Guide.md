@@ -204,7 +204,7 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
   
 
 
-*Note: The images below have a printed test carriage installed.*  
+*Note: In the images below, the Y axis has a printed test carriage installed.*  
 
 ![](Images/Log/y_a.jpg)  
 ![](Images/Log/y_a.jpg)  
