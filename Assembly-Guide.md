@@ -200,6 +200,18 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 :arrow_right: **For the bed heater installation instructions please check the [[Belt Installation Y Axis]] guide.**
 
 
+<br>
+  
+
+
+*Note: The images below have a printed test carriage installed.*  
+
+![](Images/Log/y_a.jpg)  
+![](Images/Log/y_a.jpg)  
+
+
+
+  
 ![](Images/Log/c_l.jpg)
 
 <br>
