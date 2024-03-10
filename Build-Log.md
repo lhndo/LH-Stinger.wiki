@@ -62,7 +62,6 @@
 ### Toolhead  
 
 ![](Images/Log/toolhead_print.jpg)
-![](Images/Log/toolhead_b.jpg)
 ![](Images/Log/toolhead_a.jpg)
 ![](Images/Log/toolhead_b.jpg)
 ![](Images/Log/toolhead_c.jpg)
@@ -144,7 +143,8 @@
 ![](Images/Log/breakout_b.jpg)
 ![](Images/Log/breakout_c.jpg)
 ![](Images/Log/ebox_wiring.png)
-![](Images/Log/db_con.jpg)
+![](Images/Guide/wire_back.png)
+
 
 <br>
 

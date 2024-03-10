@@ -1,6 +1,7 @@
 ## Octopus Pro Wiring
 
 ![octopus wiring](Images/ebox_wiring.png)
+![](Images/Guide/wire_back.png)
 
 ## Assembly
 
