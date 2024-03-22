@@ -26,8 +26,8 @@
 
 # General Notes
 
-It is recommended to load the [**CAD Models**](https://github.com/lhndo/LH-Stinger/tree/main/CAD) into **Fusion 360** and study them closely during assembly.  
-The models have been designed to reflect a real build as close as possible. 
+It is recommended to load the [**CAD Models**](https://github.com/lhndo/LH-Stinger/tree/main/CAD) into the **Online Viewer** or **Fusion 360**  and study them closely before and during assembly.  
+The models have been designed to reflect a real build as close as possible and will serve as your main reference guide.
 
 If you don't have access to **Fusion 360**, then you can download a free version for personal use from here: https://www.autodesk.com/products/fusion-360/personal
 
