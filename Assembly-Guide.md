@@ -348,7 +348,7 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 - Insert two cables though the mount channels (I did it though the cable exit towards the microswitch socket)
 - Solder the outside pins of the microswitch to the cable
 - Insert the microswitch into the mount and attach the M2 screws (if the mount has holes and your microswitch holes are 2mm diameter)
-- Zip tie the cable tot the mount
+- Zip tie the cable to the mount
 - Leave 10cm of cable in the back and crimp a two pin female Molex micro-fit  
 
 <br>
