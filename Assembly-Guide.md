@@ -251,8 +251,11 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 
   * Preload the four cart screws thought the round opening.
   * Screw the mount to the cart by using the hex key access holes from the right side.
+  * Insert the hex nut in the side opening for the Z belt clamp
+  * Attach the Z belt and tighten the securing screw that goes into the hex nut. 
+     *Attention! This screw is only intended for some extra safety. Too much torque on it can crack the part.
   * Attach the stepper motor. 
-  * Attach the Double Shear insert, make sure it cleares all the inner components, and tighten it.
+  * Attach the Double Shear insert, make sure it clears all the inner components, and tighten it.
  
   
   <br>
