@@ -253,7 +253,7 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
   * Screw the mount to the cart by using the hex key access holes from the right side.
   * Attach the stepper motor. 
   * Attach the Double Shear insert, make sure it cleares all the inner components, and tighten it.
-    * If you are using a regular 24mm shaft, then it is not neccesary to install a bearing since the mount will only functionas a single shear joint.  
+ 
   
   <br>
 
