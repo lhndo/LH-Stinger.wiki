@@ -78,7 +78,7 @@ If the bed tilt is not satisfactory on the X axis (left to right), the you might
 
 Note: Sometimes under extreme pressure, or due to the order the bed screws are tightened, the bed mighty bow. You can compensate for this by tightening the screws progressively in sequence. 
 
-:exclamation Do not remove the washers or spacers from the initial printer setup. You can risk damaging the PI bed heater if it comes in contact with the screws under the bed, resulting in a potential fire risk. It is always recommended to increase the bed to carriage spacing instead.
+⚠️ Do not remove the washers or spacers from the initial printer setup. You can risk damaging the PI bed heater if it comes in contact with the screws under the bed, resulting in a potential fire risk. It is always recommended to increase the bed to carriage spacing instead.
 
 
 ![Bed flatness](Images/Guide/flatness.png)
