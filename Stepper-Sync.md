@@ -12,7 +12,7 @@ You can perform the following test to determine if the steppers are de-synced:
 * If it doesn't, you can repeat the test with the bed in a slightly different position.
   
   
-:warning Remember to disable the steppers in the end, otherwise you will crash the toolhead or bed due to the manual values set by the macro.
+⚠️ Remember to disable the steppers in the end, otherwise you will crash the toolhead or bed due to the manual values set by the macro.
 
 > Note: you can use an app or some other method to get a reading of the belt frequency between disabled and enabled steppers, as described in the [Belt Tension](https://github.com/lhndo/LH-Stinger/wiki/Belt-Installation-Y-Axis#belt-tension) section.
 
