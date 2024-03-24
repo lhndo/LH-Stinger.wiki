@@ -2,10 +2,10 @@
 ## **[[Toolhead]]**  
 ## **[[Bed Heater]]** 
 ## **[Belt Installation - Y Axis](Belt-Installation-Y-Axis)** 
-## **[[Stepper Sync]]** 
 ## **[[Ebox]]** 
 ## **[[Aux Fan]]** 
-
+## **[[Stepper Sync]]** 
+## **[[Tuning]]** 
 
 <br>
 
