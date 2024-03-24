@@ -192,6 +192,22 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
   
 ![](Images/Guide/sady.png)
 
+**Carriage Mounting**
+
+Below are a couple of tips if you encounter any binding or misalignments during the Y carriage and cart mount installation:
+
+* On each side, tighten the carriage to the mount by tensioning the screws progressively, but tightening the middle screw a bit more each time so that the carriage won't bow.
+* After fully tightening, loosen the right side screws of the carriage to the cart mount just enough so things can self adjust (not totally loose or free). Move the carriage back and forth gently a few times.
+* Tighten the right side again, as recommended in the first point.
+* Loosen the right side screws between the cart mount and the cart just enough to self adjust. Move the carriage back and forth.
+* Tighten the mount to the cart.
+<br>
+
+Try the following steps if the movement still binds:
+
+* Loosen up the right rail screws just enough so it can self adjust. Move the carriage front and back to align the rail to the opposite one. Tighten it back using the same amount of torque/turns and do not over tighten it.
+Move the cart and notice if there are individual binding spots. Adjust the torque of the screws between the rail and the extrusion in that location, and see if the binding improves.
+
 <br>
 
 ### Y Belt Installation and Tensioning 
