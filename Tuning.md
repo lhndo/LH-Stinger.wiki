@@ -44,7 +44,7 @@ I prefer to using the following workflow for setting up the Z Offset:
 
 * Start printing a single large flat layer
 * Babystep the Z-Offset while printing to fine adjust your Z-Offset
-* Remeber to save your setting when reaching the desired result
+* Remember to save your setting when reaching the desired result
 
 <br>
 
