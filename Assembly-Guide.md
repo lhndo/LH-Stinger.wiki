@@ -5,8 +5,6 @@
     - [Drill and Tap Guide](#drill-and-tap-guide)
     - [Assembly](#assembly)
     - [Preloading T-Nuts](#preloading-square-t-nuts)
-
-
 - **[Z](#z)**
     - [Z Mount Assembly](#z-mount-assembly)
     - [Z Tensioners](#z-tensioners)
@@ -23,6 +21,8 @@
 - **[Endstops](#endstops)**
 - **[Cable Routing](#cable-routing)**
 <!--te-->
+
+
 
 # General Notes
 
@@ -45,7 +45,7 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 
 ### Drill and Tap Guide
 
-* If your extrusions did not come pre-tapped, then the following areas will have to be tapped to accomodate M8 screws.
+* If your extrusions did not come pre-tapped, then the following areas will have to be tapped to accommodate M8 screws.
 * The brackets are usually not made to take M8 screws, so the holes marked in blue will have to be enlarged with a drill.    
 
 ![frame drill guide](Images/frame_drill_guide.png)
@@ -156,7 +156,7 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 
 <br>
 
-:exclamation: Cutting, drilling, or sanding carbon fiber has to be done in a well ventilated space and wearing a respirator mask. Wetting the surface helps to minimise the airborn particles. Please research the safety recommendations regarding processing carbon fiber composites. 
+:exclamation: Cutting, drilling, or sanding carbon fiber has to be done in a well ventilated space and wearing a respirator mask. Wetting the surface helps to minimize the airborne particles. Please research the safety recommendations regarding processing carbon fiber composites. 
 
 - Cut the extra pieces using a small handsaw, Dremel or Jigsaw.
 - Sand the places where the cuts were made.  
@@ -283,9 +283,9 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 ### X Gantry
 
-<br>
+<br> 
   
-- Make sure to leave a gap in the following places. This is so it permites movement during the Z tilt procedure.  
+- Make sure to leave a gap in the following places. This is so it permits movement during the Z tilt procedure.  
 
 ![](Images/Guide/xgap.png)  
 
@@ -304,7 +304,7 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 * After the Z tilt has been set, and the gantry is aligned to the bed, start tightening the screws
 * ❗ The front 1,2 screws require a **medium-low torque**, while the rear ones, 3, 4, require a **low torque**. This is to ensure that the gantry can tilt freely without putting a lot of stress on the mounts.
 * Ensure that the screws sit on washers, and then tighten them in the following order: 1,4,2,3
-* From time to time check the torque of the screws. It is possible that they will tigthen themselves due to the gantry tilt motion.   
+* From time to time check the torque of the screws. It is possible that they will tighten themselves due to the gantry tilt motion.   
 
 
 
@@ -352,8 +352,8 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 - To measure the belt frequency you can use the [Prusa Belt Tool](https://belt.connect.prusa3d.com/) on your phone.  
 - Or you find a musical tuner app that displays frequency e.g Pano Tuner ([iOS](https://apps.apple.com/us/app/pano-tuner-lite/id449780743)/[Android](https://play.google.com/store/apps/details?id=com.soundlim.panotuner&hl=en&gl=US))
 
-  <br>
-:arrow_right: To check the latest recommandations or to calculate your own belt tension requirments you can use the following link: [**LHS Belt Tension Calculator**](https://docs.google.com/spreadsheets/d/1mgBJEO6Ef19EgX-LgE-lGDI9BayG98oX33mT0myVEUg/edit?usp=drive_link)
+<br>
+:arrow_right: To check the latest recommendations or to calculate your own belt tension requirements you can use the following link: [**LHS Belt Tension Calculator**](https://docs.google.com/spreadsheets/d/1mgBJEO6Ef19EgX-LgE-lGDI9BayG98oX33mT0myVEUg/edit?usp=drive_link)
 
 
 
@@ -361,7 +361,7 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 # Endstops
 
-**Microswitch installation:**
+**Microswitch installation:** 
 
 - Test that the microswitch fits into the mount. There are usually backside holes in the mounts to push it back out.
 - Insert two cables though the mount channels (I did it though the cable exit towards the microswitch socket)
