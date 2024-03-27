@@ -1,3 +1,4 @@
+## Contents:
 - [CAD](#cad)
 - [Octopus Pro Wiring](#octopus-pro-wiring)
 - [Assembly](#assembly)
