@@ -88,6 +88,14 @@ Do not get carried away with this process right after setting up the printer. Pa
 
 <br>
 
+**Before**
+![Bed Tram Before](Images/Guide/tram_before.jpg)
+**After**
+![Bed Tram After](Images/Guide/tram_after.jpg)
+*Images by @abstractFlo*
+
+<br>
+
 ## Printing
 
 The following calibrations stay valid as long as the extruder/hotend/nozzle setup remains the same.  
