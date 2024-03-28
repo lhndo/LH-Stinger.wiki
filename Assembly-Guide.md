@@ -111,7 +111,7 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 ### Feet assembly
 <br>
 
-
+*Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to the Y stepper mounts.*
 ![](Images/Guide/feet.JPEG)  
 
 ### Stepper motor and pulley preparation  
@@ -275,6 +275,8 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
  
   
   <br>
+
+*Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to attaching it to the mounts.*  
 
 ![](Images/Guide/x2.png)
 ![](Images/Guide/x1.png)
