@@ -4,7 +4,7 @@
 - [Extruder Tension](#extruder-tension)
 - [Z Offset](#z-offset)
 - [Bed Tramming](#bed-tramming)
-  - [Printing](#printing)
+- [Printing](#printing)
 
 <br>
 <br>
