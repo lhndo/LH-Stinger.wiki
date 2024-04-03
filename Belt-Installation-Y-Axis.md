@@ -1,9 +1,4 @@
-## Contents:
-<!--ts-->
-- **[Belt Installation - Y Axis](#Belt-Installation)**
-- **[Belt Tension](#belt-tension)**
 
-<br>
 
 # Belt Installation - Y Axis
 
@@ -47,7 +42,7 @@
 - Place the tensioner top plate, and hold it pressed onto the tensioner block.  
 - Start securing the first screw.
 
-> Note: I decided to upgrade the top plate from the printed version to a very thin PCB. This was done for the higher stiffness of the FR4 material.   
+> Note: I decided to upgrade the top plate from the printed version to a very thin PCB. This was done for the higher stiffness of the FR4 material.  
 
 ![](Images/Log/c_i.jpg)
 
@@ -55,43 +50,21 @@
 
 - Now you can start tensioning the belt.
 - Alternate the screws little by little making sure the block stays aligned and both screws hold the same amount of force.
-- Please consult the **[Belt Tension](#Belt-Tension)** section for additional information.
+- Please consult the **[Belt Tension](Tuning#Belt-Tension)** section for additional information.
 
 ![](Images/Log/c_j.jpg)
 
 <br>
 
-- This is how the tool is used on the tensioning side for when the bed is attached and access to the tensioner is difficult (or impossible). 
-
+- This is how the tool is used on the tensioning side for when the bed is attached and access to the tensioner is difficult (or impossible).  
 ![](Images/Log/c_k.jpg)
 
 ![](Images/Log/c_l.jpg)
 
 <br>
 
-# Belt Tension
+### Belt Tension
 
-
-- The recommended belt tensions are the following:  
-
-**X - 108hz**  (Carriage all the way to the left)  
-**Y - 111hz**  (Carriage all the way to the back)  
-**Z - 90hz**   (Pluck the rear belt segment)  
+ * Pease refer to the following guide for setting up the belt tension: **[Belt Tension](Tuning#Belt-Tension)**  
 
 <br>
-
-**Y Axis Tensioning**
-- Move the carriage all the way to the back.  
-- Loosen up the front motor pulley grub screws.  
-- Insert the tensioning aid tool.  
-- Adjust the screws while verifying the belt frequency.  
-
-<br>
-
-- To measure the belt frequency you can use the [Prusa Belt Tool](https://belt.connect.prusa3d.com/) on your phone.  
-- Or you find a musical tuner app that displays frequency e.g Pano Tuner ([iOS](https://apps.apple.com/us/app/pano-tuner-lite/id449780743)/[Android](https://play.google.com/store/apps/details?id=com.soundlim.panotuner&hl=en&gl=US))
-
-  <br>
-➡️ To check the latest recommandations or to calculate your own belt tension requirments you can use the following link: [LHS Belt Tension Calculator](https://docs.google.com/spreadsheets/d/1mgBJEO6Ef19EgX-LgE-lGDI9BayG98oX33mT0myVEUg/edit?usp=drive_link)  
-
-  <br>

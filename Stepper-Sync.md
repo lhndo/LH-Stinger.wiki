@@ -19,7 +19,7 @@ You can perform the following test to determine if the steppers are de-synced:
 
 ## Syncing Stepper Motors
 
-The Stepper Sync process has to be done after retensioning the belt, in case of setup changes, or in case of skipped steps during printing or speed tests.  
+The Stepper Sync process has to be done after re-tensioning the belt, in case of setup changes, or in case of skipped steps during printing or speed tests.  
 New setups in which the belt tensioners or the mounts have not settled in their final positions might require repeating the procedure at smaller intervals.
 
 **Process**:

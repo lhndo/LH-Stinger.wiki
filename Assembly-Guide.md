@@ -333,29 +333,9 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 # Belt Tension
 
-- The recommended belt tensions are the following:  
-
-**X - 108hz**  (Carriage all the way to the left)  
-**Y - 111hz**  (Carriage all the way to the back)  
-**Z - 90hz**   (Pluck the rear belt segment)  
-
 <br>
 
-**Y Axis Tensioning**
-- Move the carriage all the way to the back.  
-- Loosen up the front motor pulley grub screws.  
-- Insert the tensioning aid tool.  
-- Adjust the screws while verifying the belt frequency.  
-
-<br>
-
-- To measure the belt frequency you can use the [Prusa Belt Tool](https://belt.connect.prusa3d.com/) on your phone.  
-- Or you find a musical tuner app that displays frequency e.g Pano Tuner ([iOS](https://apps.apple.com/us/app/pano-tuner-lite/id449780743)/[Android](https://play.google.com/store/apps/details?id=com.soundlim.panotuner&hl=en&gl=US))
-
-<br>
-:arrow_right: To check the latest recommendations or to calculate your own belt tension requirements you can use the following link: [**LHS Belt Tension Calculator**](https://docs.google.com/spreadsheets/d/1mgBJEO6Ef19EgX-LgE-lGDI9BayG98oX33mT0myVEUg/edit?usp=drive_link)
-
-
+* Pease refer to the following guide for setting up the belt tension: **[Belt Tension](Tuning#Belt-Tension)**  
 
 <br>
 
