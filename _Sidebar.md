@@ -4,7 +4,6 @@
 ## **[[Bed Heater]]** 
 ## **[[Ebox]]** 
 ## **[[Aux Fan]]** 
-## **[[Stepper Sync]]** 
 ## **[[Tuning]]** 
 
 <br>
