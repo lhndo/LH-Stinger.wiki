@@ -21,10 +21,11 @@
 
 #### Y Axis Belt Tensioning
 
-- Move the carriage all the way to the back.  
-- Loosen up the front motor pulley grub screws.  
-- Insert the tensioning aid tool.  
-- Adjust the screws while verifying the belt frequency.  
+- Move the carriage all the way to the back 
+- Loosen up the front motor pulley grub screws  
+- Insert the tensioning aid tool
+- Adjust the screws while verifying the belt frequency 
+- Finish by tightening the pulley grub screws or by running the stepper sync procedure. 
 
 <br>
 
