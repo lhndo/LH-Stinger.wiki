@@ -35,8 +35,7 @@
 
 <br>
 
-➡️  
-To check the latest recommendations, or to calculate your own belt tension requirements you can use the following link:  
+➡️  To check the latest recommendations, or to calculate your own belt tension requirements you can use the following link:  
 [LHS Belt Tension Calculator](https://docs.google.com/spreadsheets/d/1mgBJEO6Ef19EgX-LgE-lGDI9BayG98oX33mT0myVEUg/)  
 
 >___Note: If you setup is non standard, then you have to measure the plucked belt length span and input it in the spreadsheet (You have to make a copy first)___
