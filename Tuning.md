@@ -209,8 +209,7 @@ After establishing a baseline measurement workflow, proceed with tuning or debug
 The list below contains what I found to be the most important points to address when debugging issues regarding multiple peaks appearing on the Y axis.  
 *The X axis is way more forgiving and doesn't require much tuning.*  
 
-* **Stepper Synchronization and Belt Tension:** Verify that the steppers are synced and the belt tension is set correctly. On a new system this might take a bit to stabilized. Usually the longer the printer sits without being tweaked, the better it will measure. Desynced stepper motors will cause the system to oscillate and generate multiple phasing peaks. This peak movement can be observed during consecutive resonance tests.
-  * Tip: To check stepper synchronization, move the carriage backward, trigger the FORCE SET POS macro, and pluck the belt while listening or measuring the frequency. Disable the steppers while plucking and note any changes in pitch. Repeat this process with the carriage in different positions to ensure proper synchronization.
+* **Stepper Synchronization and Belt Tension:** Verify that the steppers are synced and the belt tension is set correctly by using the guides above. On a new system this might take a bit to stabilized. Usually the longer the printer sits without being tweaked, the better it will measure. Desynced stepper motors will cause the system to oscillate and generate multiple phasing peaks. This peak movement can be observed during consecutive resonance tests.
 
 * **Leveling Y Axis Feet:** Ensure that the feet on the Y axis are perfectly level and evenly distribute the weight of the printer. If the rest of the frame (especially the middle frame member under the Y extrusion) carry some of the weight of the Y assembly, it can cause the entire system to behave like a seesaw, leading to front and back rocking motion.
   This is the reasoning behind the softer pads under the Z pillars, and it is preferred to be able to rock the printer side to side a bit when applying pressure. This confirms that the Y axis carries it own weight in addition to some of the rest of the frame. 
@@ -225,7 +224,7 @@ Please see the [resonance_holder] section in printer.cfg.
 * Once the Y Axis feet are level, you can experiment by placing one or more strips of PVC electrical tape under the Y feet (usually front) for shimming and fine tuning the weight distribution between front and back, and increasing the weight load on the Y assembly as recommended in the tips above. 
   A side effect of this, is that the rubber feet will "fuse" with the PVC tape in time, and will create a strong bond between the Y assembly and the surface below.
 
-  ![PVC tape under Y feet](images/Guide/pvc.jpg)
+  ![PVC tape under Y feet](Images/Guide/pvc.jpg)
 
 * After determining the final values, if the suggested shaper for a specific axis is ZV shaper, it is generally advisable to opt for MZV and its recommended frequency instead. While ZV is highly efficient, its operational range is relatively narrow, which may not provide optimal reliability under typical printing conditions.
 
