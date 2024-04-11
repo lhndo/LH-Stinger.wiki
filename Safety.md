@@ -50,6 +50,7 @@ _AC can be fatal, and fire can endanger your family._
 * Ensure no AC bare wires are exposed.
 * Don't insert ferules or tinned wires into WAGO type connectors.
 * Check the tightness of spade connectors and surrounding temperatures after a few minutes of operation.
+* Test your crimping technique's strength and durability on some spare pieces of cable. 
 * Secure cables with strain reliefs.
 * Choose appropriate cables for motion applications.
 * Watch out for potential wear and drag fatigue damage.
