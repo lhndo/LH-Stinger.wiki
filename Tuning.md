@@ -4,6 +4,8 @@
 - [Extruder Tension](#extruder-tension)
 - [Z Offset](#z-offset)
 - [Bed Tramming](#bed-tramming)
+- [Resonance Testing](#resonance-testing)
+    - [Tips](#tips)
 - [Printing](#printing)
 
 <br>
@@ -172,6 +174,60 @@ Do not get carried away with this process right after setting up the printer. Pa
 **After**
 ![Bed Tram After](Images/Guide/tram_after.jpg)
 *Images by @abstractFlo*
+
+<br>
+
+# Resonance Testing
+
+>[!Note]
+>It is recommended that you set up [ResHelper](https://github.com/lhndo/ResHelper) to streamline your Resonance Testing process.  
+>An [accel_per_hz](https://github.com/lhndo/ResHelper/tree/accel_per_hz) experimental branch available for changing the accel_per_hz value at runtime without modifying the configuration or restarting Klipper between value changes.
+
+
+
+* The first goal when setting up **Resonance Testing** is gathering accurate and repeatable data.
+To achieve that, one of the variables that needs tuning is accel_per_hz parameter. This determines the intensity of the vibrations during testing, and helps raising the resonating peak above the noise floor level, which otherwise can mask the real resonating frequency of the system.  In practice, the stiffer the system is the more it needs to be excited to generate a peak resonant frequency. 
+
+  The initial values present in the LH Stinger configuration (adxl_pico.cfg) are good starting point, and are set according to the weight and stiffness of each axis though empirical testing. Make sure to comment/uncomment the relevant section of the code depending on which axis you are measuring.
+
+  **X Axis** - accel_per_hz: 80
+  **Y Axis** - accel_per_hz: 180
+
+  You should aim for your graphs to display a peak present around the following values:
+
+   **X Axis** PSD > **8** on **1e4** scale
+   **Y Axis** PSD >  **1** on **1e5** scale
+
+| ![](https://github.com/lhndo/LH-Stinger/raw/main/Images/X.png)  | ![](https://github.com/lhndo/LH-Stinger/raw/main/Images/Y.png)  |
+|---|---|
+
+* If the intensity of the peak is not achieved, then increase accel_per_hz in increments of 10. Monitor the progression of the peaks. Once data becomes stable, and you don't notice differences by increasing accel_per_hz, you can back the value down while monitoring the vibr% of the ZV curve. A sweet-spot can be found where the measurements are ideal, and the vibration intensity doesn't introduce any extreme, stray resonances. I have found the ZV values to be the most useful ones to compare between measurement.
+
+* Once a baseline measurement workflow has been established, you can proceed in tuning or debugging your system.
+
+### Tips
+
+The list below contains what I found to be the most important points to address when debugging issues regarding multiple peaks appearing on the Y axis.  
+*The X axis is way more forgiving and doesn't require much tuning.*  
+
+* Verify that the steppers are synced and the belt tension is set correctly. On a new system this might take a bit to stabilized. Usually the longer the printer sits without being tweaked, the better it will measure. Desynced stepper motors will cause the system to oscillate and generate multiple phasing peaks. This peak movement can be observed during consecutive resonance tests.
+  * A simple way to check if the steppers are synced is to move the carriage towards the back, hit FORCE SET POS macro, pluck the belt and listen or measure the frequency. Disable the steppers while plucking, and listed if the pitch changes. You can repeat this cycle a few times with the carriage in different positions to ensure that everything is in order.
+
+* Ensure the feet on the Y axis are perfectly level, and carry most of the printer weight equally. If the rest of the frame (especially the middle frame member under the Y extrusion) carry the wait of the Y assembly, the entire system becomes a seesaw and the axis will rock front to back. 
+  This is the reasoning behind the softer pads under the Z pillars, and it is preferred to be able to rock the printer side to side a bit when applying pressure. This confirms that the Y axis carries it own weight in addition to some of the rest of the frame. 
+
+* The bed cable and strain relief has been observed to cause a secondary peak on my setup. You can check for this by holding the bed cable at an angle during resonance testing by hand, or by disconnecting the strain relief and letting the cable hang freely.
+
+
+If further debugging is needed, then you can run the **VIBRATION TEST** macro at the problematic peak frequencies and start holding parts around the printer to find the sources of stray resonances. 
+Please see the [resonance_holder] section in printer.cfg. 
+
+You can join the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) where we have a dedicated channel for Resonance Testing and Input Shaping issues.  
+
+<br>
+
+*The LH Stinger prototype has gone though more than 1100 resonance tests at the time of writing.*
+
 
 <br>
 
