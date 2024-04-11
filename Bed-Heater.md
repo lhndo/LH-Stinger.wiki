@@ -24,18 +24,18 @@ _This guide covers the steps required for soldering and installing the PI flex P
 <br> 
 
 >[!IMPORTANT]  
->> Please ensure you read the [**Safety**](Safety) section of this guide. 
+> Please ensure you read the [**Safety**](Safety) section of this guide. 
 <br>
 
 #### General Tips
 
 >[!WARNING]
->> This is a DIY (Do-It-Yourself) project. By participating, you acknowledge and assume the associated risks. Please adhere to the following safety guidelines:
->> 1. **Professional Guidance:** Pay close attention to the instructions and seek help from a qualified professional if needed.
->> 2. **Unattended Operation:** Do not leave the heater running unattended.
->> 3. **Component Safety:** Ensure no other components are close to rubbing or touching any parts of the PCB.
->> 4. **Electrical Conductivity:** Carbon Fiber has high electrical conductivity. Any damage to the PCB can cause a short circuit and potentially start a fire.
->> 5. **Liability:** The author of this guide, and other affiliates, are not responsible for any damage caused by the items and instructions listed here.
+> This is a DIY (Do-It-Yourself) project. By participating, you acknowledge and assume the associated risks. Please adhere to the following safety guidelines:
+> 1. **Professional Guidance:** Pay close attention to the instructions and seek help from a qualified professional if needed.
+> 2. **Unattended Operation:** Do not leave the heater running unattended.
+> 3. **Component Safety:** Ensure no other components are close to rubbing or touching any parts of the PCB.
+> 4. **Electrical Conductivity:** Carbon Fiber has high electrical conductivity. Any damage to the PCB can cause a short circuit and potentially start a fire.
+> 5. **Liability:** The author of this guide, and other affiliates, are not responsible for any damage caused by the items and instructions listed here.
 
 <br>
 <br>
