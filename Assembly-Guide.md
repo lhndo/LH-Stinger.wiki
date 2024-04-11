@@ -22,7 +22,11 @@
 - **[Cable Routing](#cable-routing)**
 <!--te-->
 
+<br>
 
+>[!IMPORTANT]  
+> Please ensure you read the [**Safety**](Safety) section of this guide. 
+<br>
 
 # General Notes
 
