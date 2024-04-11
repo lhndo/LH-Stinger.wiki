@@ -5,6 +5,8 @@
 - [Z Offset](#z-offset)
 - [Bed Tramming](#bed-tramming)
 - [Resonance Testing](#resonance-testing)
+    - [Tuning](#tuning)
+    - [Tips](#tips)
 - [Printing](#printing)
 
 <br>
@@ -219,6 +221,11 @@ The list below contains what I found to be the most important points to address 
 
 * If further debugging is needed, then you can run the **VIBRATION TEST** macro at the problematic peak frequencies and start holding parts around the printer to find the sources of stray resonances. 
 Please see the [resonance_holder] section in printer.cfg. 
+
+* Once the Y Axis feet are level, you can experiment by placing one or more strips of PVC electrical tape under the Y feet (usually front) for shimming and fine tuning the weight distribution between front and back, and increasing the weight load on the Y assembly as recommended in the tips above. 
+  A side effect of this, is that the rubber feet will "fuse" with the PVC tape in time, and will create a strong bond between the Y assembly and the surface below.
+
+  ![PVC tape under Y feet](images/Guide/pvc.jpg)
 
 * After determining the final values, if the suggested shaper for a specific axis is ZV shaper, it is generally advisable to opt for MZV and its recommended frequency instead. While ZV is highly efficient, its operational range is relatively narrow, which may not provide optimal reliability under typical printing conditions.
 
