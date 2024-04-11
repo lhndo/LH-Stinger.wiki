@@ -23,6 +23,10 @@
 _This guide covers the steps required for soldering and installing the PI flex PCB heater._  
 <br> 
 
+>[!IMPORTANT]  
+>> Please ensure you read the [**Safety**](Safety) section of this guide. 
+<br>
+
 #### General Tips
 
 >[!WARNING]
