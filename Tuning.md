@@ -5,7 +5,6 @@
 - [Z Offset](#z-offset)
 - [Bed Tramming](#bed-tramming)
 - [Resonance Testing](#resonance-testing)
-    - [Tips](#tips)
 - [Printing](#printing)
 
 <br>
@@ -180,8 +179,8 @@ Do not get carried away with this process right after setting up the printer. Pa
 # Resonance Testing
 
 >[!Note]
->It is recommended that you set up [ResHelper](https://github.com/lhndo/ResHelper) to streamline your Resonance Testing process.  
->An [accel_per_hz](https://github.com/lhndo/ResHelper/tree/accel_per_hz) experimental branch available for changing the accel_per_hz value at runtime without modifying the configuration or restarting Klipper between value changes.
+>It is recommended that you set up [**ResHelper**](https://github.com/lhndo/ResHelper) to streamline your Resonance Testing process.  
+>A ResHelper [**accel_per_hz branch**](https://github.com/lhndo/ResHelper/tree/accel_per_hz) is available for changing the accel_per_hz value at runtime without modifying the configuration or restarting Klipper between value changes.
 
 
 
