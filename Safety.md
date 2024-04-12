@@ -49,7 +49,7 @@ _AC can be fatal, and fire can endanger your family._
 * Avoid inserting tinned wire into screw-down terminals. Crimp ferules or twist the bare copper wires instead.
 * Ensure no AC bare wires are exposed.
 * Don't insert ferules or tinned wires into WAGO type connectors.
-* Check the tightness of spade connectors and surrounding temperatures after a few minutes of operation.
+* Check the tightness of spade connectors (NOT when powered) and surrounding temperatures after a few minutes of operation.
 * Use genuine connectors and crimps for high current lines.
 * Test your crimping technique's strength and durability on some spare pieces of cable. 
 * Secure cables with strain reliefs.
