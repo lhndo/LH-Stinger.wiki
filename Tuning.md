@@ -92,12 +92,20 @@ For this step we will use an in-air max flow test.
 
 ***Adjusting extruder tension***
 
-* Use PLA and heat your hotend to 235C
+* Heat your hotend to the a temperature able to sustain a high flow extrusion rate (eg. PLA 235C+)
 * Tension your extruder screw at maximum, then back off a turn
 * Start increasing the extrusion feed rate until you find the exact point where the motor start skipping
 * Start backing off the screw the tension, and find the point where the motor stops skipping and starts slipping filament. You should be able to hear the grinding
 * Increase the tension a just tiny bit to be back into motor skipping zone
  Note that you might have to increase the feed rate as you lower the extruder tension  
+
+_Note: the procedure above might will have to be redone when using different filament types such as filled filaments._
+<br>
+
+For the **Orbiter 2.0** extruder, you should also check the following video for adjusting the filament guide and the gear alignment. Make sure not to set the exit filament guide to close to the gear otherwise you'll start seeing metal shavings under the extruder and inside the nozzle. 
+
+[Orbiter v2.0 filament path adjustment guide](https://www.youtube.com/watch?v=8vf_gY5Qg2o)
+
 
 <br>
 
