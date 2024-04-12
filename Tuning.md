@@ -221,6 +221,8 @@ The list below contains what I found to be the most important points to address 
 * If further debugging is needed, then you can run the **VIBRATION TEST** macro at the problematic peak frequencies and start holding parts around the printer to find the sources of stray resonances. 
 Please see the [resonance_holder] section in printer.cfg. 
 
+* Change one thing at a time and A/B test against previous measurements done under identical conditions. Make sure to evaluate the results correctly since it's easy to be deceived by following the wrong parameters.
+
 * Once the Y Axis feet are level, you can experiment by placing one or more strips of PVC electrical tape under the Y feet (usually front) for shimming and fine tuning the weight distribution between front and back, and increasing the weight load on the Y assembly as recommended in the tips above. 
   A side effect of this, is that the rubber feet will "fuse" with the PVC tape in time, and will create a strong bond between the Y assembly and the surface below.
 
