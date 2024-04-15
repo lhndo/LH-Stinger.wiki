@@ -25,7 +25,7 @@
 #### Y Axis Belt Tensioning
 
 - Move the carriage all the way to the back 
-- Loosen up the front motor pulley grub screws  
+- Loosen up the front motor pulley grub screws 
 - Insert the tensioning aid tool
 - Adjust the screws while verifying the belt frequency 
 - Finish by tightening the pulley grub screws or by running the stepper sync procedure. 
@@ -62,6 +62,11 @@ You can perform the following test to determine if the steppers are de-synced:
 > Note: you can use an app or some other method to get a reading of the belt frequency between disabled and enabled steppers, as described in the [Belt Tension](https://github.com/lhndo/LH-Stinger/wiki/Belt-Installation-Y-Axis#belt-tension) section.
 
 <br>
+
+#### When to Tension
+
+- Whenever the belt tension has changed
+- If you skipped steps
 
 ## Syncing Stepper Motors
 
