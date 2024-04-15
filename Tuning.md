@@ -61,12 +61,14 @@ You can perform the following test to determine if the steppers are de-synced:
 
 > Note: you can use an app or some other method to get a reading of the belt frequency between disabled and enabled steppers, as described in the [Belt Tension](https://github.com/lhndo/LH-Stinger/wiki/Belt-Installation-Y-Axis#belt-tension) section.
 
-<br>
 
-#### When to Tension
+
+### When to Tension
 
 - Whenever the belt tension has changed
 - If you skipped steps
+
+<br>
 
 ## Syncing Stepper Motors
 
