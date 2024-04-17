@@ -374,4 +374,5 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 ![](Images/Guide/p6.JPEG)
 ![](Images/Guide/p7.JPEG)
 ![](Images/Guide/p0.JPEG)
-![](Images/Guide/p8.JPEG)
+
+<br>
