@@ -93,9 +93,13 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 
 <br>
 
-:exclamation: **The printed parts have markings on them to help with alignment and installation. Please consult the CAD model for guidance.**
+:exclamation: **The printed parts have markings on them to help with alignment and installation.**
 
+Left Mount:
 ![](Images/Guide/z_mount_mark.png)
+
+Right Mount:
+![](Images/Guide/z_mount_mark_R.png)
 
 
 * Please consult the diagram below for the Z Bearing Stack Assembly 
@@ -107,9 +111,13 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 
 <br>
 
-:exclamation: **The printed parts have markings on them to help with alignment and installation. Please consult the CAD model for guidance.**
+:exclamation: **The printed parts have markings on them to help with alignment and installation.**
 
 ![](Images/Guide/z_tension_mark.png)
+
+Assembly Cross Section and Hardware:
+
+![](Images/Guide/z_tensioner_cross.jpg)
   
 
 <br>
