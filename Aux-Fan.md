@@ -98,13 +98,13 @@ The following parts are required for the complete assembly of two auxiliary fans
 <br>
 
 * The Aux fan is by default configured as **[fan_generic aux]** in **printer.cfg** and set to pin: **PD12**.
-* In **mymacros.cfg**, set **variable_has_aux_fan: True**
+* To enable it, set **variable_has_aux_fan: True** in **mymacros.cfg**
 
 For more information please consult the [LH Stinger configuration files](https://github.com/lhndo/LH-Stinger/tree/main/Config/Klipper_Config)
 
 <br>
 
-* By default, the fan is configured act in linked mode with the Part fan.
+* By default, the Aux fan is configured act in linked mode with the Part fan.
 
 The following options can be changed in **mymacros.cfg**:
 
