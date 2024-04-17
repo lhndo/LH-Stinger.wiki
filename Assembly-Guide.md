@@ -98,6 +98,11 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 ![](Images/Guide/z_mount_mark.png)
 
 
+* Please consult the diagram below for the Z Bearing Stack Assembly 
+
+![](Images/Guide/z_bearing_stack.png)
+
+
 ### Z Tensioners
 
 <br>
