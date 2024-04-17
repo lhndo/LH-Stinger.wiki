@@ -23,7 +23,7 @@
 
 # BOM
 
-The following parts are required for the complete assembly of two auxiliary fans:- [LH Stinger - Aux Fan module BOM](#lh-stinger---aux-fan-module-bom)
+The following parts are required for the complete assembly of two auxiliary fans:
  
 
 | Type | Item  |  Quantity |
