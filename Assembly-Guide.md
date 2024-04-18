@@ -138,7 +138,7 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
 <br>
 
 **Mount**  
-- Make sure to insert that small screw that attaches the stepper beforehand. This is tightened onto the stepper though the side access hole.  
+- For ease of installation, make sure to pre-insert the small screw that attaches the stepper beforehand. This is later tightened into the stepper motor though the side access hole.  
 
 ![](Images/Guide/y_mount_screw.png)
 
