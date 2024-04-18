@@ -375,6 +375,19 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 <br>
 
+# Probe
+
+The following steps will ensure that the probe dock is properly set to work with the default parameters set in the configuration (**quickdrawprobe.cfg**)
+
+1. Install the probe dock 97mm from the Z pillar (1)
+2. Move the toolhead over the probe location, and lower the X gantry until the point where it touches the Z endswitch (3)
+3. Adjust the dock height (2) so that the probe magnets engage with the Toolhead dock (4)
+
+![](Images/Guide/probe.png)
+
+<br>
+
+
 # Cable Routing
 
 ➡️  Please check the [LH Stinger CAD](https://github.com/lhndo/LH-Stinger/tree/main/CAD/Printer) mode for the recommended cable routing setup. 
