@@ -119,6 +119,8 @@ Right Mount:
 Assembly Cross Section and Hardware:
 
 ![](Images/Guide/z_tensioner_cross.jpg)
+
+Note: Add touch of glue to permanently lock the tensioning screw to the retaining hex nut.
   
 
 <br>
