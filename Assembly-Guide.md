@@ -19,6 +19,7 @@
      - [X Belt Installation](#x-belt-installation)
 - **[Belt Tension](#Belt-Tension)**
 - **[Endstops](#endstops)**
+- **[Probe](#probe)**
 - **[Cable Routing](#cable-routing)**
 <!--te-->
 
