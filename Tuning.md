@@ -1,7 +1,9 @@
 - [Belt Tension](#belt-tension)
 - [AWD Y Stepper Motor Sync](#awd-y-stepper-motor-sync)
+    - [When to Tension](#when-to-tension)
   - [Syncing Stepper Motors](#syncing-stepper-motors)
 - [Extruder Tension](#extruder-tension)
+- [Extruder Rotation Distance](#extruder-rotation-distance)
 - [Z Offset](#z-offset)
 - [Bed Tramming](#bed-tramming)
 - [Resonance Testing](#resonance-testing)
@@ -115,6 +117,17 @@ For the **Orbiter 2.0** extruder, you should also check the following video for 
 
 
 <br>
+
+# Extruder Rotation Distance
+
+* Load PLA and set the nozzle to a high temperature such as 235C to overcome potential backpressure  issues
+* Have a length of unspooled filament  Mark 120mm of filament from extruder entrance
+* Extrude with the settings below and measure the distance of the filament left between the extruder entrance and the mark.
+* If it's 20mm, your rotation distance is stop on.
+  * If not, use to following formula to adjust the [extruder] rotation_distance
+   **(120 - distance_left)/100 * previous_rotation_distance**
+
+![](Images/Guide/extrude.png)
 
 # Z Offset
 
@@ -259,15 +272,26 @@ For detailed discussions and assistance, join the [**LH Stinger Discord**](https
 # Printing
 
 The following calibrations stay valid as long as the extruder/hotend/nozzle setup remains the same.  
+**Important:** Run the calibration tests with your regular profile at your regular printings speeds where possible!
 
-Per filament:
+**Per filament:**
 
-* Pressure Advance
-* Flow ratio
+* [Pressure Advance ](https://www.obico.io/blog/pressure-advance-calibration-in-orca-slicer-a-comprehensive-guide/#2-the-pattern-method)
 
-Per filament type:
+![](Images/Guide/pa1.png)
 
-* Max volumetric speed
-* Temperatures
+* [Flow ratio](https://www.obico.io/blog/flow-rate-calibration-orca-slicer-comprehensive-guide/)
+
+
+
+**Per filament type:**
+
+* [Retractions](https://www.obico.io/blog/retraction-test-in-orcaslicer-a-comprehensive-guide/)
+
+![](Images/Guide/ret.png)
+
+* [Max volumetric speed](https://github.com/SoftFever/OrcaSlicer/wiki/Calibration#Max-Volumetric-speed) (Set your cooling to 100% and SCV to 60+)
+* Temperatures (Note: If you print a temperature tower, make sure you don't hit minimum layer time)
 * Cooling  
   
+
