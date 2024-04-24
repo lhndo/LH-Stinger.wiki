@@ -125,6 +125,7 @@ Right Mount:
 Assembly Cross Section and Hardware:
 
 ![](Images/Guide/z_tensioner_cross.jpg)
+![](Images/Guide/z_cross.png)
 
 Note: Add touch of glue to permanently lock the tensioning screw to the retaining hex nut.
   
@@ -156,7 +157,7 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
 - Attach the pulley to the shaft and _**leave a very small gap not to rub with the stepper motor's face**_.  
 - Insert the stepper with the pulley attached into the mount and bearing.  
 
-❗ Note: For the front Y pulley, I recommend attaching the grub screws on the smooth side of the shaft. This will be used to sync the AWD steppers.
+❗ Note: For the front Y pulley, I recommend attaching the grub screws on the round/smooth side of the shaft. This will be used to sync the AWD steppers.
 
 
 ![](Images/Guide/y_shaft.png)
