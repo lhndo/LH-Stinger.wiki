@@ -138,8 +138,8 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
 ### Feet assembly
 <br>
 
-*Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to the Y stepper mounts.*
-*It is recommended to use larger washers than the image below.*
+*Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to the Y stepper mounts.*  
+*It is recommended to use larger washers than the image below.*  
 
 ![](Images/Guide/feet.JPEG)  
 
@@ -161,7 +161,8 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
  
  <br>
 
-> [!NOTE]The Y front pulley has the grub screws secured on the round/smooth side of the shaft. This will be help syncing the AWD Y steppers.  
+> [!NOTE]
+> The Y front pulley has the grub screws secured on the round/smooth side of the shaft. This will be help syncing the AWD Y steppers.  
 
 <br>
 
