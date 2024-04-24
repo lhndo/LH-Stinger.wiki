@@ -184,7 +184,7 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
 
 <br>
 
-*Note: An optional pulley mod is available here: [[Y-Pulley-Mod]]*
+An optional pulley mod is available here: [[Y-Pulley-Mod]]*
 
 <br>
 
