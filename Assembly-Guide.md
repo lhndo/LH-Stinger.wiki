@@ -135,7 +135,7 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
 # Y
 
 
-### Feet assembly
+### Feet Assembly
 <br>
 
 *Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to the Y stepper mounts.*  
@@ -143,19 +143,22 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
 
 ![](Images/Guide/feet.JPEG)  
 
-### Stepper motor and pulley preparation  
+### Motor Mount Assembly
 <br>
 
-**Mount**  
-- For ease of installation, make sure to pre-insert the small screw that attaches the stepper beforehand. This is later tightened into the stepper motor though the side access hole.  
 
 ![](Images/Guide/y_mount_screw.png)
 
+> [!TIP] 
+> For ease of installation, you can pre-insert the small screw that attaches the stepper and secure it temporarily with a hex nut. This is later tightened into the stepper motor though the side access hole.  
+
+![](Images/Guide/y_screw.png)
+
 <br>
 
-**Pulleys**  
+**Motor Pulley**  
 
-- Insert the bearing into the mount first.  
+- Insert the bearing into the mount.  
 - Attach the pulley to the shaft and _**leave a very small gap not to rub with the stepper motor's face**_.  
 - Insert the stepper with the pulley attached into the mount and bearing.  
  
