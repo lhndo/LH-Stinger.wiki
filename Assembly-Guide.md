@@ -9,7 +9,8 @@
     - [Z Mount Assembly](#z-mount-assembly)
     - [Z Tensioners](#z-tensioners)
 - **[Y](#y)**
-    - [Stepper motor and pulley preparation](#stepper-motor-and-pulley-preparation)
+    - [Feet Assembly](#Feet-Assembly)
+    - [Motor Mount Assembly](#Motor-Mount-Assembly)
     - [Carriage](#carriage)
     - [Y Belt Installation and Tensioning](#y-belt-installation-and-tensioning)
     - [Bed](#bed)
