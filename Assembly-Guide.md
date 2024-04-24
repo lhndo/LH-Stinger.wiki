@@ -76,12 +76,6 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 
 * Preload the following Square T-Nuts before closing the extrusion members.  
 
-:warning: _**The Linear Rails have to be inserted prior to closing access to the extrusion t-slot.**_
-  
-* Attach the square t-nuts loosely to the rail, then slide the rail into the extrusion t-slot.   
-  * Z Axis - Insert the rails before enclosing the frame with the top extrusion.
-  * Y Axis - Insert the rails before adding the motor mounts at the end of the extrusion. 
-
 ![Nut Preloading](Images/Guide/nut_preload.jpg)
 
 <br>
@@ -90,6 +84,16 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 
 ![nut clamp](Images/Guide/nut_clamp.jpg)
 ![nut clamp](Images/Guide/nut_clamp2.jpg)
+
+<br>
+
+:warning: _**The Linear Rails have to be inserted prior to closing access to the extrusion t-slot.**_
+
+### Linear Rail insertion  
+
+* Attach the square t-nuts loosely to the rail, then slide the rail into the extrusion t-slot.   
+* Z Axis - Insert the rails before enclosing the frame with the top extrusion.
+* Y Axis - Insert the rails before adding the motor mounts at the end of the extrusion. 
 
 <br>
 
