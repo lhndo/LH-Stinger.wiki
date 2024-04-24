@@ -45,7 +45,7 @@ Inside the viewer you can open the *model browser* to identify the components ne
 [**Toolhead - Online CAD Viewer**  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c997cd77d01dc404337?mode=embed)  
 [**Ebox - Online CAD Viewer**  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c99017bc93465881edb?mode=embed)  
 
-The [**STL**](https://github.com/lhndo/LH-Stinger/tree/main/STL) folder (and **Other Parts.3mf**) contains an additional set of parts designed to aid you during the assembly process. It is recommended to print these parts and reffer to the CAD for instructions on their usage.
+The [**STL**](https://github.com/lhndo/LH-Stinger/tree/main/STL) folder (and **Other Parts.3mf**) contains an additional set of parts designed to aid you during the assembly process. It is recommended to print these parts and refer to the CAD for instructions on their usage.
 
 ![frame drill guide](Images/Guide/extras.png)
 
@@ -92,13 +92,13 @@ Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfn
 ### Linear Rail insertion  
 
 * Attach the square t-nuts loosely to the rail, then slide the rail into the extrusion t-slot.   
-* Z Axis - Insert the rails before enclosing the frame with the top extrusion.
-* Y Axis - Insert the rails before adding the motor mounts at the end of the extrusion. 
+* **Z Axis** - Insert the rails before enclosing the frame with the top extrusion.
+* **Y Axis** - Insert the rails before adding the motor mounts at the end of the extrusion. 
+* Use the printed guides to help with the alignment of the rails. Try to mirror the exact steps, movements, and guide placement on both sides to ensure precise alignment.  
 
 <br>
 
 # Z
-
 
 
 ### Z Mount Assembly
