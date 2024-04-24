@@ -164,6 +164,7 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
   ❗ Make sure to leave gaps so that the pulley won't rub against the outer surfaces.  
   
   [!TIP] You can print (or make) a 0.2mm thin washer that mates with the inner ring of the outer bearing to help with this.  
+  Another way is to de-flange the pulleys (if possible) as described in the [Y Pulley Mod](Y-Pulley-Mod)
 
 ![](Images/Guide/y_shaft.png)
 
