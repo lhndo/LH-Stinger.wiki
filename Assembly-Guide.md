@@ -290,6 +290,8 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 * Insert the the idler shaft, two precision shims/washers, and the toothed idler.
 * Screw the mount to the cart.
 
+![](Images/Guide/x3.png)
+
 **Left Mount**
 
   * Preload the four cart screws thought the round opening.
@@ -305,8 +307,9 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 *Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to attaching it to the mounts.*  
 
-![](Images/Guide/x2.png)
+
 ![](Images/Guide/x1.png)
+![](Images/Guide/x2.png)
 
 
 
