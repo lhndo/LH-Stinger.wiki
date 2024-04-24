@@ -156,21 +156,27 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
 - Insert the bearing into the mount first.  
 - Attach the pulley to the shaft and _**leave a very small gap not to rub with the stepper motor's face**_.  
 - Insert the stepper with the pulley attached into the mount and bearing.  
+ 
+ <br>
 
-> [!Note] On the front Y pulley, the grub screws are secured on the round/smooth side of the shaft. This will be help syncing the AWD Y steppers.  
+> [!NOTE] The Y front pulley has the grub screws secured on the round/smooth side of the shaft. This will be help syncing the AWD Y steppers.  
 
-  ❗ Make sure to leave gaps so that the pulley won't rub against the outer surfaces.  
-  
-  > [!Tip] You can print (or make) a 0.2mm thin washer that mates with the inner ring of the outer bearing to help with this.  
-  > Another way is to de-flange the pulleys (if possible) as described in the [Y Pulley Mod](Y-Pulley-Mod)
+<br>
+
+❗ Make sure to leave gaps so that the pulley won't rub against the outer surfaces.  
+
+> [!TIP]   
+> You can print (or make) a 0.2mm thin washer that mates with the inner ring of the outer bearing to help with this.  
+> Another way is to de-flange the pulleys (if possible) as described in the [Y Pulley Mod](Y-Pulley-Mod)
 
 ![](Images/Guide/y_shaft.png)
 
 
 <br>
 
-- If the bearing is too loose into the mount, you can attach a piece of tape to decrease the tolerance.  
-  The same can be done on the stepper motor inner face plate to change the alignment if necessary. 
+> [!TIP]  
+>  If the bearing is too loose into the mount, you can attach a piece of tape to decrease the tolerance.  
+> The same can be done on the stepper motor inner face plate to change the alignment if necessary. 
 
 <br>
 
