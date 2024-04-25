@@ -2,7 +2,10 @@
 
 <br>
 
-:exclamation: Cutting, drilling, or sanding carbon fiber has to be done in a well ventilated space and wearing a respirator mask. Wetting the surface helps to minimize the airborne particles. Please research the safety recommendations regarding processing carbon fiber composites. 
+> [!CAUTION]
+>  Cutting, drilling, or sanding carbon fiber has to be done in a well ventilated space and wearing a respirator mask. Wetting the surface helps to minimize the airborne particles. Please research the safety recommendations regarding processing carbon fiber composites. 
+
+## Cutting
 
 - Cut the extra pieces using a small handsaw, Dremel or Jigsaw.
 - Sand the places where the cuts were made.  
@@ -16,6 +19,9 @@
 ![](Images/Guide/filec.png)  
 
 <br>
+
+
+## Epoxy
 
 - Put the plates together and trace the outlines where the plates overlap using a visible pen.
 - Sand the overlapping areas that will make contact together.
