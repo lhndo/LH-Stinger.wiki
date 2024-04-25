@@ -1,7 +1,8 @@
 ## [[Assembly Guide]]
-## **[Belt Installation](Belt-Installation-Y-Axis)** 
 ## **[[Toolhead]]**  
+## **[CF Carriage](CF-Carriage-Assembly)** 
 ## **[[Bed Heater]]** 
+## **[Belt Installation](Belt-Installation-Y-Axis)** 
 ## **[[Ebox]]** 
 ## **[[Aux Fan]]** 
 ## **[[Tuning]]** 
