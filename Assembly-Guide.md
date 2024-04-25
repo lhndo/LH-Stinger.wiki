@@ -1,28 +1,27 @@
-## Contents:
-<!--ts-->
-- **[General Notes](#general-notes)**
-- **[Frame](#frame)**
+- [General Notes](#general-notes)
+- [Frame](#frame)
     - [Drill and Tap Guide](#drill-and-tap-guide)
     - [Assembly](#assembly)
-    - [Preloading T-Nuts](#preloading-square-t-nuts)
-- **[Z](#z)**
+    - [Preloading Square T-Nuts](#preloading-square-t-nuts)
+    - [Linear Rail insertion](#linear-rail-insertion)
+- [Z](#z)
     - [Z Mount Assembly](#z-mount-assembly)
     - [Z Tensioners](#z-tensioners)
-- **[Y](#y)**
-    - [Feet Assembly](#Feet-Assembly)
-    - [Motor Mount Assembly](#Motor-Mount-Assembly)
+- [Y](#y)
+    - [Feet Assembly](#feet-assembly)
+    - [Motor Mount Assembly](#motor-mount-assembly)
     - [Carriage](#carriage)
     - [Y Belt Installation and Tensioning](#y-belt-installation-and-tensioning)
     - [Bed](#bed)
-- **[X](#x)**
-     - [X Mounts](#x-mounts)
-     - [X Gantry](#x-gantry)
-     - [X Belt Installation](#x-belt-installation)
-- **[Belt Tension](#Belt-Tension)**
-- **[Endstops](#endstops)**
-- **[Probe](#probe)**
-- **[Cable Routing](#cable-routing)**
-<!--te-->
+- [X](#x)
+    - [X Mounts](#x-mounts)
+    - [X Gantry](#x-gantry)
+    - [X Belt Installation](#x-belt-installation)
+- [Belt Tension](#belt-tension)
+- [Endstops](#endstops)
+- [Probe](#probe)
+- [Cable Routing](#cable-routing)
+
 
 <br>
 
@@ -202,59 +201,36 @@ An optional pulley mod is available here: [[Y-Pulley-Mod]]*
 
 ### Carriage
 
-<br>
-
-:exclamation: Cutting, drilling, or sanding carbon fiber has to be done in a well ventilated space and wearing a respirator mask. Wetting the surface helps to minimize the airborne particles. Please research the safety recommendations regarding processing carbon fiber composites. 
-
-- Cut the extra pieces using a small handsaw, Dremel or Jigsaw.
-- Sand the places where the cuts were made.  
-
-![](Images/Log/c_a.jpg)  
-
-<br>
-
-- Use a file and sandpaper to round the holes in which the belt loops around, to avoid the possibility of the belt being cut by the sharp edge.
-  
-![](Images/Guide/filec.png)  
-
-<br>
-
-- Put the plates together and trace the outlines where the plates overlap using a visible pen.
-- Sand the overlapping areas that will make contact together.
-- Clean the surfaces very well using Isopropyl Alcohol.
-- Prepare a couple of screws, washers, clamps and Vaseline 
-- Add a thin layer of epoxy to one of the sanded areas. 
-- Position the pieces together precisely and clamp them.
-- Add Vaseline to the screws as an epoxy release agent, and secure the plates together, while double checking for alignment
-- Leave to cure according to the instructions.
-
-![](Images/Log/c_b.jpg) 
-
-<br>
+:arrow_right: **For the Carbon Fiber Bed Carriage assembly instructions please check out the [[CF-Carriage-Assembly]] guide.**
 
 ![](Images/Log/c_c.jpg) 
 
 <br>
 
-- Sand flat the mating side the Y cart mounts.
+#### Cart Mounts
+
+- Sand flat the mating side the Y cart mounts. Be careful to keep things flat and not change the 90 degree angle between the cart and the bed carriage planes
   
 ![](Images/Guide/sady.png)
 
-**Carriage Mounting**
+<br>
+
+#### Carriage Mounting
 
 Below are a couple of tips if you encounter any binding or misalignments during the Y carriage and cart mount installation:
 
-* On each side, tighten the carriage to the mount by tensioning the screws progressively, but tightening the middle screw a bit more each time so that the carriage won't bow.
+* On each side, tighten the carriage to the mount by tensioning the screws progressively, while tightening the middle screw a bit more each time so that the carriage won't bow.
 * After fully tightening, loosen the right side screws of the carriage to the cart mount just enough so things can self adjust (not totally loose or free). Move the carriage back and forth gently a few times.
-* Tighten the right side again, as recommended in the first point.
-* Loosen the right side screws between the cart mount and the cart just enough to self adjust. Move the carriage back and forth.
-* Tighten the mount to the cart.
+* Tighten the right side again, as recommended in the first step.  
+* Loosen the right side screws between the cart mount and the cart (linear bearing) just enough to self adjust. Move the carriage back and forth.  
+* Tighten the mount back to the cart.  
+* 
 <br>
 
 Try the following steps if the movement still binds:
 
-* Loosen up the right rail screws just enough so it can self adjust. Move the carriage front and back to align the rail to the opposite one. Tighten it back using the same amount of torque/turns and do not over tighten it.
-Move the cart and notice if there are individual binding spots. Adjust the torque of the screws between the rail and the extrusion in that location, and see if the binding improves.
+* Loosen up the right rail screws just enough so it can self adjust. Move the carriage front and back to align the rail to the opposite one. Tighten it back using the same amount of torque/turns for every screw and do not over tighten it.
+Move the cart and notice if there are individual binding spots. Adjust the torque of the screw in that location and see if the binding improves.
 
 <br>
 
