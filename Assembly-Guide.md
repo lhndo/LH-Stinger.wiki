@@ -248,7 +248,7 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 *Note: In the images below, the Y axis has a printed test carriage installed.*  
 
 ![](Images/Log/y_a.jpg)  
-![](Images/Log/y_a.jpg)  
+![](Images/Log/y_b.jpg)  
 
 
 
