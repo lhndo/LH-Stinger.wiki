@@ -177,7 +177,8 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
 
 > [!TIP]   
 > You can print (or make) a 0.2mm thin washer that mates with the inner ring of the outer bearing to help with this.  
-> Another way is to de-flange the pulleys (if possible) as described in the [Y Pulley Mod](Y-Pulley-Mod)
+> Another way is to de-flange the pulleys (if possible) as described in the [Y Pulley Mod](Y-Pulley-Mod)  
+
 
 ![](Images/Guide/y_shaft.png)
 
@@ -194,7 +195,7 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
 
 <br>
 
-An optional pulley mod is available here: [[Y-Pulley-Mod]]*
+An optional pulley mod is available here: **[[Y-Pulley-Mod]]**
 
 <br>
 
@@ -224,7 +225,7 @@ Below are a couple of tips if you encounter any binding or misalignments during 
 * Tighten the right side again, as recommended in the first step.  
 * Loosen the right side screws between the cart mount and the cart (linear bearing) just enough to self adjust. Move the carriage back and forth.  
 * Tighten the mount back to the cart.  
-* 
+
 <br>
 
 Try the following steps if the movement still binds:
