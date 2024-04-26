@@ -93,7 +93,7 @@ It is recommended to print these parts and refer to the CAD Printer assembly for
 ### Drill and Tap Guide
 
 * If your extrusions did not come pre-tapped, then the following areas will have to be tapped to accommodate M8 screws.
-* The brackets are usually not made to take M8 screws, so the holes marked in blue will have to be enlarged with a drill.    
+* The highlighted brackets are not made for M8 screws, so the holes marked in blue will have to be enlarged with a drill.    
 
 <br>
 
