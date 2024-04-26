@@ -34,8 +34,8 @@
 <br>
 
 
-**It is recommended to consult the **CAD Assemblies** before and during assembly process.  
-The models have been designed to reflect a real build as close as possible and will serve as your main reference guide.**
+***It is recommended to consult the **CAD Assemblies** before and during assembly process.  
+The models have been designed to reflect a real build as close as possible and will serve as your main reference guide.***
 
 >[!TIP]  
 > The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for this purpose.  
