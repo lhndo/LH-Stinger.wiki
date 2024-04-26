@@ -14,7 +14,7 @@ Videos/preferences.mp4
 
 ### Property Windows and Tree Navigation
 
-<video controls>
+<video width="320" height="240" controls>
   <source src="Videos/windows.mp4" type="video/mp4">
 </video>
 
