@@ -1,9 +1,10 @@
 - [General Notes](#general-notes)
+    - [Printed Guide Parts](#printed-guide-parts)
 - [Frame](#frame)
     - [Assembly Order](#assembly-order)
     - [Drill and Tap Guide](#drill-and-tap-guide)
     - [Main Frame](#main-frame)
-    - [Assembly Steps](#assembly-steps)
+    - [Frame Assembly Steps](#frame-assembly-steps)
     - [Preloading Square T-Nuts](#preloading-square-t-nuts)
     - [Linear Rail insertion](#linear-rail-insertion)
 - [Z](#z)
@@ -56,8 +57,11 @@ You can explore the **CAD Assemblies** by following the links below:
 
 <br>
 
+
+### Printed Guide Parts
+
 The [**STL**](https://github.com/lhndo/LH-Stinger/tree/main/STL) folder (and **Other Parts.3mf**) contains an additional set of parts designed to aid you during the assembly process. 
-It is recommended to print these parts and refer to the CAD for instructions on their usage.
+It is recommended to print these parts and refer to the CAD Printer assembly for instructions on their usage.
 
 <br>
 
@@ -105,10 +109,10 @@ Note that **Loctite** cannot touch printed parts, or they will degrade. Use it o
 #### Frame Squareness
 
 *The printer was design to be assembled using Die-Cast metal brackets. This will add extra rigidity to the assembly, and ensure that you don't have to rely on the precision of  extrusion cuts. 
-Even so, the quality of the brackets is important, and  checking for their squareness before assembly is recommended. Don't be afraid to shim parts where needed to achieve a square fit.*   
+Even so, the quality of the brackets is important, and  checking for their squareness before assembly is recommended. Don't be afraid to shim parts where needed to achieve a square fit!*   
 
 * Since the main frame is composed by only four extrusions, it is worth spending some extra time during assembly to ensure it is as square as possible.
-* The nature of the high preload rails require precise alignment and care. You will be able to notice small deviations during the carriage movements, and provide feedback if something is not right, or  binds.
+* The nature of the high preload rails require precise alignment and care. You will be able to notice small deviations during the carriage movements, and provide feedback if something is not right, or if it binds.
 * This is a by-product of the design decisions, and will ensure the printer is assembled as well as possible.
 
 *My most valuable tool during this process this has been an **Engineering Square**.*
@@ -119,11 +123,11 @@ You can find a link to the one I use in the bottom **Tools** section of the [**B
 
 <br>
 
-### Assembly Steps
+### Frame Assembly Steps
 
 * Start with the main bottom **3090 400mm** extrusion and attach the left  **3060 400mm** Z extrusion.
 * After these are square and fully tightened, preload the [required Square T-Nuts](#preloading-square-t-nuts) and attach the second Z extrusion.
-* Proceed with the rest of the preloaded Square T-Nuts and [insert the **MGN 12H 250mm** Z linear rails](#linear-rail-insertion) 
+* Proceed with the rest of the preloaded Square T-Nuts and [insert the **MGN 12H 250mm** Z linear rails](#linear-rail-insertion).
 * Insert the top **3030 400mm** extrusion with its set of preloaded Square T-Nuts
   * :exclamation: **The top needs to be tightened in such a way that it keeps the previous squareness in place, and doesn't add any forces that would shift things out of alignment**
 * Triple check the squareness between each member in the end.
@@ -154,7 +158,8 @@ You can find a link to the one I use in the bottom **Tools** section of the [**B
 * Attach the square t-nuts loosely to the rail, then slide the rail into the extrusion t-slot.   
 * **Z Axis** - Insert the rails before enclosing the frame with the top extrusion.
 * **Y Axis** - Insert the rails before adding the motor mounts at the end of the extrusion. 
-* Use the printed guides to help with the alignment of the rails. Try to mirror the exact steps, movements, and guide placement on both sides to ensure precise alignment.  
+* Use the printed guides to help with the alignment of the rails. 
+  * :exclamation: Try mirroring the exact steps, movements, and guide placement on both sides to ensure a precise alignment between the matching rails.  
 
 <br>
 
