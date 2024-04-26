@@ -1,15 +1,13 @@
-# Bed Heater
+
 **LH Stinger PI Bed heater Installation**  
 
 
 ## Contents:
 <!--ts-->
-- [Contents:](#contents)
-  - [General Tips](#General-Tips)
-  - [Soldering](#Soldering)
-  - [Mounting](#Mounting)
-  - [Thermistor](#Thermistor)
-  - [Adhesive Curing](#Adhesive-Curing)
+- [Soldering](#soldering)
+- [Mounting](#mounting)
+- [Thermistor](#thermistor)
+- [Adhesive Curing](#adhesive-curing)
 
 
 <br>

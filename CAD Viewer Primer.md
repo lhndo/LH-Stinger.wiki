@@ -1,5 +1,3 @@
-# CAD Viewer Primer
-
 You can view the CAD Assemblies in your browser and follow them along during the assembly process. 
 
 [**Printer - Online CAD Viewer**  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c995e544902a3da36e0?mode=embed)  
@@ -11,27 +9,27 @@ You can view the CAD Assemblies in your browser and follow them along during the
 
 ### Preferences Setup
 
-![](Videos/preferences.mp4)
+Videos/preferences.mp4
 
 
 ### Property Windows and Tree Navigation
 
-![](Videos/windows.mp4)
+Videos/windows.mp4
 
 
 ### Model Explode and Component Identification
 
-![](Videos/explode.mp4)
+Videos/explode.mp4
 
 
 ### Isolating Hardware Parts
 
-![](Videos/hardware.mp4)
+Videos/hardware.mp4
 
 
 ### Measurements and Cross Sections
 
-![](Videos/measurements.mp4)
+Videos/measurements.mp4
 
 
 <br>

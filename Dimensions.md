@@ -1,4 +1,4 @@
-## Footprint
+
 
 #### Configuration: 200mm Bed
 Footprint: 46cm x 46.7cm

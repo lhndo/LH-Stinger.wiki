@@ -1,4 +1,4 @@
-# Y Pulley Mod  
+
 <br>
 
 :exclamation: Note: The removal of the pulley's outer ring is optional.  

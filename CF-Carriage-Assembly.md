@@ -1,4 +1,3 @@
-# Carbon Fiber Bed Carriage Assembly
 
 <br>
 
