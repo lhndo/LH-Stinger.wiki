@@ -11,7 +11,7 @@
     - [Feet Assembly](#feet-assembly)
     - [Motor Mount Assembly](#motor-mount-assembly)
     - [Carriage](#carriage)
-    - [Y Belt Installation and Tensioning](#y-belt-installation-and-tensioning)
+    - [Y Belt Installation](#y-belt-installation)
     - [Bed](#bed)
 - [X](#x)
     - [X Mounts](#x-mounts)
@@ -33,19 +33,16 @@
 > Please ensure you read the [**Safety**](Safety) section of this guide. 
 <br>
 
-<br>
 
-
-It is recommended to consult the **CAD Assemblies** before and during assembly process.  
-The models have been designed to reflect a real build as close as possible and will serve as your main reference guide.
+**It is recommended to consult the **CAD Assemblies** before and during assembly process.  
+The models have been designed to reflect a real build as close as possible and will serve as your main reference guide.**
 
 >[!TIP]  
 > The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for this purpose.  
 <br>
 
 
-You can view the models by following the links below:
-
+You can explore the **CAD Assemblies** by following the links below:
 
 [**Printer** - Online CAD Viewer  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c995e544902a3da36e0?mode=embed)  
 [**Toolhead** - Online CAD Viewer  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c997cd77d01dc404337?mode=embed)  
@@ -126,8 +123,6 @@ It is recommended to print these parts and refer to the CAD for instructions on 
 
 # Z
 
-<br>
-
 ### Z Mount Assembly
 
 <br>
@@ -158,12 +153,15 @@ Right Mount:
 
 ![](Images/Guide/z_tension_mark.png)
 
+<br>
+
 Assembly Cross Section and Hardware:
 
 ![](Images/Guide/z_tensioner_cross.jpg)
 ![](Images/Guide/z_cross.png)
 
-Note: Add touch of glue to permanently lock the tensioning screw to the retaining hex nut.
+> [~TIP]
+>  Add touch of glue to permanently lock the tensioning screw to the retaining hex nut.
   
 
 <br>
@@ -198,7 +196,7 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
 
 <br>
 
-**Motor Pulley**  
+**Motor Pulley Setup**  
 
 - Insert the bearing into the mount.  
 - Attach the pulley to the shaft and _**leave a very small gap not to rub with the stepper motor's face**_.  
@@ -279,8 +277,9 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 <br>
 
-### Y Belt Installation and Tensioning 
+### Y Belt Installation
 
+<br>
 
 :arrow_right: **For the bed heater installation instructions please check the [[Belt Installation Y Axis]] guide.**
 
@@ -350,7 +349,7 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
   
   <br>
 
-*Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to attaching it to the mounts.*  
+***Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to attaching it to the mounts.***  
 
 
 ![](Images/Guide/x1.png)
@@ -398,7 +397,8 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 <br>
 
-* If the belt is too difficult to insert, then try coating it with some soap and water. 
+>[!TIP]
+> If the belt is too difficult to insert, then try coating it with some soap and water. 
 
 ![](Images/Guide/x_belt.png)
 
@@ -412,7 +412,7 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 <br>
 
-* Pease refer to the following guide for setting up the belt tension: **[Belt Tension](Tuning#Belt-Tension)**  
+:arrow_right: **Pease refer to the following guide for setting up the belt tension: **[Belt Tension](Tuning#Belt-Tension)****  
 
 <br>
 
@@ -441,6 +441,8 @@ The following steps will ensure that the probe dock is properly set to work with
 2. Move the toolhead over the probe location, and lower the X gantry until the point where it touches the Z endswitch (3)
 3. Adjust the dock height (2) so that the probe magnets engage with the Toolhead dock (4)
 
+<br>
+
 ![](Images/Guide/probe.png)
 
 <br>
@@ -448,7 +450,7 @@ The following steps will ensure that the probe dock is properly set to work with
 
 # Cable Routing
 
-➡️  Please check the [LH Stinger CAD](https://github.com/lhndo/LH-Stinger/tree/main/CAD/Printer) mode for the recommended cable routing setup. 
+➡️  Please check the [Printer CAD](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c995e544902a3da36e0?mode=embed) assembly for the recommended cable routing setup. 
 
 ![](Images/Guide/p1.JPEG)
 ![](Images/Guide/p2.JPEG)
