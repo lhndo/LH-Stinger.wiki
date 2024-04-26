@@ -134,6 +134,8 @@ It is recommended to print these parts and refer to the CAD for instructions on 
 
 :exclamation: **The printed parts have markings on them to help with alignment and installation.**
 
+<br>
+
 Left Mount:
 ![](Images/Guide/z_mount_mark.png)
 
@@ -354,7 +356,7 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 ![](Images/Guide/x1.png)
 ![](Images/Guide/x2.png)
 
-
+<br>
 
 ### X Gantry
 
