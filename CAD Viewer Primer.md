@@ -15,12 +15,12 @@ Videos/preferences.mp4
 ### Property Windows and Tree Navigation
 
 <video controls>
-  <source src="https://github.com/lhndo/LH-Stinger/Videos/preferences.mp4" type="video/mp4">
+  <source src="https://github.com/lhndo/LH-Stinger/wiki/Videos/preferences.mp4" type="video/mp4">
 </video>
 
-https://github.com/lhndo/LH-Stinger/Videos/preferences.mp4
+https://github.com/lhndo/LH-Stinger/wiki/Videos/preferences.mp4
 
-![](https://github.com/lhndo/LH-Stinger/Videos/preferences.mp4)
+![](https://github.com/lhndo/LH-Stinger/wiki/Videos/preferences.mp4)
 
 
 ### Model Explode and Component Identification
