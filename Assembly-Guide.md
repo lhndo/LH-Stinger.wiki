@@ -25,32 +25,46 @@
 
 <br>
 
+# General Notes
+
+<br>
+
 >[!IMPORTANT]  
 > Please ensure you read the [**Safety**](Safety) section of this guide. 
 <br>
 
-# General Notes
+<br>
 
-It is recommended to load the [**CAD Models**](https://github.com/lhndo/LH-Stinger/tree/main/CAD) into the **Online Viewer** or **Fusion 360**  and study them closely before and during assembly.  
+
+It is recommended to consult the **CAD Assemblies** before and during assembly process.  
 The models have been designed to reflect a real build as close as possible and will serve as your main reference guide.
 
-If you don't have access to **Fusion 360**, then you can download a free version for personal use from here: https://www.autodesk.com/products/fusion-360/personal
+>[!TIP]  
+> The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for this purpose.  
+<br>
 
 
-As an alternative, you can use the following **Online CAD Viewers** in your browser.
-Inside the viewer you can open the *model browser* to identify the components needed.
+You can view the models by following the links below:
 
-[**Printer - Online CAD Viewer**  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c995e544902a3da36e0?mode=embed)  
-[**Toolhead - Online CAD Viewer**  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c997cd77d01dc404337?mode=embed)  
-[**Ebox - Online CAD Viewer**  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c99017bc93465881edb?mode=embed)  
 
-The [**STL**](https://github.com/lhndo/LH-Stinger/tree/main/STL) folder (and **Other Parts.3mf**) contains an additional set of parts designed to aid you during the assembly process. It is recommended to print these parts and refer to the CAD for instructions on their usage.
+[**Printer** - Online CAD Viewer  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c995e544902a3da36e0?mode=embed)  
+[**Toolhead** - Online CAD Viewer  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c997cd77d01dc404337?mode=embed)  
+[**Ebox** - Online CAD Viewer  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c99017bc93465881edb?mode=embed)   
+
+<br>
+
+*Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) server to ask for advice, or to study other **LH Stinger [**Build Logs**](https://github.com/lhndo/LH-Stinger/wiki/Build-Log)**.*  
+
+<br>
+
+The [**STL**](https://github.com/lhndo/LH-Stinger/tree/main/STL) folder (and **Other Parts.3mf**) contains an additional set of parts designed to aid you during the assembly process. 
+It is recommended to print these parts and refer to the CAD for instructions on their usage.
 
 ![frame drill guide](Images/Guide/extras.png)
 
 <br>
 
-Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) server to ask for advice, or to study other **LH Stinger [**Build Logs**](https://github.com/lhndo/LH-Stinger/wiki/Build-Log)**.  
+
 
 # Frame
 

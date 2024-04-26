@@ -1,5 +1,6 @@
 ## [[Assembly Guide]]
 ## **[[CAD Viewer Primer]]**  
+## **[[Safety]]** 
 ## **[[Toolhead]]**  
 ## **[CF Carriage](CF-Carriage-Assembly)** 
 ## **[[Bed Heater]]** 
@@ -7,7 +8,7 @@
 ## **[[Ebox]]** 
 ## **[[Aux Fan]]** 
 ## **[[Tuning]]** 
-## **[[Safety]]** 
+
 
 <br>
 
