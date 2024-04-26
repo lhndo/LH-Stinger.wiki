@@ -202,7 +202,7 @@ Assembly Cross Section and Hardware:
 ![](Images/Guide/z_tensioner_cross.jpg)
 ![](Images/Guide/z_cross.png)
 
-> [~TIP]
+> [!TIP]
 >  Add touch of glue to permanently lock the tensioning screw to the retaining hex nut.
   
 
