@@ -53,7 +53,9 @@ You can explore the **CAD Assemblies** by following the links below:
 
 <br>
 
-*Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) server to ask for advice, or to study other **LH Stinger [**Build Logs**](https://github.com/lhndo/LH-Stinger/wiki/Build-Log)**.*  
+Additional images from the **LH Stinger** prototype build are available in the **[[Build Log]]** section.
+
+*Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) server to ask for advice, or to study other **LH Stinger** builds.*  
 
 <br>
 
