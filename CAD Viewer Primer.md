@@ -14,7 +14,13 @@ Videos/preferences.mp4
 
 ### Property Windows and Tree Navigation
 
+<video controls>
+  <source src="Videos/windows.mp4" type="video/mp4">
+</video>
+
 Videos/windows.mp4
+
+![](Videos/windows.mp4)
 
 
 ### Model Explode and Component Identification
