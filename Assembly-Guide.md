@@ -60,6 +60,8 @@ You can view the models by following the links below:
 The [**STL**](https://github.com/lhndo/LH-Stinger/tree/main/STL) folder (and **Other Parts.3mf**) contains an additional set of parts designed to aid you during the assembly process. 
 It is recommended to print these parts and refer to the CAD for instructions on their usage.
 
+<br>
+
 ![frame drill guide](Images/Guide/extras.png)
 
 <br>
@@ -68,17 +70,27 @@ It is recommended to print these parts and refer to the CAD for instructions on 
 
 # Frame
 
+<br>
+
 ### Drill and Tap Guide
 
 * If your extrusions did not come pre-tapped, then the following areas will have to be tapped to accommodate M8 screws.
 * The brackets are usually not made to take M8 screws, so the holes marked in blue will have to be enlarged with a drill.    
 
+<br>
+
 ![frame drill guide](Images/frame_drill_guide.png)
+
+<br>
 
 ### Assembly
 
+<br>
+
 * Due to the modular nature of the design, you are free to build the main assemblies in any order you like.
 * My personal preference was the build them in the following sequence: EBox, Toolhead, Main Frame, X axis, Y axis.
+
+<br>
 
 ![assemblies](Images/Guide/assemblies.png)
 
@@ -86,6 +98,7 @@ It is recommended to print these parts and refer to the CAD for instructions on 
 
 ### Preloading Square T-Nuts 
 
+<br>
 
 * Preload the following Square T-Nuts before closing the extrusion members.  
 
@@ -113,6 +126,7 @@ It is recommended to print these parts and refer to the CAD for instructions on 
 
 # Z
 
+<br>
 
 ### Z Mount Assembly
 
@@ -126,11 +140,13 @@ Left Mount:
 Right Mount:
 ![](Images/Guide/z_mount_mark_R.png)
 
+<br>
 
 * Please consult the diagram below for the Z Bearing Stack Assembly 
 
 ![](Images/Guide/z_bearing_stack.png)
 
+<br>
 
 ### Z Tensioners
 
@@ -152,6 +168,7 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
 
 # Y
 
+<br>
 
 ### Feet Assembly
 <br>
@@ -161,11 +178,16 @@ Note: Add touch of glue to permanently lock the tensioning screw to the retainin
 
 ![](Images/Guide/feet.JPEG)  
 
+<br>
+
 ### Motor Mount Assembly
+
 <br>
 
 
 ![](Images/Guide/y_mount_screw.png)
+
+<br>
 
 > [!TIP] 
 > For ease of installation, you can pre-insert the small screw that attaches the stepper and secure it temporarily with a hex nut. This is later tightened into the stepper motor though the side access hole.  
@@ -216,6 +238,8 @@ An optional pulley mod is available here: **[[Y-Pulley-Mod]]**
 
 ### Carriage
 
+<br>
+
 :arrow_right: **For the Carbon Fiber Bed Carriage assembly instructions please check out the [[CF-Carriage-Assembly]] guide.**
 
 ![](Images/Log/c_c.jpg) 
@@ -224,6 +248,8 @@ An optional pulley mod is available here: **[[Y-Pulley-Mod]]**
 
 #### Cart Mounts
 
+<br>
+
 - Sand flat the mating side the Y cart mounts. Be careful to keep things flat and not change the 90 degree angle between the cart and the bed carriage planes
   
 ![](Images/Guide/sady.png)
@@ -231,6 +257,8 @@ An optional pulley mod is available here: **[[Y-Pulley-Mod]]**
 <br>
 
 #### Carriage Mounting
+
+<br>
 
 Below are a couple of tips if you encounter any binding or misalignments during the Y carriage and cart mount installation:
 
@@ -258,7 +286,6 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 <br>
   
 
-
 *Note: In the images below, the Y axis has a printed test carriage installed.*  
 
 ![](Images/Log/y_a.jpg)  
@@ -274,11 +301,15 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 ### Bed 
 
+<br>
+
 >[!CAUTION]
 > :exclamation: **Double check if there is enough clearance between the bed and the heater. Insert spacers or washers to increase the distance to a safe margin where there is no change of the heater rubbing with the screws.  
 >If the screws come into contact with the bed heater, they will rub the polyimide layer, cause a short and start a fire!**  
 
 ![](Images/Guide/heatershort.png)  
+
+<br>
 
 * At minimum use one 3mm CF spacer + 1mm washer and check for clearance. Best to use 2x 3mm CF spacers.
 
