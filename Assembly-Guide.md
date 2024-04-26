@@ -1,7 +1,9 @@
 - [General Notes](#general-notes)
 - [Frame](#frame)
+    - [Assembly Order](#assembly-order)
     - [Drill and Tap Guide](#drill-and-tap-guide)
-    - [Assembly](#assembly)
+    - [Main Frame](#main-frame)
+    - [Assembly Steps](#assembly-steps)
     - [Preloading Square T-Nuts](#preloading-square-t-nuts)
     - [Linear Rail insertion](#linear-rail-insertion)
 - [Z](#z)
@@ -69,6 +71,21 @@ It is recommended to print these parts and refer to the CAD for instructions on 
 
 <br>
 
+
+### Assembly Order
+
+<br>
+
+* Due to the modular nature of the design, you are free to build the main assemblies in any order you like.
+* My personal preference was the build them in the following sequence: **EBox**, **Toolhead**, **Main Frame**, **X Axis**, **Y Axis**.
+
+<br>
+
+![assemblies](Images/Guide/assemblies.png)
+
+<br>
+
+
 ### Drill and Tap Guide
 
 * If your extrusions did not come pre-tapped, then the following areas will have to be tapped to accommodate M8 screws.
@@ -80,16 +97,36 @@ It is recommended to print these parts and refer to the CAD for instructions on 
 
 <br>
 
-### Assembly
+### Main Frame
+
+It is recommended to use **Threadlocker** for the screws part of the **Frame** assembly. 
+Note that **Loctite** cannot touch printed parts, or they will degrade. Use it only  for the large metal to metal assemblies.
+
+#### Frame Squareness
+
+*The printer was design to be assembled using Die-Cast metal brackets. This will add extra rigidity to the assembly, and ensure that you don't have to rely on the precision of  extrusion cuts. 
+Even so, the quality of the brackets is important, and  checking for their squareness before assembly is recommended. Don't be afraid to shim parts where needed to achieve a square fit.*   
+
+* Since the main frame is composed by only four extrusions, it is worth spending some extra time during assembly to ensure it is as square as possible.
+* The nature of the high preload rails require precise alignment and care. You will be able to notice small deviations during the carriage movements, and provide feedback if something is not right, or  binds.
+* This is a by-product of the design decisions, and will ensure the printer is assembled as well as possible.
+
+*My most valuable tool during this process this has been an **Engineering Square**.*
+
+![assemblies](Images/Guide/esquare.png)
+
+You can find a link to the one I use in the bottom **Tools** section of the [**BOM**](https://docs.google.com/spreadsheets/d/1s8ulLfThmbuy1G_40MvkXXL2oVx9PZhvpAY9hMxqYbg/edit#gid=820214732)
 
 <br>
 
-* Due to the modular nature of the design, you are free to build the main assemblies in any order you like.
-* My personal preference was the build them in the following sequence: EBox, Toolhead, Main Frame, X axis, Y axis.
+### Assembly Steps
 
-<br>
-
-![assemblies](Images/Guide/assemblies.png)
+* Start with the main bottom **3090 400mm** extrusion and attach the left  **3060 400mm** Z extrusion.
+* After these are square and fully tightened, preload the [required Square T-Nuts](#preloading-square-t-nuts) and attach the second Z extrusion.
+* Proceed with the rest of the preloaded Square T-Nuts and [insert the **MGN 12H 250mm** Z linear rails](#linear-rail-insertion) 
+* Insert the top **3030 400mm** extrusion with its set of preloaded Square T-Nuts
+  * :exclamation: **The top needs to be tightened in such a way that it keeps the previous squareness in place, and doesn't add any forces that would shift things out of alignment**
+* Triple check the squareness between each member in the end.
 
 <br>
 
