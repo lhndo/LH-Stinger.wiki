@@ -15,12 +15,12 @@ Videos/preferences.mp4
 ### Property Windows and Tree Navigation
 
 <video width="320" height="240" controls>
-  <source src="Videos/windows.mp4" type="video/mp4">
+  <source src="/Videos/windows.mp4" type="video/mp4">
 </video>
 
-Videos/windows.mp4
+/Videos/windows.mp4
 
-![](Videos/windows.mp4)
+![](/Videos/windows.mp4)
 
 
 ### Model Explode and Component Identification
