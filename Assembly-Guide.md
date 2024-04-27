@@ -131,7 +131,7 @@ You can find a link to the one I use in the bottom **Tools** section of the [**B
 * After these are square and fully tightened, preload the [required Square T-Nuts](#preloading-square-t-nuts) and attach the second Z extrusion.
 * Proceed with the rest of the preloaded Square T-Nuts and [insert the **MGN 12H 250mm** Z linear rails](#linear-rail-insertion).
 * Insert the top **3030 400mm** extrusion with its set of preloaded Square T-Nuts
-  * :exclamation: **The top needs to be tightened in such a way that it keeps the previous squareness in place, and doesn't add any forces that would shift things out of alignment**
+  * :exclamation: **The top needs to be tightened in such a way that it keeps the previous squareness in place, and doesn't add any forces that would shift things out of alignment. Don't use the top extrusion to bring things into alignment.**
 * Triple check the squareness between each member in the end.
 
 <br>
