@@ -21,6 +21,8 @@
 ![octopus wiring](Images/ebox_wiring.png)
 ![](Images/Guide/wire_back.png)
 
+_Note: The WAGO connector holders are attached with strong double sided mounting tape._
+
 #### Configuration Notes
 
  ⚠️ Lower the stepper current from 1.6A to 1A if testing the printer with the Ebox door open and no active cooling. You might experience shutdown driver errors otherwise.
