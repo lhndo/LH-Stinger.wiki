@@ -1,6 +1,9 @@
 ## Contents:
+- [Contents:](#contents)
 - [CAD](#cad)
 - [Octopus Pro Wiring](#octopus-pro-wiring)
+  - [Wiring Diagram](#wiring-diagram)
+  - [Configuration Notes](#configuration-notes)
 - [Assembly](#assembly)
 - [Tips](#tips)
 
@@ -23,9 +26,25 @@
 
 _Note: The WAGO connector holders are attached with strong double sided mounting tape._
 
-#### Configuration Notes
 
- ⚠️ Lower the stepper current from 1.6A to 1A if testing the printer with the Ebox door open and no active cooling. You might experience shutdown driver errors otherwise.
+<br>
+
+### Wiring Diagram  
+
+![LHS Ebox Power Wiring Diagram](Images/LHS%20Power%20Wiring.png)
+
+<br>
+
+### Configuration Notes
+
+
+**Stepper Jumpers**:
+
+* The steppers are set up in the default configurations with  all four jumpers set to **SPI** mode
+*  **X**, **Y** and **Y1** drivers have their power jumper set to the **Motor Pwr** (36V) position 
+
+
+![Drivers Jumpers](Images/Guide/driver.png)
 
 **Stepper Mapping**:
 
@@ -39,6 +58,10 @@ _Note: The WAGO connector holders are attached with strong double sided mounting
 |**E**|*Extruder Motor*|  
 
 <br>
+
+ ⚠️ Lower the stepper current from 1.6A to 1A if testing the printer with the Ebox door open and no active cooling. You might experience shutdown driver errors otherwise.
+
+ <br>
 
 **MAX31865**:
 
