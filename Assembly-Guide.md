@@ -384,11 +384,10 @@ The following steps are done off the printer:
 * Insert the belt loop retaining screw that threads directly into the plastic 
 * Leave the other side of the belt free until instructed to do otherwise
 
+![](Images/Guide/x_belt.png)
+
 > [!NOTE]
 >  To make threading and setup process easier, it is recommended to carefully follow the mounting process described in the **X Gantry** section below. 
-
-
-![](Images/Guide/x_belt.png)
 
 <br>
 
