@@ -381,9 +381,11 @@ The following steps are done off the printer:
 * Coat the belt loop with water (and soap) to make the insertion easier
 * Push it in using pliers if it doesn't go in easily
 * When you think you are done, you can insert a hex key into the hole and pull the belt to check if it's looped all the way into the cavity.
-* You can now insert the retaining screw that threads directly into the plastic 
+* Insert the belt loop retaining screw that threads directly into the plastic 
+* Leave the other side of the belt free until instructed to do otherwise
 
-Note: To make threading and setup process easier, it is recommended to carefully follow the mounting process described in the **X Gantry** section below. 
+> [!NOTE]
+>  To make threading and setup process easier, it is recommended to carefully follow the mounting process described in the **X Gantry** section below. 
 
 
 ![](Images/Guide/x_belt.png)
@@ -450,8 +452,8 @@ Note: To make threading and setup process easier, it is recommended to carefully
 * Slide in the toolhead cart onto the rail, but do not attach it to the belt module 
 * Insert the X extrusion into the mounts
 * Push the X belt into the bottom extrusion groove
-* Check the left and right spacings and make sure they are even.
-* Press down to ensure that it sits flat, then pull it towards the front so it's aligned against with mount's front wall
+* Check the left and right spacings to make sure they are even
+* Press down the extrusion to ensure that it sits flat, then pull it towards the front so it's aligned against with mount's front wall
 * Loosely attach the screws. We want the extrusion to be able to tilt freely
 * Attach the endstop mount. Leave a small gap on the left side to account for the extrusion tilt motion 
 * Ensure that the screws sit on washers, and then tighten them in the following order: 1,4,2,3
