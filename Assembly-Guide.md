@@ -404,7 +404,7 @@ The following steps are done off the printer:
 > [!TIP]
 >  If the belt insertion is difficult, you can insert a hex key though the front small hole to push out the idler shaft. This will give you more space to do this operation.
 >  Keep the hex inserted and thread in the belt.
->  Insert the idler shaft back in while pushing out the hex key .
+>  Insert the idler shaft back in while pushing out the hex key.
 
 
 ![](Images/Guide/x3.png)
@@ -466,7 +466,7 @@ The following steps are done off the printer:
 
 <br>
 
-When you have the printer setup and running, please do the following procedure:
+When you have the printer setup and running, please repeat the following procedure:
 
 * Loosen the 4 screws securing the X gantry
 * Run a Home and Z tilt procedure in klipper (**QD HOME TILT** macro)
