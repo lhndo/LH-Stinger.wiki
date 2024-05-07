@@ -127,7 +127,7 @@ The _**MAX_FAN**_ dropdown contains a extensive links of controls that can overr
 #### Controls:
 
 * **MAX_FAN** (0-100%) caps the fan speed to the maximum percentage set 
-* **FAN_MULTIPLIER** multiplies the slicers set fan speed by a factor
+* **FAN_MULTIPLIER** (0.0 - 1.0) multiplies the slicers set fan speed by a factor
 * **MANUAL_FAN/AUX** takes total control over the fan speeds, and has the following behavior:
   * **-1** disables the manual fan control
   *  **0** turns fan off
