@@ -144,6 +144,12 @@ You can find a link to the one I use in the bottom **Tools** section of the [**B
 
 ![Nut Preloading](Images/Guide/nut_preload.jpg)
 
+
+> [!TIP]
+> If the frame members are not closed on both sides, it is then easier to pre-load the sub-assemblies that use T-nuts by loosely attaching the screws and sliding them in.
+
+![Nut Preloading](Images/Guide/preload.png)
+
 <br>
 
 - Use the printed inserts to hold the square T-nuts into position. You can move the inserts using a hex key inserted into the circular hole.  
