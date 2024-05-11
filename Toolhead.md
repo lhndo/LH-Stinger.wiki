@@ -32,7 +32,7 @@
 
 - Clean up any excess plastic from the holes and check the diameter before inserting the magnets. A 6mm drill bit can be helpful in this case. 
 - Getting the magnets stuck in the wrong place during insertion is not easiest thing to deal with. 
-  - In case this happens and you can absolutely not position them, you can try heating up the magnet with a soldering iron and then pushing it in place.
+  - In case this happens and you can absolutely not position them, try heating up the magnet with a soldering iron and then push it in place.
 
 ##### Installation
 
