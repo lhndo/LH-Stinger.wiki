@@ -523,7 +523,7 @@ The following steps will ensure that the probe dock is properly set to work with
 
 <br>
 
-Please see the following guide for the Probe installation on the Toolhead side:  **(Toolhead Probe)[Toolhead#probe]**
+Please see the following guide for the Probe installation on the Toolhead side:  **(Toolhead Probe)[[Toolhead#probe]]**
 
 <br>
 
