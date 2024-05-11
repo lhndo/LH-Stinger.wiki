@@ -40,7 +40,7 @@ _Note: The WAGO connector holders are attached with strong double sided mounting
 
 **Stepper Jumpers**:
 
-* The steppers are set up in the default configurations with  all four jumpers set to **SPI** mode
+* The steppers (**TMC2240**) are set up in the default configurations with  all four jumpers set to **SPI** mode
 *  **X**, **Y** and **Y1** drivers have their power jumper set to the **Motor Pwr** (36V) position 
 
 
