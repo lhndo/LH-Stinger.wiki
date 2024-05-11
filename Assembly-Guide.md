@@ -22,7 +22,7 @@
     - [X Gantry](#x-gantry)
 - [Belt Tension](#belt-tension)
 - [Endstops](#endstops)
-- [Probe](#probe)
+- [Probe Dock](#probe-dock)
 - [Cable Routing](#cable-routing)
 
 
@@ -509,7 +509,7 @@ When you have the printer setup and running, please repeat the following procedu
 
 <br>
 
-# Probe
+# Probe Dock
 
 The following steps will ensure that the probe dock is properly set to work with the default parameters set in the configuration (**quickdrawprobe.cfg**)
 
@@ -523,6 +523,9 @@ The following steps will ensure that the probe dock is properly set to work with
 
 <br>
 
+Please see the following guide for the Probe installation on the Toolhead side:  **[[Toolhead#probe]]**
+
+<br>
 
 # Cable Routing
 
