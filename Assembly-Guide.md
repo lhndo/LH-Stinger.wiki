@@ -476,7 +476,7 @@ When you have the printer setup and running, please repeat the following procedu
 
 * Run a Home and Z tilt procedure in Klipper (**QD HOME TILT** macro)
 * After the Z tilt has been set and the gantry is aligned to the bed, keep the steppers engaged.
- * Loosen the screws securing the X gantry and redo the extrusion setting and tightening steps described above.
+* Loosen the screws securing the X gantry and redo the extrusion setting by following the installation and tightening steps described above.
 
 <br>
 
