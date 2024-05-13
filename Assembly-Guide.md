@@ -474,9 +474,11 @@ The following steps are done off the printer:
 
 When you have the printer setup and running, please repeat the following procedure:
 
-* Loosen the 4 screws securing the X gantry
-* Run a Home and Z tilt procedure in klipper (**QD HOME TILT** macro)
-* After the Z tilt has been set and the gantry is aligned to the bed, start tightening the screws using the recommended order and torque described above
+* Run a Home and Z tilt procedure in Klipper (**QD HOME TILT** macro)
+* After the Z tilt has been set and the gantry is aligned to the bed, keep the steppers engaged.
+ * Loosen the screws securing the X gantry and redo the extrusion setting and tightening steps described above.
+
+<br>
 
 ❗ Please check the torque of the screws from time to time. It is possible that they will tighten themselves due to the gantry tilt motion.   
 
