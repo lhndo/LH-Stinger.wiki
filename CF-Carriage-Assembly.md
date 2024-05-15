@@ -22,6 +22,16 @@
 
 ## Epoxy
 
+>[!CAUTION]
+> Make sure the carriage plates are oriented the right way before gluing them together
+>
+> ![](Images/Guide/plate.png)  
+
+
+<br>
+
+**Steps:**
+
 - Put the plates together and trace the outlines where the plates overlap using a visible pen.
 - Sand the overlapping areas that will make contact together.
 - Clean the surfaces very well using Isopropyl Alcohol.
