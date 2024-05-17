@@ -84,14 +84,14 @@
 ### Bowden Length
 <br>
 
-Toolhead
+**Toolhead**
 
 - ~12.30 mm for Orbiter 2.0 and Dragon HF
 - Flat cut on the hotend side, tapered bore on the extruder side.
   
 ![](Images/Guide/bowden.JPEG)
 
-Reverse Bowden
+**Reverse Bowden**
 
 - 60 cm
 
