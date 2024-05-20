@@ -176,7 +176,8 @@ This procedure will require adjusting the cart mounts position and shimming the 
 
 **Procedure**
 
->[!NOTE] Though this procedure we'll be disregarding the left vs right side alignment and focus only on the front vs back alignment for each side. 
+>[!NOTE] 
+> Though this procedure we'll be disregarding the left vs right side alignment and focus only on the front vs back alignment for each side. 
 >The alignment between the left and right sides is done automatically by Z-Tilt procedure.
 >Ignore the values of the extreme corners as well. 
 
@@ -203,7 +204,8 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 
 <br>
 
->[!WARNING] Do not try to tram the bed by removing the washers or spacers from the initial printer setup. You can risk damaging the PI bed heater if it comes in contact with the screws under the bed, resulting in a potential fire risk. 
+>[!WARNING] 
+>Do not try to tram the bed by removing the washers or spacers from the initial printer setup. You can risk damaging the PI bed heater if it comes in contact with the screws under the bed, resulting in a potential fire risk. 
 >It is always recommended to increase the bed to carriage spacing instead of trying to lower it.
 
 ![Bed flatness](Images/Guide/flatness.png)
@@ -214,8 +216,8 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 > The final results can be deceiving based on the color visualization and Z-max scale.  
 > Always observe the Range value. A range between 0.1 and 0.2 will give good results.  
 > <br>
-> Putting some effort into this process can give good results. The CF plate assembly can be very forgiving to tramming, and maintains the same flatness during heat cycles due to the very low thermal expansion of the CFRP characteristics.
-><br>
+> Putting some effort into this process can give good results. The CF plate assembly can be very forgiving to tramming, and maintains the same flatness during heat cycles due to the very low thermal expansion of the CFRP characteristics.  
+> <br>
 > Do not get carried away with this process right after setting up the printer. Parts need to settle down and you might have to do other adjustments that might require removing the bed plate. Aim for something satisfactory and come back and redo this process later on.  
 
 <br>
