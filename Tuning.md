@@ -1,5 +1,6 @@
 # Contents
 
+- [Contents](#contents)
 - [Belt Tension](#belt-tension)
 - [AWD Y Stepper Motor Sync](#awd-y-stepper-motor-sync)
     - [When to Tension](#when-to-tension)
@@ -21,7 +22,7 @@
 - The recommended belt tensions are the following:  
 
 **X - 108hz**  (Carriage all the way to the left)  
-**Y - 111hz**  (Carriage all the way to the back)  
+**Y - 112hz**  (Carriage all the way to the back)  
 **Z - 90hz**   (Pluck the rear belt segment)  
 
 <br>
@@ -92,6 +93,11 @@ New setups in which the belt tensioners or the mounts have not settled in their 
 * Disable the steppers
 
  You can follow the steps described in the beginning of the page to check if the sync procedure was successful.  
+
+ **Troubleshooting**:
+
+ If your belt **frequency changes** between enabled and disabled steppers stages **when your pulley is loose**, that means that the **pulley is stuck** on the shaft.  
+ In this case, while the steppers are enabled, nudge the pulley with the hex key inserted into the grub screw and try to match the frequency of the disabled steppers state. 
 
 <br>
 
@@ -165,45 +171,83 @@ Note: When printing with higher nozzle temperatures, reaching 300C, you will hav
 
 While the Z Tilt procedure takes care of the X bed to gantry alignment (to a certain point), the bed requires to be trammed on the Y axis for optimal bed flatness. This will ensure alignment between the bed plate and the direction of motion.  
 
-This procedure will require shimming the bed screws with washers, paper, or other materials that not creep under heat. Just ensure that the diameter of the shim is small enough not to damage the PI heater.
+This procedure will require adjusting the cart mounts position and shimming the bed screws with washers, paper, or other materials that not creep under heat. Just ensure that the outer diameter of the shim is small enough not to damage the PI heater.
+
+
+**Procedure**
+
+>[!NOTE] Though this procedure we'll be disregarding the left vs right side alignment and focus only on the front vs back alignment for each side. 
+>The alignment between the left and right sides is done automatically by Z-Tilt procedure.
+>Ignore the values of the extreme corners as well. 
 
 * Run a home and tilt process by using the "**QD HOME TILT**" macro
 * Generate a bed mesh
 
+
 ![Extrusion Test](Images/Guide/tram.png)
 
-* Looking from the Y axis, take note of the Z values of the points marked above (hover the mouse cursor over the points to read the values).
-* You would want for the A1 and A2 point to match, same as with B1 and B2.
+* Looking at the Y axis, take note of the Z values of the points marked above (hover the mouse cursor over the points to read the values).
+* We want the Z values of the A1 and A2 points to match. The same with the B1 and B2 pair. 
 * In case they are different, for example: **B1 Z:0.5**, and **B2 Z:-0.5**, you need to shim and raise the B2 screw location by 1mm to get have both points in the same plane.
 * After inserting the shims and tensioning the screws with the same torque, repeat the procedure above.
 * A caliper will help you measure the shim thickness during this process.
 
-<br>
+***Note:** Sometimes the bed might end up over-constrained due to the order (and torque) the bed screws were tightened. You can compensate for this by tightening the screws progressively in sequence.*
 
 Make sure to evaluate the final result by running "**QD HOME TILT**" macro again and generating a new bed mesh.  
+If you experience a large amount of twist, please check the **Extreme Twist** in the **Troubleshooting** section below.
 
-If the bed tilt is not satisfactory on the X axis (left to right), the you might need to adjust the **[z_tilt]** point locations in the quickdrawprobe.cfg file. It is possible that the points sampled for Z Tilt are not idea and are in an area that is not flat.  
+<br>
 
-Note: Sometimes under extreme pressure, or due to the order the bed screws are tightened, the bed mighty bow. You can compensate for this by tightening the screws progressively in sequence.  
 
-⚠️ Do not remove the washers or spacers from the initial printer setup. You can risk damaging the PI bed heater if it comes in contact with the screws under the bed, resulting in a potential fire risk. It is always recommended to increase the bed to carriage spacing instead.
+
+<br>
+
+>[!WARNING] Do not try to tram the bed by removing the washers or spacers from the initial printer setup. You can risk damaging the PI bed heater if it comes in contact with the screws under the bed, resulting in a potential fire risk. 
+>It is always recommended to increase the bed to carriage spacing instead of trying to lower it.
 
 ![Bed flatness](Images/Guide/flatness.png)
 
-The final results can be deceiving based on the color visualization and Z-max scale.  
-Always observe the Range value. A range between 0.1 and 0.2 will give good results.  
+<br>
 
-Putting some effort into this process can give good results. The CF plate assembly can be very forgiving to tramming, and maintains the same flatness during heat cycles due to the very low thermal expansion of the CFRP characteristics.
-
-Do not get carried away with this process right after setting up the printer. Parts need to settle down and you might have to do other adjustments that might require removing the bed plate. Aim for something satisfactory and come back and redo this process later on.  
+>[!TIP]
+> The final results can be deceiving based on the color visualization and Z-max scale.  
+> Always observe the Range value. A range between 0.1 and 0.2 will give good results.  
+> <br>
+> Putting some effort into this process can give good results. The CF plate assembly can be very forgiving to tramming, and maintains the same flatness during heat cycles due to the very low thermal expansion of the CFRP characteristics.
+><br>
+> Do not get carried away with this process right after setting up the printer. Parts need to settle down and you might have to do other adjustments that might require removing the bed plate. Aim for something satisfactory and come back and redo this process later on.  
 
 <br>
 
-**Before**
+**Before** (Twist caused by cart mounts)
 ![Bed Tram Before](Images/Guide/tram_before.jpg)
 **After**
 ![Bed Tram After](Images/Guide/tram_after.jpg)
 *Images by @abstractFlo*
+
+<br>
+
+#### Troubleshooting 
+
+**Extreme Twist**
+
+![Bed Twist](Images/Guide/twist.png)
+
+
+* In his example the Points 1 and 2 are almost perfect. 
+* Points 3, and 4 display an extreme twist (>1mm) which probably comes from position of the cart mount which is twisting the rest of the assembly.
+* Grab the bed with both arms on the side that displays twist and force it to twist in the opposite direction.
+* Generate a bed mesh again. If nothing change, we might have to loosen a bit the screws on that side.
+* Repeat the procedure until you get the the front and back into alignment in an acceptable range.
+* Tighten the car mounts when done
+* If the bed twist comes back after some time, it could be from the process of detaching printed parts off the bed by using extreme force. This can cause the cart mounts to shift their position and rotate the bed.  
+
+<br>
+
+**Tilt issues**
+
+If the bed tilt is not satisfactory on the X axis (left to right), the you might need to adjust the **[z_tilt]** point locations in the quickdrawprobe.cfg file. It is possible that the points sampled for Z Tilt are not ideal and are in an area that is not flat.  
 
 <br>
 
