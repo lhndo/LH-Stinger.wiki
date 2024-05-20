@@ -37,6 +37,9 @@
     - If it's blocked by the carriage, lift the front of the carriage a bit until it clears it 
 
 
+https://github.com/lhndo/LH-Stinger/assets/42773937/324c5ab6-8394-41ea-9a4b-53f6daf04f61
+
+
 
 - Pull the belt tight and hold it with one finger on the carriage
 - Set the belt onto the tool and loop it though the hole and under the edge of the carriage
@@ -44,15 +47,25 @@
 - Rotate the tensioning knob until the belt is tight
 
 
+https://github.com/lhndo/LH-Stinger/assets/42773937/01562589-4b69-44e2-9192-d6355484a628
+
+
 
 - Insert the adjustable belt clamp (make sure the screws are flush with hex nuts)
 - Secure the top plate 
 
 
+https://github.com/lhndo/LH-Stinger/assets/42773937/227d3983-90fa-44c6-971e-ab9281ccc1b5
+
+
 
 - Remove the tensioning tool
 - Move the carriage back and adjust the belt tension by using the two screws in adjustable clamp
-- Do a step sync procedure and secure the grub screws of the front pulley.
+   - Note: You don't have to use the tensioning like I do in the video. That side of the tool is mainly intended for tensioning with the bet attached.
+
+https://github.com/lhndo/LH-Stinger/assets/42773937/a9d31df6-dd9f-4abd-b3e7-d25a2c7de683
+
+- Finish by performing a step sync procedure and secure the grub screws of the front pulley.
 
 
 <br>
