@@ -252,7 +252,10 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 
 **Tilt issues**
 
-If the bed tilt is not satisfactory on the X axis (left to right), the you might need to adjust the **[z_tilt]** point locations in the quickdrawprobe.cfg file. It is possible that the points sampled for Z Tilt are not ideal and are in an area that is not flat.  
+If the bed tilt is not satisfactory on the X axis (left to right), the you might need to adjust the **[z_tilt]** point locations in the quickdrawprobe.cfg file.  
+It is possible that the points sampled for Z Tilt are not ideal, and are in an area that is not flat.  
+In the latest Stinger configuration the sample points were moved more towards the center to avoid bowed edges which can give wrong tilt results.  
+
 
 <br>
 
