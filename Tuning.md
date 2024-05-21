@@ -123,6 +123,7 @@ For the **Orbiter 2.0** extruder, you should also check the following video for 
 
 [Orbiter v2.0 filament path adjustment guide](https://www.youtube.com/watch?v=8vf_gY5Qg2o)
 
+_P.S._ This procedure might be overkill. You can just tighten the tensioning knob at max, and then back off two turns :)
 
 <br>
 
