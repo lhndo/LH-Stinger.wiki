@@ -194,7 +194,7 @@ This procedure will require adjusting the cart mounts position and shimming the 
 * After inserting the shims and tensioning the screws with the same torque, repeat the procedure above.
 * A caliper will help you measure the shim thickness during this process.
 
-***Note:** Sometimes the bed might end up over-constrained due to the order (and torque) the bed screws were tightened. You can compensate for this by tightening the screws progressively in sequence.*
+***Note:** Sometimes the bed might end up over-constrained due to the order (and torque) the bed screws were tightened. You can compensate for this by tightening the screws progressively in sequence. Pushing or pulling on the bowed areas could also help a bit.*
 
 Make sure to evaluate the final result by running "**QD HOME TILT**" macro again and generating a new bed mesh.  
 If you experience a large amount of twist, please check the **Extreme Twist** in the **Troubleshooting** section below.
