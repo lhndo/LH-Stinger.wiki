@@ -85,6 +85,6 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/a9d31df6-dd9f-4abd-b3e7-d25a
 
 ### Belt Tension
 
- * Pease refer to the **[Tuning Guide](Tuning#Belt-Tension)** for setting the belt tension and stepper sync.
+ * Please refer to the **[Tuning Guide](Tuning#Belt-Tension)** for setting the belt tension and stepper sync.
 
 <br>
