@@ -178,7 +178,7 @@ This procedure will require adjusting the cart mounts position and shimming the 
 **Procedure**
 
 >[!NOTE] 
-> Though this procedure we'll be disregarding the left vs right side alignment and focus only on the front vs back alignment for each side. 
+> Throughout this procedure we will be disregarding the left vs right side alignment, and focus only on the front vs back alignment for each side. 
 >The alignment between the left and right sides is done automatically by Z-Tilt procedure.
 >Ignore the values of the extreme corners as well. 
 
