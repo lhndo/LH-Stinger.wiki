@@ -215,11 +215,13 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 
 >[!TIP]
 > The final results can be deceiving based on the color visualization and Z-max scale.  
-> Always observe the Range value. A range between 0.1 and 0.2 will give good results.  
+> Always observe the Range value. A range between 0.1 and 0.2 will give good results. 
+> Note that the bed mesh is set to sample the very edge of the bed. "Spike" measurements can occur in these areas, and is better to disconsider them when evaluating the flatness. 
 > <br>
 > Putting some effort into this process can give good results. The CF plate assembly can be very forgiving to tramming, and maintains the same flatness during heat cycles due to the very low thermal expansion of the CFRP characteristics.  
 > <br>
-> Do not get carried away with this process right after setting up the printer. Parts need to settle down and you might have to do other adjustments that might require removing the bed plate. Aim for something satisfactory and come back and redo this process later on.  
+> Do not get carried away with this process right after setting up the printer. Parts need to settle down and you might have to do other adjustments that might require removing the bed plate. Aim for something satisfactory and come back and redo this process later on.
+> Things can become frustrating trying to reach perfection. Take a break, do some prints, and come back to at some later date.  
 
 <br>
 
