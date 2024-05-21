@@ -26,6 +26,17 @@
 - One side helps with pre-tensioning the belt and securing the nuts in place for attaching the top tensioning plate.
 - The other side is helps aligning the hex key for tensioning the belt with the bed mounted. 
 
+
+**Hardware**
+| Item                          | Quantity |
+|-------------------------------|----------|
+| Heat Insert M3 Short 5x4      | 2        |
+| Nut Hex M3                    | 7        |
+| Magnet 6x3mm                  | 2        |
+| Screw Button Head M3 20mm     | 2        |
+| Screw Socket Head M3 40mm     | 1        |
+
+
 ![](Images/Guide/y_tensioner.jpg)
 
 <br>
