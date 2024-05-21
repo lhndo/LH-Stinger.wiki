@@ -250,7 +250,7 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 
 <br>
 
-**Tilt issues**
+**Tilt Issues**
 
 If the bed tilt is not satisfactory on the X axis (left to right), the you might need to adjust the **[z_tilt]** point locations in the quickdrawprobe.cfg file.  
 It is possible that the points sampled for Z Tilt are not ideal, and are in an area that is not flat.  
