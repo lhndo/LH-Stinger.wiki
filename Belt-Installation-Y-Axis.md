@@ -22,7 +22,7 @@
 
 <br>
 
-- This is the [**Belt setup and tightening tool**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Other/).
+- This is the [**Y Belt Tool for setup and tightening**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Other/).
 - One side helps with pre-tensioning the belt and securing the nuts in place for attaching the top tensioning plate.
 - The other side is helps aligning the hex key for tensioning the belt with the bed mounted. 
 
