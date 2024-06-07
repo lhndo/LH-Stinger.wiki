@@ -3,7 +3,7 @@
 * Mains Voltage Electrocution
 * Fire
   
-_AC can be fatal, and fire can endanger your family._
+_High voltage AC current can be fatal, and fire can endanger your family._
 
 <br>
  
