@@ -84,11 +84,11 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/a9d31df6-dd9f-4abd-b3e7-d25a
 
 >[!TIP]
 > * A piece of Kapton tape can be added on top of the tensioner block to ease the movement and apply more pressure.  
-> * A strip of PVC tape can be added on the CF carriage where the back of the belts touches to increase pressure and friction with the belt.   
+> * A strip of PVC tape can be added on the CF carriage where the back of the belt touches to increase pressure and friction.   
 > 
 > ![](Images/Guide/tensionkapt.png)
 >
-> * Due to the heat proximity it is highly recommended to replace the printed top tensioner plate with a 1.6mm drilled PCB (FR4) plate. You can see an example in the videos above.
+> * Due to the heat proximity of the assembly, it is highly recommended to replace the printed top tensioner plate with a 1.6mm drilled PCB (FR4) plate. You can see an example in the videos above.
 
 <br>
 
