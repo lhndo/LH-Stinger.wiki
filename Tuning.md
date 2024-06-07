@@ -97,7 +97,7 @@ New setups in which the belt tensioners or the mounts have not settled in their 
  **Troubleshooting**:
 
  If your belt **frequency changes** between enabled and disabled steppers stages **when your pulley is loose**, that means that the **pulley is stuck** on the shaft.  
- In this case, while the steppers are enabled, nudge the pulley with the hex key inserted into the grub screw and try to match the frequency of the disabled steppers state. 
+ In this case, while the steppers are enabled, nudge the pulley with the hex key inserted into the grub screw and try to match the frequency of the belt between the active and disabled steppers state. 
 
 <br>
 
@@ -300,12 +300,16 @@ The list below contains what I found to be the most important points to address 
 
 ### Tips
 
+* Run the steppers in steppersfast.cfg configuration mode. This ensures that torque is not a bottleneck when it comes to overcoming issues such as binding.
+  * Note: The final IS values should be measured and set according to the settings used, respectively, steppers.cfg and steppersfast.cfg.
+  *  Increasing stepper motor current (torque) also results in an increase of peak resonant frequency.
+
+* If you have issues triggering resonances in the 1e5 scale range even after increasing accel_per_hz (180-220 range), try increasing the tension of the Y belt to 120HZ and re-sync steppers.
+
 * If further debugging is needed, then you can run the **VIBRATION TEST** macro at the problematic peak frequencies and start holding parts around the printer to find the sources of stray resonances. 
 Please see the [resonance_holder] section in printer.cfg. 
 
 * Change one thing at a time and A/B test against previous measurements done under identical conditions. Make sure to evaluate the results correctly since it's easy to be deceived by following the wrong parameters.
-
-* Increasing stepper motor current (torque) usually results in an increase of peak resonant frequency. 
 
 * Once the Y Axis feet are level, you can experiment by placing one or more strips of PVC electrical tape under the Y feet (usually front) for shimming and fine tuning the weight distribution between front and back, and increasing the weight load on the Y assembly vs the rest of the frame as recommended in the tips above. 
   A positive side effect of this, is that the rubber feet will "fuse" with the PVC tape in time, and will create a strong bond between the Y assembly and the surface below.
