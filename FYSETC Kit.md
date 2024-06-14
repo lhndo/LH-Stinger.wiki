@@ -1,27 +1,34 @@
-- [Parts](#parts)
-- [Issues](#issues)
-## Printed Parts
+## Parts
 
-The following parts are required to match the component configuration of the FYSETC kit:
+The following parts are required to match the component configuration of the **FYSETC** kit:
 
-Toolhead:   
+* **Toolhead:**   
     [**Toolhead Dragon UHF + Sherpa Mini**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/Toolhead%20Dragon%20UHF%20%2B%20Sherpa%20%20Mini%20-%20%40LH)  
 
-Aux Fan:  
-[**Flap UHF x2**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Printer/Aux%20Fan/Flap%20UHF%20x2.stl)
+* **Aux Fan:**  
+[**Flap UHF x2**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Printer/Aux%20Fan/Flap%20UHF%20x2.stl)  
+_Included in [STL/Aux Fan Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/main/STL) (Plate: Optional UHF )_
 
-<br>
-<br>
+
+
+* **Ebox:**  
+[**FYSETC Spider Mount**](https://github.com/lhndo/LH-Stinger/tree/main/STL/Printer/Breakout%20Box)  
+
+
+* **LHS Breakbeat - Breakout Box:**  
+[**Breakout Box**](https://github.com/lhndo/LH-Stinger/tree/main/STL/Printer/Breakout%20Box)  
+_Included in [STL/Breakout Box Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/main/STL)_
+
 
 ## Issues
 
-_Issue 1001:_
+Issue 1001:
 >_An error was found in the **Breakbeat Wiring Harness specifications V1.0**, which had the 2 Pin JST HX Fan connectors polarity flipped._  
 
 To correct this error please perform the following procedure:
 
 **"Sensor" Wiring Harness:**  
-    1. De-pin the 2 Pin JST XH connectors with the following labels and flip wires to match the orientation in the image below:  
+    1. De-pin the 2 Pin JST XH connectors with the following labels and flip the wires to match the orientation in the image below:  
     -  **Fan H**  ,  **Fan P**  
 
 ![image](https://github.com/lhndo/LH-Stinger/assets/42773937/b4f359d0-967a-408b-a955-0721f141788a)
