@@ -1,0 +1,37 @@
+- [Parts](#parts)
+- [Issues](#issues)
+## Printed Parts
+
+The following parts are required to match the component configuration of the FYSETC kit:
+
+Toolhead:   
+    [**Toolhead Dragon UHF + Sherpa Mini**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/Toolhead%20Dragon%20UHF%20%2B%20Sherpa%20%20Mini%20-%20%40LH)  
+
+Aux Fan:  
+[**Flap UHF x2**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Printer/Aux%20Fan/Flap%20UHF%20x2.stl)
+
+<br>
+<br>
+
+## Issues
+
+_Issue 1001:_
+>_An error was found in the **Breakbeat Wiring Harness specifications V1.0**, which had the 2 Pin JST HX Fan connectors polarity flipped._  
+
+To correct this error please perform the following procedure:
+
+**"Sensor" Wiring Harness:**  
+    1. De-pin the 2 Pin JST XH connectors with the following labels and flip wires to match the orientation in the image below:  
+    -  **Fan H**  ,  **Fan P**  
+
+![image](https://github.com/lhndo/LH-Stinger/assets/42773937/b4f359d0-967a-408b-a955-0721f141788a)
+
+   2. If using a 4 Pin Fan with internal PWM control, then separate the PWM Pin from the RGB connector, and wire it to a 2 Pin XH that goes into the -Pin of a Fan port.
+
+![image](https://github.com/lhndo/LH-Stinger/assets/42773937/fd5f84e8-b703-4834-b14f-0858abb34db1)
+
+
+<br>
+<br>
+
+
