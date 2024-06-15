@@ -48,6 +48,7 @@ Issue 1001:
 
 
 <br>
+<br>
 
 Issue 1002:
 
@@ -65,7 +66,7 @@ _The probe microswitch is meant to be installed inside the printed QuickDraw pro
 
 <br>
 
-<hr>
+<br>
 
 Issue 1003:
 
@@ -83,6 +84,6 @@ _The AGDN pins provide ground to the thermistors. It is an optional input that a
 
 <br>
 
-<hr>
 
+<br>
 
