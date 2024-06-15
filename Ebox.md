@@ -15,7 +15,7 @@
 
 ## CAD
 
-[Ebox - Online CAD Viewer](https://undoz.autodesk360.com/shares/public/SH30dd5QT870c25f12fc42308c997088bb35?mode=embed)
+[Ebox - Online CAD Viewer](https://undoz.autodesk360.com/g/shares/SH30dd5QT870c25f12fc500a6012c8f2692a?mode=embed)
 
 <br>
 
