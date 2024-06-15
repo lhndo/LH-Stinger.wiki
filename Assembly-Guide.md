@@ -51,7 +51,7 @@ You can explore the **CAD Assemblies** by following the links below:
 [**Toolhead** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SHd38bfQT1fb47330c997cd77d01dc404337?mode=embed)  
 [**Ebox** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SH30dd5QT870c25f12fc42308c997088bb35?mode=embed)   
 [**Aux Fan** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SHd38bfQT1fb47330c99f176b1a153fa11a9?mode=embed)      
-[**Breakout Box** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SH30dd5QT870c25f12fc2016db46248f413a?mode=embed)      
+[**Breakout Box** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SH30dd5QT870c25f12fc93f745886324b82e?mode=embed)      
 
 <br>
 
