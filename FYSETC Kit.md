@@ -10,9 +10,8 @@ The following parts are required to match the component configuration of the **F
 _Included in [STL/Aux Fan Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/main/STL) (Plate: Optional UHF )_
 
 
-
 * **Ebox:**  
-[**FYSETC Spider Mount**](https://github.com/lhndo/LH-Stinger/tree/main/STL/Printer/Breakout%20Box)  
+[**FYSETC Spider Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Ebox/FYSETC%20Spider%20V3%20Mount%20-%20%40MakerMylo)  
 
 
 * **LHS Breakbeat - Breakout Box:**  
