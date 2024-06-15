@@ -19,25 +19,52 @@ _Included in [STL/Aux Fan Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/ma
 _Included in [STL/Breakout Box Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/main/STL)_
 
 
+<br>
+<br>
+
 ## Issues
 
-Issue 1001:
->_An error was found in the **Breakbeat Wiring Harness specifications V1.0**, which had the 2 Pin JST HX Fan connectors polarity flipped._  
+<br>
 
-To correct this error please perform the following procedure:
+
+
+Issue 1001:
+
+<hr>
+
+**An error was found in the **Breakbeat Wiring Harness specifications V1.0**, which had the 2 Pin JST HX Fan connectors polarity flipped.**
+
+**Fix:**
 
 **"Sensor" Wiring Harness:**  
-    1. De-pin the 2 Pin JST XH connectors with the following labels and flip the wires to match the orientation in the image below:  
-    -  **Fan H**  ,  **Fan P**  
+* De-pin the 2 Pin JST XH connectors with the following labels and flip the wires to match the orientation in the image below:  
+ **Fan H**  ,  **Fan P**  
 
 ![image](https://github.com/lhndo/LH-Stinger/assets/42773937/b4f359d0-967a-408b-a955-0721f141788a)
 
-   2. If using a 4 Pin Fan with internal PWM control, then separate the PWM Pin from the RGB connector, and wire it to a 2 Pin XH that goes into the -Pin of a Fan port.
+* If using a 4 Pin Fan with internal PWM control, then separate the PWM Pin from the RGB connector, and wire it to a 2 Pin XH that goes into the -Pin of a Fan port.
 
 ![image](https://github.com/lhndo/LH-Stinger/assets/42773937/fd5f84e8-b703-4834-b14f-0858abb34db1)
 
 
 <br>
+
+Issue 1002:
+
+<hr>
+
+**The QuickDraw Probe microswitch is soldered to the wire**
+
+_The probe microswitch is meant to be installed inside the printed QuickDraw probe, while the wire will be later attached to the toolhead making contact with the toolhead dock magnets._  
+
+![](Images/Guide/microwire.png)
+
+
+**Fix:**
+* Desolder the probe from the cable
+
 <br>
+
+<hr>
 
 
