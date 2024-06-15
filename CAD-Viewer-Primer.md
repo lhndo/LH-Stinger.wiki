@@ -2,10 +2,11 @@ You can view the following **CAD Assemblies** in your browser and consult them d
 
 _The links below always point to the latest CAD version_
 
-[**Printer** - Online CAD Viewer  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c995e544902a3da36e0?mode=embed)  
-[**Toolhead** - Online CAD Viewer  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c997cd77d01dc404337?mode=embed)  
-[**Ebox** - Online CAD Viewer  ](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c99017bc93465881edb?mode=embed)  
-[**Aux Fan** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SHd38bfQT1fb47330c99f176b1a153fa11a9?mode=embed)
+[**Printer** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SH30dd5QT870c25f12fcc0718a84b1b91756?mode=embed)  
+[**Toolhead** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SHd38bfQT1fb47330c997cd77d01dc404337?mode=embed)  
+[**Ebox** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SH30dd5QT870c25f12fc42308c997088bb35?mode=embed)   
+[**Aux Fan** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SHd38bfQT1fb47330c99f176b1a153fa11a9?mode=embed)      
+[**Breakout Box** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SH30dd5QT870c25f12fc2016db46248f413a?mode=embed)      
 
 
 
