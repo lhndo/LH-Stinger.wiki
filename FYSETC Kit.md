@@ -67,4 +67,22 @@ _The probe microswitch is meant to be installed inside the printed QuickDraw pro
 
 <hr>
 
+Issue 1003:
+
+<hr>
+
+**AGND jumper is missing from the LHS Breakbeat board**
+
+_The AGDN pins provide ground to the thermistors. It is an optional input that allows bringing a filtered analog ground to the sensors. If that is not provided, then the pins should be bridged._  
+
+![](Images/Guide/agnd.png)
+
+
+**Fix:**
+* Install a jumper to bridge the two AGND pins
+
+<br>
+
+<hr>
+
 
