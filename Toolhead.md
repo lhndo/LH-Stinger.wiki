@@ -32,7 +32,7 @@
 
 * Get familiar with the orientation of the switch and the screws by checking the taper of the side slots
 * Measure the magnets and the inner diameter of the magnet sockets
-* Use a 3mm drill bit to clear up the holes, or reprint the part using shrink compensation if needed
+* Use a 6mm drill bit to clear up the holes, or reprint the part using shrink compensation if needed
 * Use a multimeter to check the switch and the continuity of the magnets
     
 <br>
