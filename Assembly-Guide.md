@@ -502,7 +502,7 @@ When you have the printer setup and running, please repeat the following procedu
 
 **Microswitch installation:** 
 
-- Test that the microswitch fits into the mount. There are usually backside holes in the mounts to push it back out.
+- First test if the microswitch fits into the mount. There are backside holes built into the mounts to push the microswitch back out.
 - Insert two cables though the mount channels (I did it though the cable exit towards the microswitch socket)
 - Solder the outside pins of the microswitch to the cable
 - Insert the microswitch into the mount and attach the M2 screws (if the mount has holes and your microswitch holes are 2mm diameter)
