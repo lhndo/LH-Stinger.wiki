@@ -36,7 +36,8 @@
 * Use a multimeter to check the switch and the continuity of the magnets
     
 
-<iframe width="720" height="406" src="https://www.youtube.com/embed/kusA4ySgTvc?si=I3eKhNK2M1n6Slja" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+**Video:**
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/kusA4ySgTvc/0.jpg)](https://www.youtube.com/watch?v=kusA4ySgTvc)
 
 #### Toolhead Probe Dock
 
