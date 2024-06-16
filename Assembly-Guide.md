@@ -324,7 +324,7 @@ Below are a couple of tips if you encounter any binding or misalignments during 
 
 Try the following steps if the movement still binds:
 
-* Loosen up the right rail screws just enough so it can self adjust. Move the carriage front and back to align the rail to the opposite one. Tighten it back using the same amount of torque/turns for every screw and do not over tighten it.
+* With the carriage and cart mounts tightened, loosen up all the right rail screws just enough so it can self adjust. Move the carriage front and back to align the rail to the opposite one. Tighten it back using the same amount of torque/turns for every screw and do not over tighten it.
 Move the cart and notice if there are individual binding spots. Adjust the torque of the screw in that location and see if the binding improves.
 
 <br>
@@ -333,7 +333,7 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 <br>
 
-:arrow_right: **For the bed heater installation instructions please check the [[Belt Installation Y Axis]] guide.**
+:arrow_right: **For the belt installation instructions please check out the [[Belt Installation Y Axis]] guide.**
 
 
 <br>
@@ -354,6 +354,8 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 ### Bed 
 
+:arrow_right: **For the bed heater installation instructions please check the [[Bed Heater]] guide.**
+
 <br>
 
 >[!CAUTION]
@@ -370,7 +372,7 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 <br>
 
-:arrow_right: **For the bed heater installation instructions please check the [[Bed Heater]] guide.**
+
 
 
 <br>
