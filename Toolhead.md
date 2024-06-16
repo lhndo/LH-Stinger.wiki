@@ -35,8 +35,9 @@
 * Use a 3mm drill bit to clear up the holes, or reprint the part using shrink compensation if needed
 * Use a multimeter to check the switch and the continuity of the magnets
     
+<br>
 
-**Video:**  
+**Assembly Video:**  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/kusA4ySgTvc/0.jpg)](https://www.youtube.com/watch?v=kusA4ySgTvc)
 
 <br>
@@ -47,7 +48,6 @@
 - Getting the magnets stuck in the wrong place during insertion is not easiest thing to deal with. 
   - In case this happens and you can absolutely not position them, try heating up the magnet with a soldering iron and then push it in place.
 
-<br>
 
 ##### Installation
 
