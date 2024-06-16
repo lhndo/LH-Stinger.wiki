@@ -113,6 +113,9 @@
 <br>
 
 ### Cable Routing
+
+Note: The fan cables are glued to the outside face of the blower fans
+
 <br>
 
 ![](Images/Guide/t1.JPEG)
