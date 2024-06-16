@@ -28,6 +28,16 @@
 
 ### Probe
 
+#### QuickDraw Probe
+
+* Get familiar with the orientation of the switch and the screws by checking the taper of the side slots
+* Measure the magnets and the inner diameter of the magnet sockets
+* Use a 3mm drill bit to clear up the holes, or reprint the part using shrink compensation if needed
+* Use a multimeter to check the switch and the continuity of the magnets
+    
+
+<iframe width="720" height="406" src="https://www.youtube.com/embed/kusA4ySgTvc?si=I3eKhNK2M1n6Slja" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 #### Toolhead Probe Dock
 
 - Clean up any excess plastic from the holes and check the diameter before inserting the magnets. A 6mm drill bit can be helpful in this case. 
