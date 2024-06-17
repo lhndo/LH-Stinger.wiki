@@ -116,7 +116,7 @@ _The AGDN pins provide ground to the thermistors. It is an optional input that a
 <br>
 <br>
 
-Issue 1003:
+Issue 1004:
 
 <hr>
 
