@@ -2,11 +2,11 @@ You can view the following **CAD Assemblies** in your browser and consult them d
 
 _The links below always point to the latest CAD version_
 
-[**Printer** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SH30dd5QT870c25f12fcc0718a84b1b91756?mode=embed)  
-[**Toolhead** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SHd38bfQT1fb47330c997cd77d01dc404337?mode=embed)  
-[**Ebox** - Online CAD Viewer  ](https://undoz.autodesk360.com/g/shares/SH30dd5QT870c25f12fc500a6012c8f2692a?mode=embed)   
-[**Aux Fan** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SHd38bfQT1fb47330c99f176b1a153fa11a9?mode=embed)      
-[**Breakout Box** - Online CAD Viewer  ](https://undoz.autodesk360.com/shares/public/SH30dd5QT870c25f12fc93f745886324b82e?mode=embed)      
+[**Printer** - Online CAD Viewer  ](http://tiny.cc/lhs-printer)  
+[**Toolhead** - Online CAD Viewer  ](http://tiny.cc/lhs-toolhead)  
+[**Ebox** - Online CAD Viewer  ](http://tiny.cc/lhs-ebox)   
+[**Aux Fan** - Online CAD Viewer  ](http://tiny.cc/lhs-aux)      
+[**Breakout Box** - Online CAD Viewer  ](http://tiny.cc/lhs-breakout)        
 
 
 

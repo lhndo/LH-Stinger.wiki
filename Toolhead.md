@@ -17,6 +17,9 @@
 <br>  
 
 ### Assembly
+
+[**Toolhead** - Online CAD Viewer  ](http://tiny.cc/lhs-toolhead)  
+
 <br>
 
 - The heated insert in this location has to be done with the iron sideways at 90°

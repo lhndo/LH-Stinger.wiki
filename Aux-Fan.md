@@ -43,6 +43,8 @@ The following parts are required for the complete assembly of two auxiliary fans
 
 # Assembly
 
+[**Aux Fan** - Online CAD Viewer  ](http://tiny.cc/lhs-aux)    
+
 - Add the heat inserts to the following locations
 - The 3rd insert is required only on the left parts, and it is used to join both modules together
 
