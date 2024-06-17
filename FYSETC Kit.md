@@ -1,3 +1,11 @@
+- [Parts](#parts)
+- [Tips](#tips)
+  - [Sherpa Mini](#sherpa-mini)
+- [Issues](#issues)
+
+
+<br>
+
 ## Parts
 
 The following parts are required to match the component configuration of the **FYSETC** kit:
@@ -17,6 +25,29 @@ _Included in [STL/Aux Fan Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/ma
 * **LHS Breakbeat - Breakout Box:**  
 [**Breakout Box**](https://github.com/lhndo/LH-Stinger/tree/main/STL/Printer/Breakout%20Box)  
 _Included in [STL/Breakout Box Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/main/STL)_
+
+
+<br>
+<br>
+<br>
+<br>
+
+## Tips
+
+### Sherpa Mini
+
+* Reverse the motor orientation so that the cables point downwards.
+
+![](Images/Guide/s1.png)
+
+* Check if the mating of the bottom surface is flush. Loosen the motor mount screws, set the extruder on a flat surface and tighten everything back up.
+
+![](Images/Guide/s2.png)
+
+* Adjust the gearing backlash by unscrewing the left side of the motor and gently set the 8T gear against the POM gear.
+
+![](Images/Guide/s3.png)
+
 
 
 <br>
@@ -54,15 +85,15 @@ Issue 1002:
 
 <hr>
 
-**The QuickDraw Probe microswitch is soldered to the wire**
+**Endstop microswitches pre-soldered to the cables**
 
-_The probe microswitch is meant to be installed inside the printed QuickDraw probe, while the wire will be later attached to the toolhead making contact with the toolhead dock magnets._  
+_The endstop wires have to be routed first though the endstop case, and then soldered to the microswitch_  
 
 ![](Images/Guide/microwire.png)
 
 
 **Fix:**
-* Desolder the probe from the cable
+* Desolder the microswitches from the cable priour to endstop or probe assembly.
 
 <br>
 
@@ -83,7 +114,24 @@ _The AGDN pins provide ground to the thermistors. It is an optional input that a
 * Install a jumper to bridge the two AGND pins
 
 <br>
+<br>
+
+Issue 1003:
+
+<hr>
+
+**Z Feet Pads**
+
+_The choice of a hard rubber material for the Z Feet Pads is not ideal for the intended weight distribution and dampening. This will most likely affect the resonance test results and input shaping performance by minimizing the decoupling of the axis._  
+
+![](Images/Guide/feet.png)
 
 
+**Fix:**
+* Replace the feet with a hard foam material which allows for some compression.
+
+
+
+<br>
 <br>
 
