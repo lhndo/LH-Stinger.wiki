@@ -68,7 +68,7 @@ You can perform the following test to determine if the steppers are de-synced:
 
 
 
-### When to Tension
+### When to Sync
 
 - Whenever the belt tension has changed
 - If you skipped steps
