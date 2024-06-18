@@ -78,8 +78,6 @@ For the 2 wire PT1000 hotend thermistor connected to the Octopus Pro though the 
 
 - The following part groups have to be glued together with CA glue.
 
->Note: The latest EBox revision contains screw-in hinges that don't require gluing.
-
 ![ebox glue](Images/Guide/eboxglue.png)
 
 <br>
