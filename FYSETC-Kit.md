@@ -16,6 +16,13 @@ https://github.com/FYSETC/FYSETC-LH-Stinger/
 
 <br>
 
+_Wiring Diagram:_
+
+![](https://github.com/FYSETC/FYSETC-LH-Stinger/blob/main/LH_Stinger_WIRING.png)
+
+
+<br>
+
 
 # Printed Parts
 
