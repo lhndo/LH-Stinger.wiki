@@ -1,12 +1,23 @@
-- [Parts](#parts)
+**Contents**
+
+- [Fysetc Repo](#fysetc-repo)
+- [Printed Parts](#printed-parts)
 - [Tips](#tips)
   - [Sherpa Mini](#sherpa-mini)
 - [Issues](#issues)
 
 
+
 <br>
 
-## Parts
+# Fysetc Repo
+
+https://github.com/FYSETC/FYSETC-LH-Stinger/
+
+<br>
+
+
+# Printed Parts
 
 The following parts are required to match the component configuration of the **FYSETC** kit:
 
@@ -27,14 +38,13 @@ _Included in [STL/Aux Fan Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/ma
 _Included in [STL/Breakout Box Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/main/STL)_
 
 
-<br>
-<br>
-<br>
+
+
 <br>
 
-## Tips
+# Tips
 
-### Sherpa Mini
+## Sherpa Mini
 
 * Reverse the motor orientation so that the cables point downwards.
 
@@ -53,13 +63,13 @@ _Included in [STL/Breakout Box Parts.3mf](https://github.com/lhndo/LH-Stinger/tr
 <br>
 <br>
 
-## Issues
+# Issues
 
 <br>
 
 
 
-Issue 1001:
+## Issue 1001:
 
 <hr>
 
@@ -81,7 +91,7 @@ Issue 1001:
 <br>
 <br>
 
-Issue 1002:
+## Issue 1002:
 
 <hr>
 
@@ -99,7 +109,7 @@ _The endstop wires have to be routed first though the endstop case, and then sol
 
 <br>
 
-Issue 1003:
+## Issue 1003:
 
 <hr>
 
@@ -116,7 +126,7 @@ _The AGDN pins provide ground to the thermistors. It is an optional input that a
 <br>
 <br>
 
-Issue 1004:
+## Issue 1004:
 
 <hr>
 
