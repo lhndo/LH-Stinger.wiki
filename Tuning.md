@@ -123,7 +123,7 @@ For the **Orbiter 2.0** extruder, you should also check the following video for 
 
 [Orbiter v2.0 filament path adjustment guide](https://www.youtube.com/watch?v=8vf_gY5Qg2o)
 
-**P.S.** This procedure is a bit overkill. You can just tighten the tensioning knob at max, and then back off two turns :)
+**P.S.** This procedure is a bit overkill. In general you can just tighten the tensioning knob at max, and then back off two turns :)
 
 <br>
 
@@ -267,7 +267,7 @@ In the latest Stinger configuration the sample points were moved more towards th
 
 
 
-* When setting up **Resonance Testing**, the primary objective is to gather accurate and repeatable data. One crucial parameter to tune is the **"accel_per_hz"** which determines the intensity of vibrations during testing. This adjustment helps elevate the resonating peak above the noise floor level, revealing the system's true resonating frequency. Typically, stiffer systems require higher excitation to generate a peak resonant frequency. 
+* When setting up **Resonance Testing**, the primary objective is to gather accurate and repeatable data. One crucial parameter to tune is the **"accel_per_hz"** which determines the intensity of vibrations during testing. This adjustment helps elevate the resonating peak above the noise floor level, revealing the system's true resonating frequency. Typically, stiffer or heavier systems require higher excitation to generate a peak resonant frequency. 
 
   The initial values in the LH Stinger configuration (adxl_pico.cfg) serve as a good starting point, calibrated based on empirical testing considering the weight and stiffness of each axis. Ensure to comment/uncomment the relevant code section based on the axis under measurement.
 
@@ -291,10 +291,11 @@ After establishing a baseline measurement workflow, proceed with tuning or debug
 The list below contains what I found to be the most important points to address when debugging issues regarding multiple peaks appearing on the Y axis.  
 *The X axis is way more forgiving and doesn't require much tuning.*  
 
-* **Stepper Synchronization and Belt Tension:** Verify that the steppers are synced and the belt tension is set correctly by using the guides above. On a new system this might take a bit to stabilize, and usually the longer the printer sits without being tweaked, the better it will measure in time as things settle down. Desynced stepper motors will cause the system to oscillate and generate multiple phasing peaks. This peak movement can be observed during consecutive resonance tests.
+* **Stepper Synchronization and Belt Tension:** Verify that the steppers are synced and the belt tension is set correctly by using the guides above. On a new system this might take a bit to stabilize, and usually the longer the printer sits without being tweaked, the better it will measure in time as things settle down. Desynced stepper motors will cause the system to oscillate and generate multiple phasing peaks. This peak movement (phasing) can be observed during consecutive resonance tests.
 
-* **Leveling Y Axis Feet:** Ensure that the feet on the Y axis are perfectly level and evenly distribute the weight of the printer. If the rest of the frame (especially the middle frame member under the Y extrusion) carry some of the weight of the Y assembly, it can cause the entire system to behave like a seesaw, leading to front and back rocking motion.
-  This is the reasoning behind the softer pads under the Z pillars, and it is preferred to be able to rock the printer side to side a bit when applying pressure. This confirms that the Y axis carries it own weight in addition to some of the rest of the frame. 
+* **Leveling Y Axis Feet:** Ensure that the feet on the Y axis are perfectly level and evenly distribute the weight of the printer. If the rest of the frame (especially the middle frame member under the Y extrusion) carry some of the weight of the Y assembly, it can cause the entire system to behave like a seesaw, leading to front and back rocking motion.  
+
+  This is the reasoning behind the softer pads under the Z pillars, and it is preferred to be able to rock the printer side to side a bit when applying pressure. This confirms that the Y axis carries it own weight in addition to some of the rest of the frame. You can think of it  as setting it up so that the bottom X extrusion hangs from the Y axis.
 
 * **Checking Bed Cable and Strain Relief:** The bed cable and strain relief mechanism can sometimes cause secondary peaks. To check for this issue, hold the bed cable at an angle during resonance testing by hand, or disconnect the strain relief and allow the cable to hang freely.
 
