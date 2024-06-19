@@ -41,9 +41,10 @@ T-Nut - Drop In | 3030 - M3 | 3
 
 <br>
 
+![](Images/Guide/bbhardware.png)
+
 ![](Images/Guide/breakout2.png)
 
-![](Images/Guide/bbhardware.png)
 
 # Wiring
 
