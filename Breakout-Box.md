@@ -1,8 +1,9 @@
 **Contents**
-
-- [Safety](#safety)
 - [Assembly](#assembly)
-
+- [Wiring](#wiring)
+  - [LHS Breakbeat Board](#lhs-breakbeat-board)
+  - [Cable Routing](#cable-routing)
+  - [Wiring Harness](#wiring-harness)
 
 <br>
 
@@ -38,3 +39,39 @@ Screw Socket Head | M3 12mm | 1
 Screw Socket Head | M3 30mm | 2
 T-Nut - Drop In | 3030 - M3 | 3
 
+<br>
+
+![](Images/Guide/breakout2.png)
+
+![](Images/Guide/bbhardware.png)
+
+# Wiring
+
+
+## LHS Breakbeat Board
+
+https://github.com/lhndo/LH-Stinger/tree/main/PCB/LHS%20Breakbeat
+
+**Schematic:**
+https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbeat%20Schematic.pdf
+
+**PCB Layout**
+
+![](Images/Guide/bbpcb.png)
+
+
+## Cable Routing
+
+
+Note: the Yellow (Toolhead) route is set in this position for future enclosure compatibility.  
+If your wires are not long enough, then you can route it the normal way thought the outside of the Z extrusion.
+
+
+![](Images/Guide/lhsb_wiring.png)
+
+
+<br>
+
+## Wiring Harness
+
+![]([Images/Guide/lhsb_wiring.png](https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbeat%20-%20Wiring%20Harness.png))
