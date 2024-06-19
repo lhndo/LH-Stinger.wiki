@@ -57,10 +57,18 @@ https://github.com/lhndo/LH-Stinger/tree/main/PCB/LHS%20Breakbeat
 **Schematic:**
 https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbeat%20Schematic.pdf
 
-**PCB Layout**
+**PCB Layout:**
+
 
 ![](Images/Guide/bbpcb.png)
 
+**Notes**
+
+* The **F SENS** and **Tach** pins are shared and cannot be used at the same time.  That line also includes a protection diode mainly intended for the Tach reading
+* If CAN bus is used, then the FAN HE port is for the High and Low data lines, while the XT 30 connector supplies power
+
+
+<br>
 
 ## Cable Routing
 
