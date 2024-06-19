@@ -34,19 +34,16 @@
 <br>
 
 >[!IMPORTANT]  
-> Please ensure you read the [**Safety**](Safety) section of this guide. 
-<br>
-
-
-***It is recommended to consult the **CAD Assemblies** before and during the build process.  
-The models have been designed to reflect a real build as close as possible and will serve as your main reference guide.***
-
-
-The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for this purpose.  
+> Please ensure you read the [**Safety**](Safety) section. 
+>
+> ***It is highly recommended to read this guide thoroughly and consult the **CAD Assemblies** before and during the build process.  
+> The models have been designed to reflect a real build as close as possible and will serve as your main reference guide.***
+>
+>The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for this purpose.  
 
 <br>
 
-You can explore the **CAD Assemblies** by following the links below:
+The **CAD Assemblies** can be explored by following the links below:
 
 [**Printer** - Online CAD Viewer  ](http://tiny.cc/lhs-printer)  
 [**Toolhead** - Online CAD Viewer  ](http://tiny.cc/lhs-toolhead)  
@@ -148,7 +145,7 @@ Even so, the quality of the brackets is important, and  checking for their squar
 * The nature of the high preload rails require precise alignment and care. You will be able to notice small deviations during the carriage movements, and provide feedback if something is not right, or if it binds.
 * This is a by-product of the design decisions, and will ensure the printer is assembled as well as possible.
 
-*My most valuable tool during this process this has been an **Engineering Square**.*
+*The most valuable tool during this process is an **Machinist Square**.*
 
 ![assemblies](Images/Guide/esquare.png)
 
