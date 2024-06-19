@@ -4,6 +4,25 @@
 
 <br>
 
+**Belt Clamp**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+Hex Nut |  M3 | 2
+Screw Button Head| M3 8mm | 2
+
+**Belt Tensioner**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+Hex Nut |  M3 | 4
+Screw Button Head | M3 12mm | 2
+Screw Countersunk | M3 10mm | 2
+
+ 
+
+<br>
+
 
 - Glue the hex nuts into the sockets of the belt clamp (left) to prevent them from falling during installation.   
 
@@ -35,6 +54,8 @@
 | Magnet 6x3mm                  | 2        |
 | Screw Button Head M3 20mm     | 2        |
 | Screw Socket Head M3 40mm     | 1        |
+
+<br>
 
 
 ![](Images/Guide/y_tensioner.jpg)

@@ -6,6 +6,7 @@
 ## **[Y Belt Installation](Belt-Installation-Y-Axis)** 
 ## **[[Bed Heater]]** 
 ## **[[Ebox]]** 
+## **[[Breakout-Box]]** 
 ## **[[Aux Fan]]** 
 ## **[[Tuning]]** 
 

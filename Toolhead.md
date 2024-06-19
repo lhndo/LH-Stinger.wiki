@@ -1,9 +1,12 @@
-<br>
+**Contents:**
 
 <!--ts-->
-- [Assembly](#assembly)
+- [Toolhead](#toolhead)
+    - [Assembly](#assembly)
+    - [Tensioner Block](#tensioner-block)
 - [Probe](#probe)
-- [Tensioner Block](#tensioner-block)
+    - [QuickDraw Probe](#quickdraw-probe)
+    - [Toolhead Probe Dock](#toolhead-probe-dock)
 - [Bowden Length](#bowden-length)
 - [Cable Routing](#cable-routing)
 
@@ -12,13 +15,37 @@
 
 ![](Images/Log/toolhead_a.jpg)
 
-<br><br><br>
+<br>
 
 <br>  
 
-### Assembly
+# Toolhead
 
 [**Toolhead** - Online CAD Viewer  ](http://tiny.cc/lhs-toolhead)  
+
+<br>
+
+### Assembly
+
+**Toolhead Part List:**
+
+| Type | Item  |  Quantity |
+|---|---|---|
+Cooling Fan | Radial 5015 | 2
+Cooling Fan | Axial 4010 | 2
+Hotend | Phaetus Dragon HF | 1
+Extruder | Orbiter V2.0 | 1
+Heat Insert | M3 Long 4.6x5.7 | 4
+Heat Insert | M3 Short 5x4 | 7
+Nut Hex | M3 | 1
+Screw Button Head | M3 12mm | 2
+Screw Button Head | M3 16mm | 4
+Screw Button Head | M3 20mm | 4
+Screw Button Head | M3 40mm | 4
+Screw Button Head | M3 8mm | 2
+Washer | M3 7x0.5mm | 2
+
+
 
 <br>
 
@@ -29,9 +56,62 @@
 
 <br>
 
-### Probe
+<br>
 
-#### QuickDraw Probe
+### Tensioner Block
+
+**Tensioner Block Part List:**
+| Type | Item  |  Quantity |
+|---|---|---|
+|Heat Insert | M3 Long 4.6x5.7| 4
+|Heat Insert | M3 Short 5x4|2
+Screw Button Head | M3 6mm | 2
+Screw Countersunk | M3 16mm | 1
+Screw Socket Head | M3 12mm | 3
+Screw Socket Head | M3 40mm | 1
+
+<br>
+
+- Sand flat the mating area of the tensioner block
+  
+![](Images/Guide/sandx.png)  
+
+<br>
+
+- If you have difficulties inserting the belt loop on the left side of the belt tensioner, then try wetting the belt, or dipping it in soapy water to decrease friction, and push the belt in with a pair of pliers.
+  
+![](Images/Guide/beltloop.png)
+  
+![](Images/Guide/x_belt.png)  
+
+<br>
+
+- The two side screws are used to add extra stiffness to the assembly by clamping the linear rail cart.  
+   This solution showed a considerable improvement in resonance testing.
+1. Add a threadlocker to the screws
+2. Tighten the screws into the block while keeping an eye to the side gap between the cart and the toolhead.   
+   The screws should be snug against the cart, but not so they would bend the printed part (too much : ) ).
+
+![](Images/Guide/xclamp.png)
+
+<br>
+
+# Probe
+
+
+
+### QuickDraw Probe
+
+<br>
+
+**QuickDraw Probe Part List:**
+| Type | Item | Quantity |
+|---|---|---|
+|Microswitch| Omron D2F-5| 1
+|Magnet | 6x3 mm | 2
+|Screw Cap Head | M2.5 8mm | 2
+
+<br>
 
 * Get familiar with the orientation of the switch and the screws by checking the taper of the side slots
 * Measure the magnets and the inner diameter of the magnet sockets
@@ -45,7 +125,18 @@
 
 <br>
 
-#### Toolhead Probe Dock
+### Toolhead Probe Dock
+
+<br>
+
+**Toolhead Part List:**
+
+| Type | Item  |  Quantity |
+|---|---|---|
+|Magnet | 6x3 mm | 4
+| Wire | Endstop cable | 1
+
+<br>
 
 - Clean up any excess plastic from the holes and check the diameter before inserting the magnets. A 6mm drill bit can be helpful in this case. 
 - Getting the magnets stuck in the wrong place during insertion is not easiest thing to deal with. 
@@ -70,36 +161,11 @@
   
 ![](Images/Guide/qdwire.png) 
 
-<br>
-
-### Tensioner Block
-
-- Sand flat the mating area of the tensioner block
-  
-![](Images/Guide/sandx.png)  
 
 <br>
 
-- If you have difficulties inserting the belt loop on the left side of the belt tensioner, then try wetting the belt, or dipping it in soapy water to decrease friction, and push the belt in with a pair of pliers.
-  
-![](Images/Guide/beltloop.png)
-  
-![](Images/Guide/x_belt.png)  
+# Bowden Length
 
-<br>
-
-- The two side screws are used to add extra stiffness to the assembly by clamping the linear rail cart.  
-   This solution showed a considerable improvement in resonance testing.
-1. Add a threadlocker to the screws
-2. Tighten the screws into the block while keeping an eye to the side gap between the cart and the toolhead.   
-   The screws should be snug against the cart, but not so they would bend the printed part (too much : ) ).
-
-![](Images/Guide/xclamp.png)
-
-
-<br>
-
-### Bowden Length
 <br>
 
 **Toolhead**
@@ -115,11 +181,12 @@
 
 <br>
 
-### Cable Routing
+# Cable Routing
 
 Note: The fan cables are glued to the outside face of the blower fans
 
 <br>
+
 
 ![](Images/Guide/t1.JPEG)
 ![](Images/Guide/t2.JPEG)

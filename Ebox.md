@@ -1,23 +1,23 @@
 ## Contents:
-- [Contents:](#contents)
+- [Safety](#safety)
 - [CAD](#cad)
 - [Octopus Pro Wiring](#octopus-pro-wiring)
-  - [Wiring Diagram](#wiring-diagram)
+  - [Ebox Wiring](#ebox-wiring)
   - [Configuration Notes](#configuration-notes)
-- [Assembly](#assembly)
+- [Ebox Assembly](#ebox-assembly)
 - [Tips](#tips)
 
 <br>
 
+## Safety
+
 >[!IMPORTANT]  
 > Please ensure you read the [**Safety**](Safety) section of this guide. 
-<br>
 
-## CAD
-
-[**Ebox** - Online CAD Viewer  ](http://tiny.cc/lhs-ebox)   
 
 <br>
+
+
 
 ## Octopus Pro Wiring
 
@@ -26,12 +26,6 @@
 
 _Note: The WAGO connector holders are attached with strong double sided mounting tape._
 
-
-<br>
-
-### Wiring Diagram  
-
-![LHS Ebox Power Wiring Diagram](Images/LHS%20Power%20Wiring.png)
 
 <br>
 
@@ -74,7 +68,53 @@ For the 2 wire PT1000 hotend thermistor connected to the Octopus Pro though the 
 
 <br>
 
-## Assembly
+
+<br>
+
+## Ebox Assembly
+
+<br>
+
+[**Ebox** - Online CAD Viewer  ](http://tiny.cc/lhs-ebox)   
+
+<br>
+
+**Main Components List:**
+
+| Type | Item  |  Quantity |
+|---|---|---|
+| Mainboard| Octopus Pro v1.1 h723| 1
+| Host | BTT Pi v1.2 | 1
+| Fan | Axial 6025 | 2
+| PSU | Meanwell LSR-350-24V | 1
+| PSU | Meanwell  LRS-150-36V | 1
+| Connector | WAGO 221 5pos | 3
+| Power Socket | 3P Fused Terminal  | 1
+
+<br>
+
+**Ebox Part List :**
+
+| Type | Item  |  Quantity |
+|---|---|---|
+Magnet | 6x3 mm | 4
+Heat Insert| M3 Long 4.6x5 |	1
+Heat Insert| M3 Short 5x4  |49
+Screw Button Head| M3 10mm  |	3
+Screw Button Head| M3 20mm  |	1
+Screw Button Head| M3 6mm  |	5
+Screw Button Head| M3 8mm  |	3
+Screw Countersunk| M3 10m |	17
+Screw Countersunk| M3 20mm  |	1
+Screw Countersunk| M3 8mm  |10
+Screw Countersunk| M4 10mm  |	3
+Screw Countersunk| M4 25mm  |	1
+Screw Socket Head| M2.5 8mm  |	4
+Screw Socket Head| M3 30mm |	8
+Screw Socket Head| M3 8mm  |	8
+
+<br>
+<br>
 
 - The following part groups have to be glued together with CA glue.
 
@@ -86,8 +126,19 @@ For the 2 wire PT1000 hotend thermistor connected to the Octopus Pro though the 
   
 ![hinge](Images/Guide/eboxhinge.png)
 
-## Tips
 
+
+<br>
+
+## Ebox Wiring  
+
+![LHS Ebox Power Wiring Diagram](Images/LHS%20Power%20Wiring.png)
+
+<br>
+
+
+## Tips
+* Please ensure you read the [**Safety**](Safety) section of this guide. 
 * Ask for professional help when dealing with AC connections
 * Disconnect the power cable when working on the electronics or opening the box exposing the AC side
 * Use the appropriate tools for crimping (check the BOM for recommendations)  

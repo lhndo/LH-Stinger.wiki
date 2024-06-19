@@ -21,10 +21,11 @@
 
 <br>
 
-# BOM
+
 
 The following parts are required for the complete assembly of two auxiliary fans:
- 
+
+**Aux Fan Part List:**
 
 | Type | Item  |  Quantity |
 |---|---|---|

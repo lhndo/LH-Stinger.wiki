@@ -3,10 +3,10 @@
 - [Frame](#frame)
     - [Assembly Order](#assembly-order)
     - [Drill and Tap Guide](#drill-and-tap-guide)
-    - [Main Frame](#main-frame)
-    - [Frame Assembly Steps](#frame-assembly-steps)
     - [Preloading Square T-Nuts](#preloading-square-t-nuts)
-    - [Linear Rail insertion](#linear-rail-insertion)
+    - [Frame Squareness](#frame-squareness)
+    - [Frame Assembly](#frame-assembly)
+    - [Linear Rails](#linear-rails)
 - [Z](#z)
     - [Z Mount Assembly](#z-mount-assembly)
     - [Z Tensioners](#z-tensioners)
@@ -79,6 +79,17 @@ It is recommended to print these parts and refer to the CAD Printer assembly for
 
 <br>
 
+**Frame Extrusions**
+
+| Type | Item  |  Quantity |
+|---|---|---|
+| X Extrusion |  2020  - 323mm | 1
+| Y Extrusion | 3090 - 345mm | 1
+| Z Extrusion | 3060 - 400mm | 2
+| Top Extrusion | 3030 - 400mm | 1
+| Bottom Extrusion | 3090 - 400mm | 1
+
+<br>
 
 ### Assembly Order
 
@@ -105,12 +116,28 @@ It is recommended to print these parts and refer to the CAD Printer assembly for
 
 <br>
 
-### Main Frame
 
-It is recommended to use **Threadlocker** for the screws part of the **Frame** assembly. 
-Note that **Loctite** cannot touch printed parts, or they will degrade. Use it only  for the large metal to metal assemblies.
 
-#### Frame Squareness
+### Preloading Square T-Nuts 
+
+<br>
+
+
+* Preload the following Square T-Nuts before closing the extrusion members.  
+
+**T-Nut Preload List:**
+
+| Type | Item  |  Quantity |
+|---|---|---|
+| T-Nut Square | 3030 M6 | 24
+| T-Nut Square | 3030 M5 | 4
+| T-Nut Square | 3030 M3 | 4
+
+<br>
+
+![Nut Preloading](Images/Guide/nut_preload.jpg)
+
+### Frame Squareness
 
 *The printer was design to be assembled using Die-Cast metal brackets. This will add extra rigidity to the assembly, and ensure that you don't have to rely on the precision of  extrusion cuts. 
 Even so, the quality of the brackets is important, and  checking for their squareness before assembly is recommended. Don't be afraid to shim parts where needed to achieve a square fit!*   
@@ -127,7 +154,59 @@ You can find a link to the one I use in the bottom **Tools** section of the [**B
 
 <br>
 
-### Frame Assembly Steps
+### Frame Assembly
+
+<br>
+
+**Side Bottom Bracket Assembly** (x2)
+
+| Type | Item  |  Quantity |
+|---|---|---|
+| Bracket |Cast 90 Degree Corner 3030 - 6 Slot |	1
+| Bracket |Cast 90 Degree Corner 3030 - No tabs |	1
+| Plate | Joining Plate 3030 |	1
+| Foot | Hard Foam Pad |	1
+T-Nut - Square | 3030 - M6 | 5
+Washer | M6 12x1.6mm | 2
+Screw Button Head | M6 10mm | 2
+Screw Button Head | M8 16mm | 3
+Screw Countersunk | M6 14mm | 1
+Screw Socket Head | M6 12mm | 2
+
+<br>
+
+**Y Bracket Assembly** (x4)
+
+| Type | Item  |  Quantity |
+|---|---|---|
+| Bracket |Cast 90 Degree Corner 3030 - No tabs |	1
+T-Nut - Square | 3030 - M6 | 2
+Screw Countersunk | M6 14mm | 2
+
+<br>
+
+**Top Bracket Assembly** (x2)
+
+| Type | Item  |  Quantity |
+|---|---|---|
+| Bracket |Cast 90 Degree Corner 3030 - 6 Slot |	1
+| Bracket | Hidden Three Way Corner 3030 |	1
+| Screw Socket Head | M6 12mm |	2
+| T-Nut Square | 3030 - M6 |	2
+| Washer | M6 12x1.6mm |	2
+| Grub Screw | M6 8mm |	4
+
+
+
+*preloaded T-Nuts are listed in the tables above
+
+<br>
+
+
+* :exclamation: It is recommended to use **Threadlocker** for the screws part of the **Frame** assembly. 
+    * Note that **Loctite** cannot touch printed parts, or they will degrade. Use it only  for the large metal to metal assemblies.
+
+<br>
 
 * Start with the main bottom **3090 400mm** extrusion and attach the left  **3060 400mm** Z extrusion.
 * After these are square and fully tightened, preload the [required Square T-Nuts](#preloading-square-t-nuts) and attach the second Z extrusion.
@@ -138,13 +217,7 @@ You can find a link to the one I use in the bottom **Tools** section of the [**B
 
 <br>
 
-### Preloading Square T-Nuts 
 
-<br>
-
-* Preload the following Square T-Nuts before closing the extrusion members.  
-
-![Nut Preloading](Images/Guide/nut_preload.jpg)
 
 
 > [!TIP]
@@ -161,15 +234,54 @@ You can find a link to the one I use in the bottom **Tools** section of the [**B
 
 <br>
 
-:warning: _**The Linear Rails have to be inserted prior to closing access to the extrusion t-slot.**_
 
-### Linear Rail insertion  
+### Linear Rails  
+
+
+
+**X Rail:**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+| Linear Rail | MGN 12H 300mm | 1
+|T-Nut - Square | 2020 - M3 | 12
+| Screw Socket Head | M3 8mm |12
+
+<br>
+
+**Y Rail:** (x2)
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+| Linear Rail | MGN 12H 300mm | 1
+|T-Nut - Square | 3020 - M3 | 12
+| Screw Socket Head | M3 12mm | 12
+
+<br>
+
+**Z Rail** (x2)
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+| Linear Rail | MGN 12H 250mm | 1
+|T-Nut - Square | 3020 - M3 | 6
+| Screw Socket Head | M3 12mm | 6
+
+ *quantity per rail
+
+ <br>
+
+:warning: _**The Linear Rails have to be inserted prior to closing access to the extrusions t-slot!**_
+ 
+ <br>
+
 
 * Attach the square t-nuts loosely to the rail, then slide the rail into the extrusion t-slot.   
 * **Z Axis** - Insert the rails before enclosing the frame with the top extrusion.
 * **Y Axis** - Insert the rails before adding the motor mounts at the end of the extrusion. 
 * Use the printed guides to help with the alignment of the rails. 
   * :exclamation: Try mirroring the exact steps, movements, and guide placement on both sides to ensure a precise alignment between the matching rails.  
+* Tighten the screws to a consistent torque starting with the middle ones and progressing towards the edges
 
 <br>
 
@@ -179,14 +291,58 @@ You can find a link to the one I use in the bottom **Tools** section of the [**B
 
 <br>
 
-:exclamation: **The printed parts have markings on them to help with alignment and installation.**
 
 <br>
 
-Left Mount:
+**Left Z Drive Part List:**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+| Motor | Nema 17 LDO-42STH40-1684AC | 1
+Pulley |  2GT-20T 6mm | 2
+Pulley | 80T 6mm | 1
+Bearing | 625 2RS | 3
+Shim | 10 x 5 x 1mm | 4
+Shaft | D Shape -  72mm x 5mm | 1
+Belt | 2mgt 6mm 188mm Closed Loop | 1
+Heat Insert | M3 Long 4.6x5.7 | 6
+Washer | M4 9 x 0.5mm | 1
+Washer | M3 7x0.5mm | 6
+Screw Socket Head | M3 12mm | 4
+Screw Socket Head | M3 22mm | 2
+Screw Socket Head | M3 30mm | 6
+T-Nut Drop In | 3030 - M3 | 3
+
+<br>
+
+:exclamation: **The printed parts have markings on them to help with alignment and installation.**
+
 ![](Images/Guide/z_mount_mark.png)
 
-Right Mount:
+
+<br>
+
+**Right Z Drive Part List:**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+| Motor | Nema 17 LDO-42STH40-1684AC | 1
+Pulley |  2GT-20T 6mm | 2
+Pulley | 80T 6mm | 1
+Bearing | 625 2RS | 2
+Shim | 10 x 5 x 1mm | 4
+Shaft | D Shape - 50mm x 5mm | 1
+Belt | 2mgt 6mm 188mm Closed Loop | 1
+Heat Insert | M3 Long 4.6x5.7 | 4
+Washer | M4 9 x 0.5mm | 1
+Washer | M3 7x0.5mm | 6
+Screw Socket Head | M3 12mm | 4
+Screw Socket Head | M3 22mm | 2
+Screw Socket Head | M3 30mm | 4
+T-Nut Drop In | 3030 - M3 | 3
+
+<br>
+
 ![](Images/Guide/z_mount_mark_R.png)
 
 <br>
@@ -198,6 +354,22 @@ Right Mount:
 <br>
 
 ### Z Tensioners
+
+<br>
+
+**Z Tensioner Part List** (x2)
+
+| Type | Item  |  Quantity |
+|---|---|---|	 
+Idler | Toothed 2GT-20T - 6mm  | 1
+Shaft | Round 25mm x 5mm | 1
+Shim | 7 x 5 x 0.5mm | 2
+Heat Insert | M3 Short 5x4 | 1
+T-Nut Square | 3030 - M3 | 3
+Hex Nut | M3 | 1
+Screw Button Head | M3 10mm | 2
+Screw Button Head | M3 20mm | 1
+Screw Socket Head | M3 14mm | 1
 
 <br>
 
@@ -225,6 +397,19 @@ Assembly Cross Section and Hardware:
 ### Feet Assembly
 <br>
 
+**Feet Part List** (x4)
+
+| Type | Item  |  Quantity |
+|---|---|---|	 
+Foot | Rubber  | 1
+T-Nut Square |  3030 - M5 | 1
+Washer | M5 14.8x1.2mm | 1
+Hex Nut | M5 | 2
+Screw Socket Head | M5 35mm | 1
+
+
+<br>
+
 *Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to the Y stepper mounts.*  
 *It is recommended to use larger washers than the image below.*  
 
@@ -236,6 +421,26 @@ Assembly Cross Section and Hardware:
 
 <br>
 
+**Y Drive Part List** (x2)
+
+| Type | Item  |  Quantity |
+|---|---|---|	 
+Motor | LDO Nema_17_42STH48-2504AC | 1
+Pulley | 2GT-20T - for 9mm Belt| 1
+Idler | Toothed 2GT-20T - 9mm Belt - 5mm Bore | 1
+Shaft | Round 30mm x 5mm | 1
+Bearing | 625 2RS | 1
+Shim | 7 x 5 x 0.5mm | 2
+Heat Insert | M3 Long 4.6x5.7 | 3
+Screw Button Head | M3 6mm | 1
+Screw Button Head | M8 16mm | 2
+Screw Socket Head | M3 30mm | 2
+Screw Socket Head | M3 30mm | 1
+Screw Socket Head | M3 35mm | 2
+Screw Socket Head | M3 45mm | 1
+
+
+<br>
 
 ![](Images/Guide/y_mount_screw.png)
 
@@ -290,6 +495,7 @@ An optional pulley mod is available here: **[[Y-Pulley-Mod]]**
 
 ### Carriage
 
+
 <br>
 
 :arrow_right: **For the Carbon Fiber Bed Carriage assembly instructions please check out the [[CF-Carriage-Assembly]] guide.**
@@ -302,6 +508,18 @@ An optional pulley mod is available here: **[[Y-Pulley-Mod]]**
 
 <br>
 
+**Cart Mount Part List** (x2)
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+Heat Insert | M3 Long 4.6x5.7 | 3
+Washer | M3 7x0.5mm | 3
+Screw Button Head | M3 12mm | 4
+Screw Button Head | M3 30mm | 2
+Screw Button Head | M3 35mm | 1
+
+<br>
+
 - Sand flat the mating side the Y cart mounts. Be careful to keep things flat and not change the 90 degree angle between the cart and the bed carriage planes
   
 ![](Images/Guide/sady.png)
@@ -309,6 +527,8 @@ An optional pulley mod is available here: **[[Y-Pulley-Mod]]**
 <br>
 
 #### Carriage Mounting
+
+
 
 <br>
 
@@ -331,7 +551,10 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 ### Y Belt Installation
 
+
 <br>
+
+
 
 :arrow_right: **For the belt installation instructions please check out the [[Belt Installation Y Axis]] guide.**
 
@@ -353,6 +576,30 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 
 ### Bed 
+
+<br>
+
+**Bed Mount**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+Carbon Fiber | Spacer 10x4x3mm | 4 
+Washer | M4 9 x 0.5mm | 8
+Hex Nut | M3 Locking | 4
+Screw Countersunk | M3 18mm | 3
+Screw Countersunk | M3 22mm | 1
+
+<br>
+
+**Cable Relief**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+Carbon Fiber | Short Arm | 1
+Hex Nut | M3 | 2
+Screw Button Head | M3 6mm | 2
+
+<br>
 
 :arrow_right: **For the bed heater installation instructions please check the [[Bed Heater]] guide.**
 
@@ -407,6 +654,22 @@ The following steps are done off the printer:
 
 **Right Mount**
 
+| Type | Item  |  Quantity |
+|---|---|---|	
+Idler | Toothed for 2GT-20T - 6mm Belt| 1
+Shaft | Round 25mm x 5mm | 1
+Shim | 7 x 5 x 0.5mm | 3
+Shim | 10 x 5 x 1 | 1
+T-Nut Square | 2020 - M5 | 2
+Hex Nut | M3 | 1
+Screw Socket Head | M5 10mm Low Head | 1
+Screw Socket Head | M5 12mm | 1
+Screw Button Head | M3 12mm | 1
+Screw Socket Head | M3 12mm | 2
+Screw Socket Head | M3 22mm | 2
+
+<br>
+
 * Insert the the idler shaft, two precision shims/washers, and the toothed idler
 * Thread the X belt in behind the idler
 * Screw the mount to the cart
@@ -417,9 +680,35 @@ The following steps are done off the printer:
 >  Insert the idler shaft back in while pushing out the hex key.
 
 
+<br>
+
 ![](Images/Guide/x3.png)
 
+<br>
+<br>
+
 **Left Mount**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+Motor | LDO Nema_17_42STH48-2504AC| 1
+Pulley |2GT-20T - For 6mm Belt| 1
+Bearing | 625 2RS | 1
+Heat Insert | M3 Short 5x4 | 1
+T-Nut - Square | 2020 - M5 | 2
+Hex Nut | M3 | 1
+Shim | 7 x 5 x 0.5mm | 2
+Shim | 10 x 5 x 1mm | 1
+Screw Socket Head | M3 14mm | 2
+Screw Socket Head | M3 12mm | 1
+Screw Button Head | M3 10mm | 3
+Screw Socket Head | M3 30mm | 1
+Screw Socket Head | M3 35mm | 2
+Screw Button Head | M3 12mm | 1
+Screw Socket Head | M5 10mm Low Head | 1
+Screw Socket Head | M5 12mm | 1
+
+<br>
 
   * Preload the four cart screws thought the round opening.
   * Screw the mount to the cart by using the hex key access holes from the right side.
@@ -500,6 +789,55 @@ When you have the printer setup and running, please repeat the following procedu
 
 # Endstops
 
+<br>
+
+
+**Cart Stop** (x6)
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+T-Nut Drop | 3030 - M3 | 1
+Screw Socket Head | M3 12mm | 1
+
+<br>
+
+**X Endstop**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+MicroSwitch| With Lever | 1
+T-Nut Drop | 2020 - M3 | 1
+Screw Socket Head| M3 12mm | 1
+
+<br>
+
+**Y Endstop**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+MicroSwitch| With Lever | 1
+T-Nut Drop | 3030 - M3 | 1
+Screw Button Head| M2 8mm | 2
+Screw Socket Head| M3 12mm | 1
+
+<br>
+
+**Z Endstop**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+MicroSwitch| With Lever | 1
+Heat Insert| M3 Short 5x4 | 2
+T-Nut Drop | 3030 - M3 | 1
+Washer| M3 7x0.5mm | 2
+Screw Button Head| M2 8mm | 2
+Screw Button Head| M3 12mm | 2
+Screw Socket Head| M3 12mm | 1
+
+
+
+<br>
+
 **Microswitch installation:** 
 
 - First test if the microswitch fits into the mount. There are backside holes built into the mounts to push the microswitch back out.
@@ -516,6 +854,19 @@ When you have the printer setup and running, please repeat the following procedu
 <br>
 
 # Probe Dock
+
+**Probe Dock**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+Magnet | 6x3mm | 4
+T-Nut Drop In | 3030 - M3 | 1
+Screw Button Head | M3 12mm | 1
+Washer| M3 7x0.5mm | 1 
+Hex Nut |  M3 | 1
+Screw Button Head| M3 6mm | 1
+
+<br>
 
 The following steps will ensure that the probe dock is properly set to work with the default parameters set in the configuration (**quickdrawprobe.cfg**)
 
