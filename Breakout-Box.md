@@ -74,7 +74,7 @@ https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbea
 
 
 Note: the Yellow (Toolhead) route is set in this position for future enclosure compatibility.  
-If your wires are not long enough, then you can route it the normal way thought the outside of the Z extrusion.
+If your wires are not long enough, then you can route it the normal way, along the outside of the Z extrusion.
 
 
 ![](Images/Guide/lhsb_wiring.png)
