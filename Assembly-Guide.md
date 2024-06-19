@@ -634,11 +634,11 @@ Screw Button Head | M3 6mm | 2
 
 <br>
 
-❗ Do not attach the toolhead belt tensioning module to the toolhead until finishing assembling the X gantry. 
+❗ Do not attach the toolhead belt tensioning module to the toolhead until after finishing assembling the X gantry. 
 
 The following steps are done off the printer:
 
-* Fold the belt and roughly measure and mark the length of the loop that would go inside the tensioner. This will let you know when it's inserted all the way though.
+* Fold the belt and roughly measure or mark the length of the loop that would go inside the tensioner (the belt loop around the screw depicted in the image below). This will let you know when it's inserted all the way though.
 * Coat the belt loop with water (and soap) to make the insertion easier
 * Push it in using pliers if it doesn't go in easily
 * When you think you are done, you can insert a hex key into the hole and pull the belt to check if it's looped all the way into the cavity.
