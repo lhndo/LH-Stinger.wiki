@@ -36,7 +36,7 @@
 >[!IMPORTANT]  
 > Please ensure you read the [**Safety**](Safety) section. 
 >
-> ***It is highly recommended to read this guide thoroughly and consult the **CAD Assemblies** before and during the build process.  
+> ***It is highly recommended to thoroughly read this guide and consult the **CAD Assemblies** before and during the build process.  
 > The models have been designed to reflect a real build as close as possible and will serve as your main reference guide.***
 >
 >The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for this purpose.  
