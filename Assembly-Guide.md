@@ -1,3 +1,4 @@
+**Contents:**
 - [General Notes](#general-notes)
     - [Printed Guide Parts](#printed-guide-parts)
 - [Frame](#frame)
@@ -40,10 +41,10 @@
 ***It is recommended to consult the **CAD Assemblies** before and during the build process.  
 The models have been designed to reflect a real build as close as possible and will serve as your main reference guide.***
 
->[!TIP]  
-> The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for this purpose.  
-<br>
 
+The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for this purpose.  
+
+<br>
 
 You can explore the **CAD Assemblies** by following the links below:
 
@@ -55,8 +56,7 @@ You can explore the **CAD Assemblies** by following the links below:
 
 <br>
 
-Additional images from the **LH Stinger** prototype build are available in the **[[Build Log]]** section.
-
+*Additional images from the **LH Stinger** prototype build are available in the **[[Build Log]]** section.*
 *Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) server to ask for advice, or to study other **LH Stinger** builds.*  
 
 <br>
@@ -136,6 +136,8 @@ It is recommended to print these parts and refer to the CAD Printer assembly for
 <br>
 
 ![Nut Preloading](Images/Guide/nut_preload.jpg)
+
+<br>
 
 ### Frame Squareness
 
@@ -289,8 +291,6 @@ Screw Countersunk | M6 14mm | 2
 
 ### Z Mount Assembly
 
-<br>
-
 
 <br>
 
@@ -397,7 +397,7 @@ Assembly Cross Section and Hardware:
 ### Feet Assembly
 <br>
 
-**Feet Part List** (x4)
+**Part List** (x4)
 
 | Type | Item  |  Quantity |
 |---|---|---|	 
@@ -583,7 +583,7 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 
 | Type | Item  |  Quantity |
 |---|---|---|	
-Carbon Fiber | Spacer 10x4x3mm | 4 
+Spacer | CFRP Spacer 10x4x3mm | 4 
 Washer | M4 9 x 0.5mm | 8
 Hex Nut | M3 Locking | 4
 Screw Countersunk | M3 18mm | 3
@@ -595,7 +595,7 @@ Screw Countersunk | M3 22mm | 1
 
 | Type | Item  |  Quantity |
 |---|---|---|	
-Carbon Fiber | Short Arm | 1
+Arm | CFRP Short Arm | 1
 Hex Nut | M3 | 2
 Screw Button Head | M3 6mm | 2
 
@@ -652,7 +652,7 @@ The following steps are done off the printer:
 
 <br>
 
-**Right Mount**
+**X Right Mount**
 
 | Type | Item  |  Quantity |
 |---|---|---|	
@@ -687,7 +687,7 @@ Screw Socket Head | M3 22mm | 2
 <br>
 <br>
 
-**Left Mount**
+**X Left Mount**
 
 | Type | Item  |  Quantity |
 |---|---|---|	
