@@ -4,7 +4,9 @@
 - [Printed Parts](#printed-parts)
 - [Tips](#tips)
   - [Sherpa Mini](#sherpa-mini)
+- [BOM Changes](#bom-changes)
 - [Issues](#issues)
+
 
 
 
