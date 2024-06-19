@@ -51,6 +51,7 @@ T-Nut - Drop In | 3030 - M3 | 3
 
 ## LHS Breakbeat Board
 
+**Project:**
 https://github.com/lhndo/LH-Stinger/tree/main/PCB/LHS%20Breakbeat
 
 **Schematic:**
@@ -75,4 +76,4 @@ If your wires are not long enough, then you can route it the normal way thought 
 
 ## Wiring Harness
 
-![]([Images/Guide/lhsb_wiring.png](https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbeat%20-%20Wiring%20Harness.png))
+![](https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbeat%20-%20Wiring%20Harness.png)
