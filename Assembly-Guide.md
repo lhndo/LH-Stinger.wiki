@@ -613,7 +613,7 @@ Screw Button Head | M3 6mm | 2
 
 <br>
 
-* At minimum use one 3mm CF spacer + 1mm washer and check for clearance. Best to use 2x 3mm CF spacers.
+* At minimum use one 3mm CF spacer + 1mm washer and check for clearance. For extra safety use 2x 3mm CF spacers.
 
 ![](Images/Guide/bedclearance.png)  
 
