@@ -45,7 +45,9 @@ Screw Button Head | M3 40mm | 4
 Screw Button Head | M3 8mm | 2
 Washer | M3 7x0.5mm | 2
 
+<br>
 
+![](Images/Guide/toolheadhardware.png)
 
 <br>
 
@@ -54,7 +56,7 @@ Washer | M3 7x0.5mm | 2
 
 ![](Images/Guide/thins.png)  
 
-<br>
+
 
 <br>
 
@@ -69,6 +71,10 @@ Screw Button Head | M3 6mm | 2
 Screw Countersunk | M3 16mm | 1
 Screw Socket Head | M3 12mm | 3
 Screw Socket Head | M3 40mm | 1
+
+<br>
+
+![](Images/Guide/xtensblock.png)  
 
 <br>
 
