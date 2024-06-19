@@ -281,7 +281,7 @@ Screw Countersunk | M6 14mm | 2
 * Attach the square t-nuts loosely to the rail, then slide the rail into the extrusion t-slot.   
 * **Z Axis** - Insert the rails before enclosing the frame with the top extrusion.
 * **Y Axis** - Insert the rails before adding the motor mounts at the end of the extrusion. 
-* Use the printed guides to help with the alignment of the rails. 
+* Use the printed guides for alignment and spacing to position the rails
   * :exclamation: Try mirroring the exact steps, movements, and guide placement on both sides to ensure a precise alignment between the matching rails.  
 * Tighten the screws to a consistent torque starting with the middle ones and progressing towards the edges
 
@@ -528,21 +528,25 @@ Screw Button Head | M3 35mm | 1
 
 #### Carriage Mounting
 
+* Attach the mounts to the Linear Rail Carts
+* Place the carriage onto the cart mounts
+  * :exclamation: Make sure the tensioner side of the carriage faces the front motor mount. (The front is the side is opposite to the Y endstop, and has a 25mm spacing between the end of the rail and the end of the extrusion)
+* On each side, tighten the carriage to the mount by tensioning the screws progressively, while tightening the middle screw a bit more each time so that the carriage won't bow
+* Proceed with the adjustment section below if the motion is not smooth and the carriage binds
 
 
-<br>
+#### Adjustment
 
-Below are a couple of tips if you encounter any binding or misalignments during the Y carriage and cart mount installation:
-
-* On each side, tighten the carriage to the mount by tensioning the screws progressively, while tightening the middle screw a bit more each time so that the carriage won't bow.
 * After fully tightening, loosen the right side screws of the carriage to the cart mount just enough so things can self adjust (not totally loose or free). Move the carriage back and forth gently a few times.
-* Tighten the right side again, as recommended in the first step.  
-* Loosen the right side screws between the cart mount and the cart (linear bearing) just enough to self adjust. Move the carriage back and forth.  
-* Tighten the mount back to the cart.  
+* Tighten the right side again, as recommended in the first step
+* Loosen the right side screws between the cart mount and the cart (linear bearing) just enough to self adjust. Move the carriage back and forth
+* Tighten the mount back to the cart
+* Repeat if needed
 
 <br>
 
-Try the following steps if the movement still binds:
+
+If the binding is still very noticeable, then you can try the following procedure:
 
 * With the carriage and cart mounts tightened, loosen up all the right rail screws just enough so it can self adjust. Move the carriage front and back to align the rail to the opposite one. Tighten it back using the same amount of torque/turns for every screw and do not over tighten it.
 Move the cart and notice if there are individual binding spots. Adjust the torque of the screw in that location and see if the binding improves.
