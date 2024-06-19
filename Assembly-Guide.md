@@ -306,12 +306,12 @@ Shim | 10 x 5 x 1mm | 4
 Shaft | D Shape -  72mm x 5mm | 1
 Belt | 2mgt 6mm 188mm Closed Loop | 1
 Heat Insert | M3 Long 4.6x5.7 | 6
+T-Nut Drop In | 3030 - M3 | 3
 Washer | M4 9 x 0.5mm | 1
 Washer | M3 7x0.5mm | 6
 Screw Socket Head | M3 12mm | 4
 Screw Socket Head | M3 22mm | 2
 Screw Socket Head | M3 30mm | 6
-T-Nut Drop In | 3030 - M3 | 3
 
 <br>
 
@@ -334,12 +334,12 @@ Shim | 10 x 5 x 1mm | 4
 Shaft | D Shape - 50mm x 5mm | 1
 Belt | 2mgt 6mm 188mm Closed Loop | 1
 Heat Insert | M3 Long 4.6x5.7 | 4
+T-Nut Drop In | 3030 - M3 | 3
 Washer | M4 9 x 0.5mm | 1
 Washer | M3 7x0.5mm | 6
 Screw Socket Head | M3 12mm | 4
 Screw Socket Head | M3 22mm | 2
 Screw Socket Head | M3 30mm | 4
-T-Nut Drop In | 3030 - M3 | 3
 
 <br>
 
