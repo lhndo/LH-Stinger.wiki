@@ -70,6 +70,34 @@ _Included in [STL/Breakout Box Parts.3mf](https://github.com/lhndo/LH-Stinger/tr
 <br>
 <br>
 
+
+# BOM Changes
+
+* The following list keeps track of BOM changed done to the main project since the V1 Kit release.
+ The Kit includes extra fasteners but you might need to suppliment with a few of your own
+
+<br>
+
+**Parts**
+* Corrected 6x3m Magnets amount from 12 to 16pcs
+
+
+**Screw Tracker**
+
+**Ebox:**
+* 1x M3 FHCS
+* 9x M3 4x5 Heat Insert
+
+**Breakout Box:**
+* 1x M3 12mm SHCS
+* 2x M3 30mm SHCS
+* 11x M3 10mm FHCS
+* 1x M3 4x5 Heat Insert
+* 3x T-Nut - Drop In 3030 M3
+ 
+
+<br>
+
 # Issues
 
 <br>
