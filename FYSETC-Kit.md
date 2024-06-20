@@ -140,7 +140,7 @@ _The endstop wires have to be routed first though the endstop case, and then sol
 
 
 **Fix:**
-* Desolder the microswitches from the cable priour to endstop or probe assembly.
+* Desolder the microswitches from the cable prior to endstop/probe assembly
 
 <br>
 
@@ -175,7 +175,7 @@ _The choice of a hard rubber material for the Z Feet Pads is not ideal for the i
 
 
 **Fix:**
-* Replace the feet with a hard foam material which allows for some compression.
+* Replace the feet with a hard foam material which allows for some compression
 
 
 
