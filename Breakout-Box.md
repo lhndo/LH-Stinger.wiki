@@ -84,4 +84,6 @@ If your wires are not long enough, then you can route it the normal way, along t
 
 ## Wiring Harness
 
+:exclamation: For the power delivery cables only use genuine Molex 45750-3111/3112 crimp terminals which are rated for 13A! 
+
 ![](https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbeat%20-%20Wiring%20Harness.png)
