@@ -53,7 +53,28 @@ _Included in [STL/Breakout Box Parts.3mf](https://github.com/lhndo/LH-Stinger/tr
 
 <br>
 
+
+
 # Tips
+
+<br>
+
+## FYSETC Spider 3 H723 
+
+### Klipper Firmware
+
+Fysetc Spider 3.0 H723 - STM32H723VGT6
+
+**Flash with the following settings:**
+
+* "128KiB bootloader" and a "25Mhz crystal"
+* USB Communication interface (PA11/PA12) 
+  * or Serial Communication interface (USART1 PA10/PA9) for direct UART to Pi connection
+
+For more information please consult: 
+https://github.com/FYSETC/FYSETC-SPIDER/tree/main?tab=readme-ov-file#42-klipper
+
+<br>
 
 ## Sherpa Mini
 
@@ -126,6 +147,8 @@ _Included in [STL/Breakout Box Parts.3mf](https://github.com/lhndo/LH-Stinger/tr
 
 ![image](https://github.com/lhndo/LH-Stinger/assets/42773937/fd5f84e8-b703-4834-b14f-0858abb34db1)
 
+How to Remove and swap leads for xh2.54 Terminal:
+https://www.youtube.com/watch?v=q8tU_NEZK9g
 
 <br>
 <br>
@@ -179,8 +202,68 @@ _The choice of a hard rubber material for the Z Feet Pads is not ideal for the i
 **Fix:**
 * Replace the feet with a hard foam material which allows for some compression
 
+<br>
+<br>
 
+## Issue 1005:
+
+<hr>
+
+**Z Motor Cables**
+
+_The Z motors have a different pinout for the coils than the X and Y motors, and require a different wiring order_   
+
+![](Images/Guide/fzcable.png)
+
+
+**Fix:**
+
+Flip the middle two wires to match the orientation in the picture above.
+Perform this procedure on both Z and Z1 cables
+
+1. Pull the cable tag down
+2. Lift the plastic tabs on the middle two pins with some tweazers (one at a time)
+3. Pull the middle two wires
+4. Push down on the plastic tabs to revert to their position and retain the wires better
+5. Reinsert the wires in the orientation matching the picture above
 
 <br>
 <br>
+
+## Issue 1006:
+
+<hr>
+
+**Breakout Power Harness Ground Cable**
+
+_The Ground connection from the Breakout board (5 pin Molex) is not depicted and should be connected to the -V of the 24V PSU._  
+
+![](Images/Guide/fground.png)
+
+
+**Fix:**
+* Connect the Ground cable from the Breakout board to -V of 24V PSU
+
+<br>
+<br>
+
+## Issue 1007:
+
+<hr>
+
+**Y Stop Cable 5V Source**
+
+_The Y Spot cable also functions as a 5V power supply to the breakout board. On the Spider, this is found on the Y_MAX port, Y_MIN supplying only 3.3V_  
+
+![](Images/Guide/fystop.png)
+
+
+**Fix:**
+* Swap the Y connector with the F Sens connector, such as the Y Stop cable is connected to Y_MAX. 
+* Make sure the pins match in the configuration (default configuration will be provided for this wiring)
+
+<br>
+<br>
+
+
 
