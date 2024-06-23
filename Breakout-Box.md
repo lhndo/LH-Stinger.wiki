@@ -55,7 +55,7 @@ T-Nut - Drop In | 3030 - M3 | 3
 https://github.com/lhndo/LH-Stinger/tree/main/PCB/LHS%20Breakbeat
 
 **Schematic:**
-https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbeat%20Schematic.pdf
+https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbeat%20-%20Schematic.pdf
 
 **PCB Layout:**
 
