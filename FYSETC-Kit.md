@@ -147,7 +147,7 @@ https://github.com/FYSETC/FYSETC-SPIDER/tree/main?tab=readme-ov-file#42-klipper
 
 ![image](https://github.com/lhndo/LH-Stinger/assets/42773937/fd5f84e8-b703-4834-b14f-0858abb34db1)
 
-How to Remove and swap leads for xh2.54 Terminal:
+How to Remove and swap leads for xh2.54 Terminal:   
 https://www.youtube.com/watch?v=q8tU_NEZK9g
 
 <br>
@@ -260,7 +260,7 @@ _The Y Spot cable also functions as a 5V power supply to the breakout board. On 
 
 **Fix:**
 * Swap the Y connector with the F Sens connector, such as the Y Stop cable is connected to Y_MAX. 
-* Make sure the pins match in the configuration (default configuration will be provided for this wiring)
+* Make sure the pins match in the configuration (default configuration will be provided for this wiring setup)
 
 <br>
 <br>
