@@ -20,6 +20,8 @@ https://github.com/FYSETC/FYSETC-LH-Stinger/
 
 _Wiring Diagram:_
 
+Note: The Ground connection from the Breakout board (5 pin Molex) is not depicted and it should be connected to the -V of the 24V PSU.
+
 ![](https://github.com/FYSETC/FYSETC-LH-Stinger/blob/main/LH_Stinger_WIRING.png)
 
 
