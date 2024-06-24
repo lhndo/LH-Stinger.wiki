@@ -1,6 +1,22 @@
+**Contents:**
+- [Motion](#motion)
+- [Filament](#filament)
+- [Force Moves](#force-moves)
+- [Parking](#parking)
+- [Resonance](#resonance)
+- [Klipper](#klipper)
+
+
+<br>
+
+![](Images/Guide/macros.png)
+
+<br>
 
 >[!NOTE]
 > Default macro parameters can be configured in the **User Variables** section of **mymacros.cfg**
+
+<br>
 
 # Motion
 
@@ -11,15 +27,15 @@ This is the most used macro for homing the printer.
 
 #### QD ATTACH
 
-Attaches Probe
+Attaches probe
 
 #### QD DOCK
 
-Docks Probe
+Docks probe
 
 #### QD LATCH
 
-Locks Probe
+Locks probe
 
 #### QD MESH
 
@@ -51,7 +67,7 @@ Purges filament. Useful after loading filament.
 #### COLD PULL (Experimental)
  
 Performs a semi-automatic Cold Pull procedure.    
- Requires lowering extruder print min temp to ~80C   
+ Requires lowering extruder print min temp in **printer.cfg** to 80C or lower   
  When you hear the extruder perform the last fast retraction, go and pull out the filament by hand.
 
 Temperature can be set from the dropdown menu. Default values work well for PLA.
@@ -61,8 +77,8 @@ Temperature can be set from the dropdown menu. Default values work well for PLA.
 # Force Moves
 
 >[!WARNING]
->The following macros **force set** the axis position, without homing, and may cause crashes. 
->Use responsably and double check the toolhead and bed positions before using them.
+>The following macros **force set** the axis position without homing and can cause crashes.  
+>Use with caution and double check the toolhead and bed positions before using them.
 
 
 #### AWD SYNC
@@ -81,19 +97,19 @@ Moves the Z axis up by 30mm then disables steppers.
 Moves the Z axis down by 30mm then disables steppers. 
 
 >[!IMPORTANT]
->If the print finishes up very high, close to maximum Z, then **you need** to use **FORCE DOWN** macro before homing next time not to hit the stops or the top extrusion.    
->This is due to the probe doing a Z hop initially.
+>If the print finishes up very high, close to maximum Z, then **you need** to use **FORCE DOWN** macro before homing next time.    
+>This is due to the probe requiring an initial Z Hop movement, which could cause collisions with the rail stops or the top extrusion.
 
 
 #### FORCE SET POS
 
-Sets the position to the test resonances (ADXL) probing location.
-If that is not found, it defaults to X127 Y127 Z0
-Custom values can be set from the dropdown menu
+Sets the position to the test resonances (ADXL) probing location.  
+If that is not found, it defaults to X127 Y127 Z0.  
+Custom values can be set from the dropdown menu.  
 
 #### DISABLE
 
-Disables steppers
+Disables steppers.
 
 
 <br>
@@ -191,4 +207,7 @@ Turns steppers, heaters and fans off.
 
 #### RESET
 
-Restarts Klipper
+Restarts Klipper.
+
+
+<br>
