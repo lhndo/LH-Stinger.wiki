@@ -20,8 +20,6 @@ https://github.com/FYSETC/FYSETC-LH-Stinger/
 
 _Wiring Diagram:_
 
-*Note: The Ground connection from the Breakout board (5 pin Molex) is not depicted and should be connected to the -V of the 24V PSU.*
-
 ![](https://github.com/FYSETC/FYSETC-LH-Stinger/blob/main/LH_Stinger_WIRING.png)
 
 
@@ -226,23 +224,6 @@ Perform this procedure on both Z and Z1 cables
 3. Pull the middle two wires
 4. Push down on the plastic tabs to revert to their position and retain the wires better
 5. Reinsert the wires in the orientation matching the picture above
-
-<br>
-<br>
-
-## Issue 1006:
-
-<hr>
-
-**Breakout Power Harness Ground Cable**
-
-_The Ground connection from the Breakout board (5 pin Molex) is not depicted and should be connected to the -V of the 24V PSU._  
-
-![](Images/Guide/fground.png)
-
-
-**Fix:**
-* Connect the Ground cable from the Breakout board to -V of 24V PSU
 
 <br>
 <br>
