@@ -12,12 +12,6 @@
 
 ![alt text](Images/Guide/ax.png)
 
-*Useful links:*
-
-- [Aux Fan - Online CAD Viewer](https://undoz.autodesk360.com/shares/public/SHd38bfQT1fb47330c99f176b1a153fa11a9?mode=embed)
-- [CAD](https://github.com/lhndo/LH-Stinger/tree/main/CAD/Aux%20Fan)
-- [STL](https://github.com/lhndo/LH-Stinger/tree/main/STL)
-- [Klipper Configuration](https://github.com/lhndo/LH-Stinger/tree/main/Config/Klipper_Config)
 
 <br>
 
