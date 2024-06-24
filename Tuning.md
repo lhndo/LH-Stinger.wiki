@@ -103,6 +103,8 @@ New setups in which the belt tensioners or the mounts have not settled in their 
 
 # Extruder Tension
 
+Note: This procedure is a bit overkill. In general you can just tighten the tensioning knob at max, and then back off two turns on the Orbiter 2.0 :)
+
 ![Extrusion Test](Images/Guide/extrusion_test.png)
 
 For this step we will use an in-air max flow test.  
@@ -123,7 +125,7 @@ For the **Orbiter 2.0** extruder, you should also check the following video for 
 
 [Orbiter v2.0 filament path adjustment guide](https://www.youtube.com/watch?v=8vf_gY5Qg2o)
 
-**P.S.** This procedure is a bit overkill. In general you can just tighten the tensioning knob at max, and then back off two turns :)
+
 
 <br>
 
@@ -243,9 +245,9 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 * In his example the Points 1 and 2 are almost perfect. 
 * Points 3, and 4 display an extreme twist (>1mm) which probably comes from position of the cart mount which is twisting the rest of the assembly.
 * Grab the bed with both arms on the side that displays twist and force it to twist in the opposite direction.
-* Generate a bed mesh again. If nothing change, we might have to loosen a bit the screws on that side.
+* Generate a bed mesh again. If nothing change, we might have to loosen a bit the side screws of the mount to rail cart on that side.
 * Repeat the procedure until you get the the front and back into alignment in an acceptable range.
-* Tighten the car mounts when done
+* Tighten the cart mounts when done
 * If the bed twist comes back after some time, it could be from the process of detaching printed parts off the bed by using extreme force. This can cause the cart mounts to shift their position and rotate the bed.  
 
 <br>
