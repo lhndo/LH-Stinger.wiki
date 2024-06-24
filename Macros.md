@@ -5,6 +5,9 @@
 - [Parking](#parking)
 - [Resonance](#resonance)
 - [Klipper](#klipper)
+- [Slicer Print Start Gcode](#slicer-start-gcode)
+    - [Orca Slicer](#orca-slicer)
+    - [Prusa Slicer](#prusa-slicer)
 
 
 <br>
@@ -211,3 +214,38 @@ Restarts Klipper.
 
 
 <br>
+
+
+# Slicer Print Start Gcode
+
+
+
+### Orca Slicer
+
+If not using the provided [**LH Stinger- Orca Profiles**](https://github.com/lhndo/LH-Stinger/tree/main/Config/Orca_Slicer), then set the following G-code in Printer section:  
+
+Machine Start G-Code:  
+
+`
+PRINT_START_LHS BED=[bed_temperature_initial_layer_single] HOTEND=[nozzle_temperature_initial_layer] AUTOMESH=1 AUTOPURGE=1 QUIETMODE=0
+`
+
+Machine End G-Code: 
+
+`PRINT_END`  
+
+<br>
+
+### Prusa Slicer
+
+In Printer Settings > Custom G-Code set:  
+
+Start G-Code:  
+
+`
+PRINT_START_LHS BED=[first_layer_bed_temperature] HOTEND=[first_layer_temperature[initial_extruder]] AUTOMESH=1 AUTOPURGE=1 QUIETMODE=0
+`
+
+End G-Code: 
+
+`PRINT_END`
