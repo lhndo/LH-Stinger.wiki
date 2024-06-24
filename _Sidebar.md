@@ -2,7 +2,7 @@
 ## **[[CAD Viewer Primer]]**  
 ## **[[Safety]]** 
 ## **[[Toolhead]]**  
-## **[CF Carriage](CF-Carriage-Assembly)** 
+## **[Y Bed Carriage](CF-Carriage-Assembly)** 
 ## **[Y Belt Installation](Belt-Installation-Y-Axis)** 
 ## **[[Bed Heater]]** 
 ## **[[Ebox]]** 
