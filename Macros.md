@@ -6,8 +6,10 @@
 - [Resonance](#resonance)
 - [Klipper](#klipper)
 - [Slicers](#slicers)
+  - [Print Start G-code](#print-start-g-code)
     - [Orca Slicer](#orca-slicer)
     - [Prusa Slicer](#prusa-slicer)
+  - [Bed Origin](#bed-origin)
 
 
 <br>
