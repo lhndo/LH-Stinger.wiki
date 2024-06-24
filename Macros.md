@@ -5,7 +5,7 @@
 - [Parking](#parking)
 - [Resonance](#resonance)
 - [Klipper](#klipper)
-- [Slicer Print Start Gcode](#slicer-start-gcode)
+- [Slicer Print Start Gcode](#slicer-print-start-gcode)
     - [Orca Slicer](#orca-slicer)
     - [Prusa Slicer](#prusa-slicer)
 
