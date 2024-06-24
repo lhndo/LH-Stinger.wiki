@@ -5,7 +5,7 @@
 - [Parking](#parking)
 - [Resonance](#resonance)
 - [Klipper](#klipper)
-- [Slicer Print Start Gcode](#slicer-print-start-gcode)
+- [Slicers](#slicers)
     - [Orca Slicer](#orca-slicer)
     - [Prusa Slicer](#prusa-slicer)
 
@@ -216,9 +216,9 @@ Restarts Klipper.
 <br>
 
 
-# Slicer Print Start Gcode
+# Slicers
 
-
+## Print Start G-code
 
 ### Orca Slicer
 
@@ -249,3 +249,20 @@ PRINT_START_LHS BED=[first_layer_bed_temperature] HOTEND=[first_layer_temperatur
 End G-Code: 
 
 `PRINT_END`
+
+<br>
+
+## Bed Origin
+
+The printer supports multiple bed sizes. For ease of use, the bed position is defined in the slicer by changing the Origin Offsets, and **not in Klipper's printer.cfg**. 
+
+<br>
+
+**Calibration:**
+
+Move the nozzle manually to the front left corner of the bed, and note the position, eg. X18 Y38.  
+Add those values in the Origin section as negative values. 
+
+![Slicer Bed Settings](https://raw.githubusercontent.com/lhndo/LH-Stinger/main/Images/slicer_bed.png)
+
+<br>
