@@ -45,6 +45,8 @@
 
 <br>
 
+Note: This picture was taked before epoxying the carriage. The final result was not this clean :) 
+
 ![](Images/Log/c_c.jpg) 
 
 <br>
