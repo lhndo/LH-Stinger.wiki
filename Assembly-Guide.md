@@ -347,7 +347,7 @@ Screw Socket Head | M3 30mm | 4
 
 
 >[!TIP]
-> Due to the nature of the design it is not possible to insert both T-nuts together.
+> Due to the nature of the design it is not possible to insert both T-nuts together.  
 > The best strategy in this case is the following: attach the right motor mount without the highlighted T-nut, secure the right one and then slide the second T-nut into its final location from the side. 
 
 ![](Images/Guide/zrightmount.png)
