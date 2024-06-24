@@ -155,10 +155,10 @@ Used for testing the motion limits.
 Features individual axis testing and extended set of parameters (See dropdown menu for options).  
 
 *Note: Ensure your steppers are synced when testing the limits for AWD axis.  
-If an AWD axis skips, then you are required to perform a sync procedure to ensure full torque deliver.*  
+If an AWD axis skips, then you are required to perform a sync procedure to ensure full torque delivery.*  
 *For more information please consult the **[[Tuning]]** guide*  
 
-Based on Ellis's macro and optimized for cartesian systems. 
+Based on Ellis's macro and optimized for cartesian motion systems. 
 
 <br>
 
@@ -187,7 +187,7 @@ The _**MAX_FAN**_ dropdown contains a extensive links of controls that can overr
 
 #### QMODE
 
-Quiet mode that can be toggled during print, or by setting QUIETMODE=1 in the slicer print start parameters.   
+Quiet mode which can be toggled during print, or by setting QUIETMODE=1 in the slicer print start parameters.   
 
 The default behaviour can be configured in **mymacros.cfg**
 
