@@ -662,7 +662,9 @@ Screw Button Head | M3 6mm | 2
 
 <br>
 
-
+:exclamation: Notes:  
+* It is not recommended to do the bed tramming procedure until everything under the bed is tested, set, and stable (such as the belt tension)  
+* Do not installing a bed surface until finishing the bed tramming procedure. If you do so you will have to cut access screw access holes into it
 
 
 <br>
