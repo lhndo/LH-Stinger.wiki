@@ -18,6 +18,19 @@ https://github.com/FYSETC/FYSETC-LH-Stinger/
 
 <br>
 
+**Stepper Mapping**:
+
+| Driver  | Motor  |
+|---|---|
+|**X**|*X Motor*|
+|**Y**|*Y Rear Motor*|  
+|**Y1**|*Y Front Motor*|
+|**Z**|*Z Left Motor*|  
+|**Z1**|*Z Right motor*|  
+|**E**|*Extruder Motor*|  
+
+<br>
+
 _Wiring Diagram:_
 
 ![](https://github.com/FYSETC/FYSETC-LH-Stinger/blob/main/LH_Stinger_WIRING.png)
