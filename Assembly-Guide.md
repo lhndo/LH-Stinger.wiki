@@ -6,7 +6,8 @@
     - [Drill and Tap Guide](#drill-and-tap-guide)
     - [Preloading Square T-Nuts](#preloading-square-t-nuts)
     - [Frame Squareness](#frame-squareness)
-    - [Frame Assembly](#frame-assembly)
+    - [Frame Part List](#frame-part-list)
+    - [Frame Assembly Steps](#frame-assembly-steps)
     - [Linear Rails](#linear-rails)
 - [Z](#z)
     - [Z Mount Assembly](#z-mount-assembly)
@@ -289,17 +290,26 @@ Screw Countersunk | M6 14mm | 2
 
  <br>
 
-:warning: _**The Linear Rails have to be inserted prior to closing access to the extrusions t-slot!**_
- 
- <br>
+* :warning:  _**The Linear Rails have to be inserted prior to closing access to the extrusions t-slot!**_
+  * **Z Axis** - Insert the rails before enclosing the frame with the top extrusion.
+  * **Y Axis** - Insert the rails before adding the motor mounts at the end of the extrusion. 
+
+* Use the printed guides for alignment and spacing to position the rails  
+ :exclamation: Try mirroring the exact steps, movements, and guide placement on both sides to ensure a precise alignment between the matching rails.  
+
+* Tighten the screws to a consistent torque starting with the middle ones and progressing towards the edges  
+
+<br>
+
+Attach the square t-nuts loosely to the rail then slide the rail into the extrusion t-slot.   
+
+![](Images/Guide/linearr.png)
 
 
-* Attach the square t-nuts loosely to the rail, then slide the rail into the extrusion t-slot.   
-* **Z Axis** - Insert the rails before enclosing the frame with the top extrusion.
-* **Y Axis** - Insert the rails before adding the motor mounts at the end of the extrusion. 
-* Use the printed guides for alignment and spacing to position the rails
-  * :exclamation: Try mirroring the exact steps, movements, and guide placement on both sides to ensure a precise alignment between the matching rails.  
-* Tighten the screws to a consistent torque starting with the middle ones and progressing towards the edges
+
+
+
+
 
 <br>
 
