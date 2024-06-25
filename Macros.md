@@ -72,7 +72,7 @@ Purges filament. Useful after loading filament.
 #### COLD PULL (Experimental)
  
 Performs a semi-automatic Cold Pull procedure.    
- Requires lowering extruder print min temp in **printer.cfg** to 80C or lower   
+ Requires lowering extruder print min temp in **printer.cfg** to 60C   
  When you hear the extruder perform the last fast retraction, go and pull out the filament by hand.
 
 Temperature can be set from the dropdown menu. Default values work well for PLA.
