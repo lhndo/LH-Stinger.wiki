@@ -431,29 +431,6 @@ Assembly Cross Section and Hardware:
 
 <br>
 
-### Feet Assembly
-<br>
-
-**Part List** (x4)
-
-| Type | Item  |  Quantity |
-|---|---|---|	 
-Foot | Rubber  | 1
-T-Nut Square |  3030 - M5 | 1
-Washer | M5 14.8x1.2mm | 1
-Hex Nut | M5 | 2
-Screw Socket Head | M5 35mm | 1
-
-
-<br>
-
-*Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to the Y stepper mounts.*  
-*It is recommended to use larger washers than the image below.*  
-
-![](Images/Guide/feet.JPEG)  
-
-<br>
-
 ### Motor Mount Assembly
 
 <br>
@@ -528,6 +505,31 @@ Screw Socket Head | M3 45mm | 1
 An optional pulley mod is available here: **[[Y-Pulley-Mod]]**
 
 <br>
+
+
+### Feet Assembly
+<br>
+
+**Part List** (x4)
+
+| Type | Item  |  Quantity |
+|---|---|---|	 
+Foot | Rubber  | 1
+T-Nut Square |  3030 - M5 | 1
+Washer | M5 14.8x1.2mm | 1
+Hex Nut | M5 | 2
+Screw Socket Head | M5 35mm | 1
+
+
+<br>
+
+*Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to the Y stepper mounts.*  
+*It is recommended to use larger washers than the image below.*  
+
+![](Images/Guide/feet.JPEG)  
+
+<br>
+
 
 
 ### Carriage
