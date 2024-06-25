@@ -3,8 +3,11 @@
 - [Contents](#contents)
 - [Belt Tension](#belt-tension)
 - [AWD Y Stepper Motor Sync](#awd-y-stepper-motor-sync)
-    - [When to Tension](#when-to-tension)
+    - [When to Sync](#when-to-sync)
   - [Syncing Stepper Motors](#syncing-stepper-motors)
+- [Heater Calibration](#heater-calibration)
+  - [PID](#pid)
+  - [MPC](#mpc)
 - [Extruder Tension](#extruder-tension)
 - [Extruder Rotation Distance](#extruder-rotation-distance)
 - [Z Offset](#z-offset)
@@ -98,6 +101,41 @@ New setups in which the belt tensioners or the mounts have not settled in their 
 
  If your belt **frequency changes** between enabled and disabled steppers stages **when your pulley is loose**, that means that the **pulley is stuck** on the shaft.  
  In this case, while the steppers are enabled, nudge the pulley with the hex key inserted into the grub screw and try to match the frequency of the belt between the active and disabled steppers state. 
+
+<br>
+
+
+# Heater Calibration
+
+**Procedure**
+* Home the printer and move the toolhead to the center of the bed, and 20mm height on Z
+  * `G0 X127 Y127.00 Z20 F4000`
+* Set the Fan Speed to 30% (Aux Fan included)
+* Wait until the heaters are at ambient temperature and then run the calibration command
+* Remember to save at the end
+
+## PID
+
+* Set your calibration target to your regular printing temperature 
+
+Hotend:
+`PID_CALIBRATE heater=extruder target=230`
+
+Bed:
+`PID_CALIBRATE HEATER=heater_bed TARGET=60`
+
+<br>
+
+## MPC
+
+* Uncomment the **[include mpc_calibrate.cfg]** line in **printer.cfg** during the calibration process and turn it back off at the end
+  
+ Hotend:
+`MPC_CALIBRATE HEATER=extruder TARGET=230 FAN_BREAKPOINTS=7`
+
+Bed:
+`MPC_CALIBRATE HEATER=heater_bed TARGET=90 FAN_BREAKPOINTS=7` 
+
 
 <br>
 
@@ -333,7 +371,7 @@ For detailed discussions and assistance, join the [**LH Stinger Discord**](https
 # Printing
 
 The following calibrations stay valid as long as the extruder/hotend/nozzle setup remains the same.  
-**Important:** Run the calibration tests with your regular profile at your regular printings speeds where possible!
+**Important:** Run the calibration tests with your regular profile at your regular printings speeds whenever possible!
 
 **Per filament:**
 
@@ -353,6 +391,6 @@ The following calibrations stay valid as long as the extruder/hotend/nozzle setu
 
 * [Max volumetric speed](https://github.com/SoftFever/OrcaSlicer/wiki/Calibration#Max-Volumetric-speed) (Set your cooling to 100% and SCV to 60+)
 * Temperatures (Note: If you print a temperature tower, make sure you don't hit minimum layer time)
-* Cooling  
+* Cooling Parameters 
   
 
