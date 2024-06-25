@@ -107,6 +107,8 @@ It is recommended to print these parts and refer to the CAD Printer assembly for
 * If your extrusions did not come pre-tapped, then the following areas will have to be tapped to accommodate M8 screws.
 * The highlighted brackets are not made for M8 screws, so the holes marked in blue will have to be enlarged with a drill.    
 
+:exclamation: If you bought a kit with extrusions pre-tapped, make sure to check the orientation of the extrusions before assembling, and how they match with the rest of the parts. The tapping might have been done selectively and requires attention when matching them. 
+
 <br>
 
 ![frame drill guide](Images/frame_drill_guide.png)
@@ -136,6 +138,13 @@ It is recommended to print these parts and refer to the CAD Printer assembly for
 
 <br>
 
+- Use the printed inserts to hold the square T-nuts into position. You can move the inserts using a hex key inserted into the circular hole.  
+
+![nut clamp](Images/Guide/nut_clamp.jpg)
+![nut clamp](Images/Guide/nut_clamp2.jpg)
+
+<br>
+
 ### Frame Squareness
 
 *The printer was design to be assembled using Die-Cast metal brackets. This will add extra rigidity to the assembly, and ensure that you don't have to rely on the precision of  extrusion cuts. 
@@ -153,7 +162,7 @@ You can find a link to the one I use in the bottom **Tools** section of the [**B
 
 <br>
 
-### Frame Assembly
+### Frame Part List
 
 <br>
 
@@ -202,22 +211,33 @@ Screw Countersunk | M6 14mm | 2
 <br>
 
 
-* :exclamation: It is recommended to use **Threadlocker** for the screws part of the **Frame** assembly. 
-    * Note that **Loctite** cannot touch printed parts, or they will degrade. Use it only  for the large metal to metal assemblies.
+ :exclamation: Note:
+
+ * It is recommended to use **Threadlocker** for the screws part of the **Frame** assembly.   
+     Note: **Loctite** cannot touch printed parts, or they will degrade. Use it only for pulleys and large metal to metal assemblies.
+   
+  * Double check the squareness between each member during and after the assembly of each component.  
+   Tightening the screws can pull things out of alignment.
 
 <br>
 
-* Start with the main bottom **3090 400mm** extrusion and attach the left  **3060 400mm** Z extrusion.
-* After these are square and fully tightened, preload the [required Square T-Nuts](#preloading-square-t-nuts) and attach the second Z extrusion.
-* Proceed with the rest of the preloaded Square T-Nuts and [insert the MGN 12H 250mm Z linear rails](#linear-rails).
-* Insert the top **3030 400mm** extrusion with its set of preloaded Square T-Nuts
-  * :exclamation: **The top needs to be tightened in such a way that it keeps the previous squareness in place, and doesn't add any forces that would shift things out of alignment. Don't use the top extrusion to bring things into alignment.**
-* Triple check the squareness between each member in the end.
+### Frame Assembly Steps
+
+1. Start with the main bottom **3090 - 400mm** extrusion and attach the left  **3060 - 400mm** Z extrusion.  
+    Check if the tapped holes at the ends match the required orientation.
+
+2. After these are square and fully tightened, preload the [required Square T-Nuts](#preloading-square-t-nuts) and attach the second Z extrusion.
+   
+3. Proceed with the rest of the preloaded Square T-Nuts and [insert the MGN 12H 250mm Z linear rails](#linear-rails).
+
+4. Insert the top **3030 400mm** extrusion with its set of preloaded Square T-Nuts  
+   :exclamation: **The top needs to be tightened in such a way that it keeps the previous squareness in place, and doesn't add any forces that would shift things out of alignment. Don't use the top extrusion to bring things into alignment.**
+
 
 <br>
 
 
-
+**Bottom Corner Assembly**
 
 > [!TIP]
 > If the frame members are not closed on both sides, it is then easier to pre-load the sub-assemblies that use T-nuts by loosely attaching the screws and sliding them in.
@@ -226,10 +246,9 @@ Screw Countersunk | M6 14mm | 2
 
 <br>
 
-- Use the printed inserts to hold the square T-nuts into position. You can move the inserts using a hex key inserted into the circular hole.  
+**Top Corner Assembly**
 
-![nut clamp](Images/Guide/nut_clamp.jpg)
-![nut clamp](Images/Guide/nut_clamp2.jpg)
+![Nut Preloading](Images/Guide/ztop.png)
 
 <br>
 
