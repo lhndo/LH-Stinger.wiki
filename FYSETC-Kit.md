@@ -1,8 +1,9 @@
-**Contents**
+<Strong>Contents:</Strong>
 
-- [Fysetc Repo](#fysetc-repo)
+- [Wiring](#wiring)
 - [Printed Parts](#printed-parts)
 - [Tips](#tips)
+  - [FYSETC Spider 3 H723](#fysetc-spider-3-h723)
   - [Sherpa Mini](#sherpa-mini)
 - [BOM Changes](#bom-changes)
 - [Issues](#issues)
@@ -10,13 +11,29 @@
 
 
 
+
 <br>
 
-# Fysetc Repo
+# Resources
+
+
+### Klipper Configuration
+
+It is recommended to use the configuration below, which should be more up to date and compatible with the latest LH Stinger changes.
+
+https://github.com/lhndo/LH-Stinger/tree/main/KITS/FYSETC/Klipper_Config_FYSETC
+
+<br>
+
+### Fysetc Repo
 
 https://github.com/FYSETC/FYSETC-LH-Stinger/
 
 <br>
+
+# Wiring
+
+
 
 **Stepper Mapping**:
 
@@ -32,6 +49,8 @@ https://github.com/FYSETC/FYSETC-LH-Stinger/
 <br>
 
 _Wiring Diagram:_
+
+*Changes are noted in the [Issues](#issues) section below*
 
 ![](https://github.com/FYSETC/FYSETC-LH-Stinger/blob/main/LH_Stinger_WIRING.png)
 
@@ -72,7 +91,7 @@ _Included in [STL/Breakout Box Parts.3mf](https://github.com/lhndo/LH-Stinger/tr
 
 ## FYSETC Spider 3 H723 
 
-### Klipper Firmware
+#### Klipper Firmware
 
 Fysetc Spider 3.0 H723 - STM32H723VGT6
 
