@@ -6,17 +6,17 @@
     - [Drill and Tap Guide](#drill-and-tap-guide)
     - [Preloading Square T-Nuts](#preloading-square-t-nuts)
     - [Frame Squareness](#frame-squareness)
-    - [Frame Part List](#frame-part-list)
-    - [Frame Assembly Steps](#frame-assembly-steps)
+    - [Frame Assembly](#frame-assembly)
     - [Linear Rails](#linear-rails)
 - [Z](#z)
     - [Z Mount Assembly](#z-mount-assembly)
     - [Z Tensioners](#z-tensioners)
 - [Y](#y)
-    - [Feet Assembly](#feet-assembly)
-    - [Motor Mount Assembly](#motor-mount-assembly)
-    - [Carriage](#carriage)
+    - [Y Motor Mount Assembly](#y-motor-mount-assembly)
+    - [Y Feet Assembly](#y-feet-assembly)
+    - [Y Carriage](#y-carriage)
     - [Y Belt Installation](#y-belt-installation)
+    - [Y Frame Mounting](#y-frame-mounting)
     - [Bed](#bed)
 - [X](#x)
     - [X Belt Installation](#x-belt-installation)
@@ -163,9 +163,37 @@ You can find a link to the one I use in the bottom **Tools** section of the [**B
 
 <br>
 
-### Frame Part List
+### Frame Assembly
 
 <br>
+
+
+
+ :exclamation: Note:
+
+ * It is recommended to use **Threadlocker** for the screws part of the **Frame** assembly.   
+     Note: **Loctite** cannot touch printed parts, or they will degrade. Use it only for pulleys and large metal to metal assemblies.
+   
+  * Double check the squareness between each member during and after the assembly of each component.  
+   Tightening the screws can pull things out of alignment.
+
+<br>
+
+**Assembly Steps**
+
+1. Start with the main bottom **3090 - 400mm** extrusion and attach the left  **3060 - 400mm** Z extrusion.  
+    Check if the tapped holes at the ends match the required orientation.
+
+2. After these are square and fully tightened, preload the [required Square T-Nuts](#preloading-square-t-nuts) and attach the second Z extrusion.
+   
+3. Proceed with the rest of the preloaded Square T-Nuts and [insert the MGN 12H 250mm Z linear rails](#linear-rails).
+
+4. Insert the top **3030 400mm** extrusion with its set of preloaded Square T-Nuts  
+   :exclamation: **The top needs to be tightened in such a way that it keeps the previous squareness in place, and doesn't add any forces that would shift things out of alignment. Don't use the top extrusion to bring things into alignment.**
+
+
+<br>
+
 
 **Side Bottom Bracket Assembly** (x2)
 
@@ -182,15 +210,14 @@ Screw Button Head | M8 16mm | 3
 Screw Countersunk | M6 14mm | 1
 Screw Socket Head | M6 12mm | 2
 
+*Preloaded T-Nuts are included in the tables above*
+
 <br>
 
-**Y Bracket Assembly** (x4)
+> [!TIP]
+> If the frame members are not closed on both sides, it is then easier to pre-load the sub-assemblies that use T-nuts by loosely attaching the screws and sliding them in.
 
-| Type | Item  |  Quantity |
-|---|---|---|
-| Bracket |Cast 90 Degree Corner 3030 - No tabs |	1
-T-Nut - Square | 3030 - M6 | 2
-Screw Countersunk | M6 14mm | 2
+![Nut Preloading](Images/Guide/preload.png)
 
 <br>
 
@@ -203,51 +230,9 @@ Screw Countersunk | M6 14mm | 2
 | Screw Socket Head | M6 12mm |	2
 | T-Nut Square | 3030 - M6 |	2
 | Washer | M6 12x1.6mm |	2
-| Grub Screw | M6 8mm |	4
+| Grub Screw | M6 8mm |	3
 
-
-
-*preloaded T-Nuts are listed in the tables above
-
-<br>
-
-
- :exclamation: Note:
-
- * It is recommended to use **Threadlocker** for the screws part of the **Frame** assembly.   
-     Note: **Loctite** cannot touch printed parts, or they will degrade. Use it only for pulleys and large metal to metal assemblies.
-   
-  * Double check the squareness between each member during and after the assembly of each component.  
-   Tightening the screws can pull things out of alignment.
-
-<br>
-
-### Frame Assembly Steps
-
-1. Start with the main bottom **3090 - 400mm** extrusion and attach the left  **3060 - 400mm** Z extrusion.  
-    Check if the tapped holes at the ends match the required orientation.
-
-2. After these are square and fully tightened, preload the [required Square T-Nuts](#preloading-square-t-nuts) and attach the second Z extrusion.
-   
-3. Proceed with the rest of the preloaded Square T-Nuts and [insert the MGN 12H 250mm Z linear rails](#linear-rails).
-
-4. Insert the top **3030 400mm** extrusion with its set of preloaded Square T-Nuts  
-   :exclamation: **The top needs to be tightened in such a way that it keeps the previous squareness in place, and doesn't add any forces that would shift things out of alignment. Don't use the top extrusion to bring things into alignment.**
-
-
-<br>
-
-
-**Bottom Corner Assembly**
-
-> [!TIP]
-> If the frame members are not closed on both sides, it is then easier to pre-load the sub-assemblies that use T-nuts by loosely attaching the screws and sliding them in.
-
-![Nut Preloading](Images/Guide/preload.png)
-
-<br>
-
-**Top Corner Assembly**
+*Preloaded T-Nuts are included in the tables above*
 
 ![Nut Preloading](Images/Guide/ztop.png)
 
@@ -431,7 +416,7 @@ Assembly Cross Section and Hardware:
 
 <br>
 
-### Motor Mount Assembly
+### Y Motor Mount Assembly
 
 <br>
 
@@ -507,7 +492,7 @@ An optional pulley mod is available here: **[[Y-Pulley-Mod]]**
 <br>
 
 
-### Feet Assembly
+### Y Feet Assembly
 <br>
 
 **Part List** (x4)
@@ -532,7 +517,7 @@ Screw Socket Head | M5 35mm | 1
 
 
 
-### Carriage
+### Y Carriage
 
 
 <br>
@@ -543,7 +528,7 @@ Screw Socket Head | M5 35mm | 1
 
 <br>
 
-#### Cart Mounts
+#### Y Cart Mounts
 
 <br>
 
@@ -565,7 +550,7 @@ Screw Button Head | M3 35mm | 1
 
 <br>
 
-#### Carriage Mounting
+#### Y Carriage Mounting
 
 * Attach the mounts to the Linear Rail Carts
 * Place the carriage onto the cart mounts
@@ -610,12 +595,33 @@ Move the cart and notice if there are individual binding spots. Adjust the torqu
 ![](Images/Log/y_a.jpg)  
 ![](Images/Log/y_b.jpg)  
 
+<br>
 
+### Y Frame Mounting
 
+**Y Bracket Assembly** (x4)
+
+| Type | Item  |  Quantity |
+|---|---|---|
+| Bracket |Cast 90 Degree Corner 3030 - No tabs |	1
+T-Nut - Square | 3030 - M6 | 2
+Screw Countersunk | M6 14mm | 2
+
+<br>
+
+1. The Y extrusion is positioned 185mm from the outer Z pillars.
+   Measure the distance or use the printed positioning guide part
+
+2. Leave a 1mm gap between the rear motor mount and the rear brackets to avoid any potential vibrations between parts. 
+
+![](Images/Guide/ymount.png)
+
+<br>
   
 ![](Images/Log/c_l.jpg)
 
 <br>
+
 
 
 ### Bed 
@@ -634,13 +640,11 @@ Screw Countersunk | M3 22mm | 1
 
 <br>
 
-**Cable Relief**
+![](Images/Guide/bedbottom.png)
 
-| Type | Item  |  Quantity |
-|---|---|---|	
-Arm | CFRP Short Arm | 1
-Hex Nut | M3 | 2
-Screw Button Head | M3 6mm | 2
+![](Images/Guide/bedhardware.png)
+
+
 
 <br>
 
@@ -668,6 +672,24 @@ Screw Button Head | M3 6mm | 2
 
 
 <br>
+
+**Cable Relief**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+Arm | CFRP Short Arm | 1
+Hex Nut | M3 | 2
+Screw Button Head | M3 6mm | 2
+
+<br>
+
+![](Images/Guide/bedcable.png)
+
+Tip: To help dampening stray resonances originating from the bed cable you can use a some PVC tape to cover the arm surface that contacts the bed carriage. 
+
+<br>
+
+
 
 # X
 
