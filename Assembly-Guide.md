@@ -791,7 +791,8 @@ Screw Socket Head | M5 12mm | 1
   5. Insert the X belt loop into the mount
   6. Insert the stepper motor with the pulley while keeping the belt in the right place  
   7. Secure the screws of the stepper motor
-  8. Attach the Double Shear insert while making sure it clears all the inner components, and tighten it
+  8. Temporarely insert the X extrusion into the mount and check for clearance between the pulley and the extrusion end
+  9. Attach the Double Shear insert while making sure it clears all the inner components and tighten it
  
   
   <br>
@@ -820,7 +821,7 @@ Screw Socket Head | M5 12mm | 1
 
 1. Preload the extrusion with two 2020 M5 square nuts on each side.
 2. Slide in the toolhead cart onto the rail, but do not attach it to the belt module 
-3. Insert the X extrusion into the mounts and check for clearance between the pulley and the extrusion
+3. Insert the X extrusion into the mounts
 4. Push the X belt into the bottom extrusion groove
 4. Check the left and right spacings to make sure they are even
 5. Press down the extrusion to ensure that it sits flat, then pull it towards the front so it's aligned against with mount's front wall
