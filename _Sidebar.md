@@ -1,6 +1,5 @@
 ## [[Assembly Guide]]
 ## **[[CAD Viewer Primer]]**  
-## **[[Safety]]** 
 ## **[[Toolhead]]**  
 ## **[Y Bed Carriage](CF-Carriage-Assembly)** 
 ## **[Y Belt Installation](Belt-Installation-Y-Axis)** 
@@ -10,6 +9,7 @@
 ## **[[Aux Fan]]** 
 ## **[[Tuning]]** 
 ## **[[Macros]]** 
+## **[[Safety]]** 
 
 
 <br>
