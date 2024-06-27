@@ -653,8 +653,8 @@ Screw Countersunk | M3 22mm | 1
 <br>
 
 >[!CAUTION]
-> :exclamation: **Double check if there is enough clearance between the bed and the heater. Insert spacers or washers to increase the distance to a safe margin where there is no change of the heater rubbing with the screws.  
->If the screws come into contact with the bed heater, they will rub the polyimide layer, cause a short and start a fire!**  
+> :exclamation: **Double check if there is enough clearance between the bed and the heater. Insert spacers or washers to increase the distance to a safe margin where there is no chance for the heater to rub with the screws.  
+>If the screws come into contact with the bed heater, they will damage the polyimide layer, cause a short and start a fire!**  
 
 ![](Images/Guide/heatershort.png)  
 
@@ -667,7 +667,7 @@ Screw Countersunk | M3 22mm | 1
 <br>
 
 :exclamation: Notes:  
-* It is not recommended to do the bed tramming procedure until everything under the bed is tested, set, and stable (such as the belt tension)  
+* It is not recommended to perform the bed tramming procedure until everything under the bed is tested, set, and stable (such as the belt tension)  
 * Do not installing a bed surface until finishing the bed tramming procedure. If you do so you will have to cut access screw access holes into it
 
 
