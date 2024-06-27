@@ -136,6 +136,17 @@ Screw Socket Head| M3 8mm  |	8
 
 <br>
 
+* Due to size constraints, the fork terminals that connect to the main PSU might need to be bent slightly at an angle following the cable direction depending on the type used. 
+
+![hinge](Images/Guide/fork.png)
+
+<br>
+
+* The main wire loom is secured with a zip tie though the holes in the cable guide 
+
+![hinge](Images/Guide/eboxzip.png)
+
+<br>
 
 ## Tips
 * Please ensure you read the [**Safety**](Safety) section of this guide. 
@@ -144,6 +155,7 @@ Screw Socket Head| M3 8mm  |	8
 * Use the appropriate tools for crimping (check the BOM for recommendations)  
 * Do not tin wires going into ferrules or fork Connectors
 * Do not tin or use ferrules for wires going to Wago splice connectors
+* Check the tightness of spade connectors (NOT when powered) and surrounding temperatures after a few minutes of operation. Inspect that area from time to time to check for any signs of damage due to arcing or heat. This is a known point of failure that has been observed on other printers in the past. 
 
 #### Videos
 

@@ -737,6 +737,7 @@ Screw Socket Head | M3 22mm | 2
 
 <br>
 
+
 * Insert the the idler shaft, two precision shims/washers, and the toothed idler
 * Thread the X belt in behind the idler
 * Screw the mount to the cart
@@ -777,16 +778,20 @@ Screw Socket Head | M5 12mm | 1
 
 <br>
 
-  * Preload the four cart screws thought the round opening.
-  * Screw the mount to the cart by using the hex key access holes from the right side.
-  * Insert the hex nut in the side opening for the Z belt clamp
-  * Attach the Z belt and tighten the securing screw that goes into the hex nut. 
-     * ❗ This screw is only intended for some extra safety. Too much torque on it can crack the part.
+:exclamation: **Do not attach the X stepper motor before securing the Z belt to the left mount.**
+
+<br>
+
+  1. Preload the four rail cart screws thought the round opening.
+  2. Screw the mount to the cart by using the hex key access holes from the right side.
+  3. Insert the hex nut in the side opening for the Z belt clamp
+  4. Attach the Z belt and tighten the securing screw that goes into the hex nut. 
+     * ❗ This screw is only intended for extra safety. Tensioning it at a high torque will crack the part.
      * At this step of the process you might need to trim the Z belt precisely
-  * Insert the X belt loop into the mount
-  * Insert the stepper motor with the pulley while keeping the belt in the right place 
-  * Secure the screws of the stepper motor
-  * Attach the Double Shear insert while making sure it clears all the inner components, and tighten it
+  5. Insert the X belt loop into the mount
+  6. Insert the stepper motor with the pulley while keeping the belt in the right place  
+  7. Secure the screws of the stepper motor
+  8. Attach the Double Shear insert while making sure it clears all the inner components, and tighten it
  
   
   <br>
@@ -813,18 +818,18 @@ Screw Socket Head | M5 12mm | 1
 **The X Gantry requires a series of special steps to ensure a proper installation.**  
 **Please read them carefully.**  
 
-* Preload the extrusion with two 2020 M5 square nuts on each side.
-* Slide in the toolhead cart onto the rail, but do not attach it to the belt module 
-* Insert the X extrusion into the mounts
-* Push the X belt into the bottom extrusion groove
-* Check the left and right spacings to make sure they are even
-* Press down the extrusion to ensure that it sits flat, then pull it towards the front so it's aligned against with mount's front wall
-* Loosely attach the screws. We want the extrusion to be able to tilt freely
-* Attach the endstop mount. Leave a small gap on the left side to account for the extrusion tilt motion 
-* Ensure that the screws sit on washers, and then tighten them in the following order: 1,4,2,3
-* ❗ The front 1,2 screws require a **medium-low torque**, while the rear ones, 3, 4, require a **low torque**. This is to ensure that the gantry can tilt freely without putting a lot of stress on the mounts
-* Insert the loose side of the belt into the tensioner module and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw
-* Now you can attach the toolhead to the belt module
+1. Preload the extrusion with two 2020 M5 square nuts on each side.
+2. Slide in the toolhead cart onto the rail, but do not attach it to the belt module 
+3. Insert the X extrusion into the mounts and check for clearance between the pulley and the extrusion
+4. Push the X belt into the bottom extrusion groove
+4. Check the left and right spacings to make sure they are even
+5. Press down the extrusion to ensure that it sits flat, then pull it towards the front so it's aligned against with mount's front wall
+6. Loosely attach the screws. We want the extrusion to be able to tilt freely
+7. Attach the endstop mount. Leave a small gap on the left side to account for the extrusion tilt motion 
+7. Ensure that the screws sit on washers, and then tighten them in the following order: 1,4,2,3
+   * ❗ The front 1,2 screws require a **medium-low torque**, while the rear ones, 3, 4, require a **low torque**. This is to ensure that the gantry can tilt freely without putting a lot of stress on the mounts
+8. Insert the loose side of the belt into the tensioner module and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw
+9. Now you can attach the toolhead to the belt module
 
 <br>
 
