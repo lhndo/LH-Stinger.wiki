@@ -778,7 +778,7 @@ Screw Socket Head | M5 12mm | 1
 
 <br>
 
-:exclamation: **Do not attach the X stepper motor before securing the Z belt to the left mount.**
+:warning: **Do not attach the X stepper motor before securing the Z belt to the left mount.**
 
 <br>
 
