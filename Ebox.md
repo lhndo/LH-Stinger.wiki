@@ -1,10 +1,10 @@
 ## Contents:
+- [Contents:](#contents)
 - [Safety](#safety)
-- [CAD](#cad)
 - [Octopus Pro Wiring](#octopus-pro-wiring)
-  - [Ebox Wiring](#ebox-wiring)
   - [Configuration Notes](#configuration-notes)
 - [Ebox Assembly](#ebox-assembly)
+- [Ebox Wiring](#ebox-wiring)
 - [Tips](#tips)
 
 <br>
