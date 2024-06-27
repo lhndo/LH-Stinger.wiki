@@ -155,7 +155,7 @@ Screw Socket Head| M3 8mm  |	8
 * Use the appropriate tools for crimping (check the BOM for recommendations)  
 * Do not tin wires going into ferrules or fork Connectors
 * Do not tin or use ferrules for wires going to Wago splice connectors
-* Check the tightness of spade connectors (NOT when powered) and surrounding temperatures after a few minutes of operation. Inspect that area from time to time to check for any signs of damage due to arcing or heat. This is a known point of failure that has been observed on other printers in the past. 
+* Check the tightness of spade connectors (NOT when powered) and inspect the AC socket area from time to time to check for any signs of damage due to arcing or heat. This is a known point of failure that has been observed on other printers in the past
 
 #### Videos
 
