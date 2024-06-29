@@ -433,8 +433,7 @@ Shim | 7 x 5 x 0.5mm | 2
 Heat Insert | M3 Long 4.6x5.7 | 3
 Screw Button Head | M3 6mm | 1
 Screw Button Head | M8 16mm | 2
-Screw Socket Head | M3 30mm | 2
-Screw Socket Head | M3 30mm | 1
+Screw Socket Head | M3 30mm | 3
 Screw Socket Head | M3 35mm | 2
 Screw Socket Head | M3 45mm | 1
 
