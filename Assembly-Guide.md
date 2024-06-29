@@ -770,7 +770,7 @@ Shim | 10 x 5 x 1mm | 1
 Screw Socket Head | M3 14mm | 2
 Screw Socket Head | M3 12mm | 1
 Screw Button Head | M3 10mm | 3
-Screw Socket Head | M3 30mm | 1
+Screw Socket Head | M3 22mm | 1
 Screw Socket Head | M3 35mm | 2
 Screw Button Head | M3 12mm | 1
 Screw Socket Head | M5 10mm Low Head | 1
