@@ -336,9 +336,9 @@ The list below contains what I found to be the most important points to address 
 
 * **Stepper Synchronization and Belt Tension:** Verify that the steppers are synced and the belt tension is set correctly by using the guides above. On a new system this might take a bit to stabilize, and usually the longer the printer sits without being tweaked, the better it will measure in time as things settle down. Desynced stepper motors will cause the system to oscillate and generate multiple phasing peaks. This peak movement (phasing) can be observed during consecutive resonance tests.
 
-* **Leveling Y Axis Feet:** Ensure that the feet on the Y axis are perfectly level and evenly distribute the weight of the printer. If the rest of the frame (especially the middle frame member under the Y extrusion) carry some of the weight of the Y assembly, it can cause the entire system to behave like a seesaw, leading to front and back rocking motion.  
+* **Y Feet Leveling and Weight Distribution:** Ensure that the feet on the Y axis are perfectly level and evenly distribute the weight of the printer. If the rest of the frame (especially the middle frame member under the Y extrusion) carry some of the weight of the Y assembly, it can cause the entire system to behave like a seesaw, leading to front and back rocking motion.  
 
-  This is the reasoning behind the softer pads under the Z pillars, and it is preferred to be able to rock the printer side to side a bit when applying pressure. This confirms that the Y axis carries it own weight in addition to some of the rest of the frame. You can think of it  as setting it up so that the bottom X extrusion hangs from the Y axis.
+  This is the reasoning behind the softer pads under the Z pillars, as it is preferred to be able to slightly rock the printer side to side when applying pressure. This confirms that the Y axis carries it own weight in addition to some of the rest of the frame. You can think of it  as setting it up so that the bottom X extrusion slightly hangs from the bottom of the Y axis.
 
 * **Checking Bed Cable and Strain Relief:** The bed cable and strain relief mechanism can sometimes cause secondary peaks. To check for this issue, hold the bed cable at an angle during resonance testing by hand, or disconnect the strain relief and allow the cable to hang freely.
 
