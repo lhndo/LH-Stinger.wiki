@@ -340,7 +340,7 @@ The list below contains what I found to be the most important points to address 
 
   This is the reasoning behind the softer pads under the Z pillars, as it is preferred to be able to slightly rock the printer side to side when applying pressure. This confirms that the Y axis carries it own weight in addition to some of the rest of the frame. You can think of it  as setting it up so that the bottom X extrusion slightly hangs from the bottom of the Y axis.
 
-* **Checking Bed Cable and Strain Relief:** The bed cable and strain relief mechanism can sometimes cause secondary peaks. To check for this issue, hold the bed cable at an angle during resonance testing by hand, or disconnect the strain relief and allow the cable to hang freely.
+* **Bed Cable and Strain Relief:** The bed cable and strain relief mechanism can sometimes cause secondary peaks. To check for this issue, hold the bed cable at an angle during resonance testing by hand, or disconnect the strain relief and allow the cable to hang freely. Please follow the recommended way of routing the bed cable downwards the Z pillar as is depicted in the CAD file.
 
 ### Tips
 
