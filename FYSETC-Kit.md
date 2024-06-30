@@ -173,9 +173,6 @@ https://github.com/FYSETC/FYSETC-SPIDER/tree/main?tab=readme-ov-file#42-klipper
 
 ![image](https://github.com/lhndo/LH-Stinger/assets/42773937/b4f359d0-967a-408b-a955-0721f141788a)
 
-* If using a 4 Pin Fan with internal PWM control, then separate the PWM Pin from the RGB connector, and wire it to a 2 Pin XH that goes into the -Pin of a Fan port.
-
-![image](https://github.com/lhndo/LH-Stinger/assets/42773937/fd5f84e8-b703-4834-b14f-0858abb34db1)
 
 How to Remove and swap leads for xh2.54 Terminal:   
 https://www.youtube.com/watch?v=q8tU_NEZK9g
