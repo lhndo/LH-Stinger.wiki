@@ -41,6 +41,13 @@ T-Nut - Drop In | 3030 - M3 | 3
 
 <br>
 
+**Assembly Video:**
+
+
+<br>
+
+<br>
+
 ![](Images/Guide/bbhardware.png)
 
 ![](Images/Guide/breakout2.png)
@@ -78,6 +85,14 @@ If your wires are not long enough, then you can route it the normal way, along t
 
 
 ![](Images/Guide/lhsb_wiring.png)
+
+:exclamation: Note:
+
+Due to the limited space it is advised to bend the bed cable towards the top to achieve a larger bending radius.
+You might have to carefully trim your cable heatshrink if it's too long and inhibits bending. 
+
+
+![](Images/Guide/breakbeat_cable.png)
 
 
 <br>
