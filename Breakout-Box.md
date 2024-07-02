@@ -33,7 +33,7 @@
 | Type | Item  |  Quantity |
 |---|---|---|
 | Board | LHS Breakbeat | 1
-Heat Insert| M3 Short 5x4 | 1
+Heat Insert| M3 Short 5x4 | 10
 Screw Countersunk | M3 10mm | 11
 Screw Socket Head | M3 12mm | 1
 Screw Socket Head | M3 30mm | 2
