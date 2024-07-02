@@ -147,7 +147,7 @@ https://github.com/FYSETC/FYSETC-SPIDER/tree/main?tab=readme-ov-file#42-klipper
 * 1x M3 12mm SHCS
 * 2x M3 30mm SHCS
 * 11x M3 10mm FHCS
-* 1x M3 4x5 Heat Insert
+* 10x M3 4x5 Heat Insert
 * 3x T-Nut - Drop In 3030 M3
  
 
