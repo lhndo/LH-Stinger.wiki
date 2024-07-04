@@ -335,6 +335,14 @@ Screw Socket Head | M3 30mm | 6
 
 ![](Images/Guide/z_mount_mark.png)
 
+<br>
+
+Left Z Drive  Assembly Video:
+
+
+https://github.com/lhndo/LH-Stinger/assets/42773937/cd8c8757-e493-400e-925e-27edbceb6973
+
+
 
 <br>
 
@@ -372,6 +380,14 @@ Screw Socket Head | M3 30mm | 4
 
 <br>
 
+Right Z Drive  Assembly Video:
+
+
+https://github.com/lhndo/LH-Stinger/assets/42773937/ef5ee9e3-1d61-4a76-b94c-a92c4b152e9b
+
+
+
+<br>
 
 * Please consult the diagram below for the Z Bearing Stack Assembly 
 
