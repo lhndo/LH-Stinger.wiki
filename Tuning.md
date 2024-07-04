@@ -25,7 +25,7 @@
 - The recommended belt tensions are the following:  
 
 **X - 108hz**  (Carriage all the way to the left)  
-**Y - 112hz**  (Carriage all the way to the back)  
+**Y - 118hz**  (Carriage all the way to the back)  
 **Z - 90hz**   (Pluck the rear belt segment)  
 
 <br>
