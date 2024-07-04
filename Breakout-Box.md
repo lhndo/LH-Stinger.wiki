@@ -43,7 +43,7 @@ T-Nut - Drop In | 3030 - M3 | 2
 
 **Assembly Video:**
 
-https://github.com/lhndo/LH-Stinger/assets/42773937/8fb0d5af-223a-4531-a8b2-0b22d70b931f
+https://github.com/lhndo/LH-Stinger/assets/42773937/23c60d3a-53c7-439f-947f-718dec9dadb5
 
 <br>
 
