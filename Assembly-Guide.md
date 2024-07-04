@@ -330,7 +330,10 @@ Screw Socket Head | M3 30mm | 6
 
 <br>
 
-:exclamation: **The printed parts have markings on them to help with alignment and installation.**
+:exclamation: **Notes:**
+* The bearing clamps have markings on them to help with part matching and alignment
+  * Left: A, B, C 
+  * Right: **.** A **.** B 
 * The screws securing the motors are attached with a stack of two washers each onto the mount. This is the prevent creep when tensioning into the plastic part.  
 
 ![](Images/Guide/z_mount_mark.png)
