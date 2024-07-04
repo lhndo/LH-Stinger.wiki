@@ -36,14 +36,12 @@
 Heat Insert| M3 Short 5x4 | 9
 Screw Countersunk | M3 10mm | 10
 Screw Socket Head | M3 12mm | 1
-Screw Socket Head | M3 30mm | 2
-T-Nut - Drop In | 3030 - M3 | 3
+Screw Socket Head | M3 30mm | 1
+T-Nut - Drop In | 3030 - M3 | 2
 
 <br>
 
 **Assembly Video:**
-
-*Note: The latest version replaces the top left standoff with a flat top version.* 
 
 https://github.com/lhndo/LH-Stinger/assets/42773937/8fb0d5af-223a-4531-a8b2-0b22d70b931f
 
