@@ -389,7 +389,7 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/ef5ee9e3-1d61-4a76-b94c-a92c
 
 <br>
 
-* Please consult the diagram below for the Z Bearing Stack Assembly 
+* Z Bearing Stack Assembly Diagram
 
 ![](Images/Guide/z_bearing_stack.png)
 
@@ -756,18 +756,22 @@ Screw Socket Head | M3 22mm | 2
 
 <br>
 
+**Assembly:**
 
 * Insert the the idler shaft, two precision shims/washers, and the toothed idler
+  * Tip: Insert a hex key from the opposite side though the access hole and hold the shims and washers onto it while pushing the shaft from the opposite side
 * Thread the X belt in behind the idler
 * Screw the mount to the cart
 
 > [!TIP]
->  If the belt insertion is difficult, you can insert a hex key though the front small hole to push out the idler shaft. This will give you more space to do this operation.
+>  If the belt insertion is difficult, you can insert a hex key though the front small hole to push out the idler shaft while retaining the idler and shims. This will give you more space to route the belt though.
 >  Keep the hex inserted and thread in the belt.
->  Insert the idler shaft back in while pushing out the hex key.
+>  Insert the shaft back in while pushing out the hex key.
 
 
 <br>
+
+*Note: The M5 screws and the t-nuts depicted in the image below should be attached only when instructed during the final **X gantry** assembly precedure*
 
 ![](Images/Guide/x3.png)
 
@@ -797,6 +801,8 @@ Screw Socket Head | M5 12mm | 1
 
 <br>
 
+**Assembly:**
+
 :warning: **Do not attach the X stepper motor before securing the Z belt to the left mount.**
 
 <br>
@@ -816,7 +822,7 @@ Screw Socket Head | M5 12mm | 1
   
   <br>
 
-***Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to attaching it to the mounts.***  
+*Note: The M5 screws and the t-nuts depicted in the image below should be attached only when instructed during the final **X gantry** assembly precedure* 
 
 
 ![](Images/Guide/x1.png)
@@ -835,8 +841,10 @@ Screw Socket Head | M5 12mm | 1
 
 <br>
 
-**The X Gantry requires a series of special steps to ensure a proper installation.**  
+:exclamation: **The X Gantry requires a series of special steps to ensure a proper installation.**  
 **Please read them carefully.**  
+
+**Assembly:**
 
 1. Preload the extrusion with two 2020 M5 square nuts on each side.
 2. Slide in the toolhead cart onto the rail, but do not attach it to the belt module 
