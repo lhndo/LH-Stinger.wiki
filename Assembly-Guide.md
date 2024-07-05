@@ -435,7 +435,10 @@ Assembly Cross Section and Hardware:
 Z Tensioner Assembly Video:
 
 
-https://github.com/lhndo/LH-Stinger/assets/42773937/66a3b4c8-d8eb-47f3-9959-4076fd580524  
+https://github.com/lhndo/LH-Stinger/assets/42773937/5f1b5af7-190c-4315-98bf-b5c965cf17c0
+
+
+
 _Animation by MakerMylo_
 
 <br>
