@@ -432,11 +432,11 @@ Assembly Cross Section and Hardware:
 > [!TIP]
 >  Add touch of glue to permanently lock the tensioning screw to the retaining hex nut.
   
+<br>
+
 Z Tensioner Assembly Video:
 
-
 https://github.com/lhndo/LH-Stinger/assets/42773937/5f1b5af7-190c-4315-98bf-b5c965cf17c0
-
 
 
 _Animation by MakerMylo_
