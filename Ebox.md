@@ -116,9 +116,13 @@ Screw Socket Head| M3 8mm  |	8
 <br>
 <br>
 
-- The following part groups have to be glued together with CA glue.
+- The following part groups have to be glued together with CA glue
 
 ![ebox glue](Images/Guide/eboxglue.png)
+
+- Glue the support standoffs on the back of the mainboard mount
+
+![ebox glue](Images/Guide/eboxmount.png)
 
 <br>
 
