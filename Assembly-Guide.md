@@ -517,6 +517,12 @@ Screw Socket Head | M3 45mm | 1
 
 <br>
 
+Y Motor Mount Assembly Video:
+
+https://github.com/lhndo/LH-Stinger/assets/42773937/de9015c6-8e80-4405-b488-a564659e9774
+
+<br>
+
 An optional pulley mod is available here: **[[Y-Pulley-Mod]]**
 
 <br>
