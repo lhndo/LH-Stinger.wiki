@@ -56,8 +56,12 @@ Washer | M3 7x0.5mm | 2
 
 ![](Images/Guide/thins.png)  
 
+<br>
+Toolhead Assembly Video:
 
+https://github.com/lhndo/LH-Stinger/assets/42773937/e78657a8-f34e-4cee-94e4-286ffe866ce1
 
+<br>
 <br>
 
 ### Tensioner Block
