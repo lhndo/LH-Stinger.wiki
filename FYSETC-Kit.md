@@ -9,20 +9,8 @@
   - [Sherpa Mini](#sherpa-mini)
 - [BOM Changes](#bom-changes)
 - [Issues](#issues)
-  - [Issue 1001:](#issue-1001)
-  - [Issue 1002:](#issue-1002)
-  - [Issue 1003:](#issue-1003)
-  - [Issue 1004:](#issue-1004)
-  - [Issue 1005:](#issue-1005)
-  - [Issue 1007:](#issue-1007)
-
-
-
-
 
 <br>
-
-
 
 # Printed Parts
 
@@ -81,14 +69,14 @@ https://github.com/lhndo/LH-Stinger/tree/main/KITS/FYSETC/Klipper_Config_FYSETC
 
 **Stepper Mapping**:
 
-| Driver  | Motor  |
-|---|---|
-|**X**|*X Motor*|
-|**Y**|*Y Rear Motor*|  
-|**Y1**|*Y Front Motor*|
-|**Z**|*Z Left Motor*|  
-|**Z1**|*Z Right motor*|  
-|**E**|*Extruder Motor*|  
+| Driver | Motor            |
+| ------ | ---------------- |
+| **X**  | *X Motor*        |
+| **Y**  | *Y Rear Motor*   |
+| **Y1** | *Y Front Motor*  |
+| **Z**  | *Z Left Motor*   |
+| **Z1** | *Z Right motor*  |
+| **E**  | *Extruder Motor* |
 
 <br>
 
