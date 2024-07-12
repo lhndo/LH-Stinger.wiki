@@ -19,6 +19,7 @@
 
 
 
+
 <br>
 
 
@@ -65,7 +66,6 @@ Fysetc Spider 3.0 H723 - STM32H723VGT6
 For more information please consult: 
 https://github.com/FYSETC/FYSETC-SPIDER/tree/main?tab=readme-ov-file#42-klipper
 
-<br>
 
 ## Klipper
 
