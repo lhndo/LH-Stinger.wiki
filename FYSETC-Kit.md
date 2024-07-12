@@ -1,61 +1,26 @@
-<Strong>Contents:</Strong>
 
-- [Wiring](#wiring)
 - [Printed Parts](#printed-parts)
-- [Tips](#tips)
-  - [FYSETC Spider 3 H723](#fysetc-spider-3-h723)
+- [Configuration](#configuration)
+  - [Firmware](#firmware)
+  - [Klipper](#klipper)
+- [Wiring](#wiring)
+- [Extra](#extra)
+  - [Resources](#resources)
   - [Sherpa Mini](#sherpa-mini)
 - [BOM Changes](#bom-changes)
 - [Issues](#issues)
-
+  - [Issue 1001:](#issue-1001)
+  - [Issue 1002:](#issue-1002)
+  - [Issue 1003:](#issue-1003)
+  - [Issue 1004:](#issue-1004)
+  - [Issue 1005:](#issue-1005)
+  - [Issue 1007:](#issue-1007)
 
 
 
 
 <br>
 
-# Resources
-
-
-### Klipper Configuration
-
-It is recommended to use the configuration below, which should be more up to date and compatible with the latest LH Stinger changes.
-
-https://github.com/lhndo/LH-Stinger/tree/main/KITS/FYSETC/Klipper_Config_FYSETC
-
-<br>
-
-### Fysetc Repo
-
-https://github.com/FYSETC/FYSETC-LH-Stinger/
-
-<br>
-
-# Wiring
-
-
-
-**Stepper Mapping**:
-
-| Driver  | Motor  |
-|---|---|
-|**X**|*X Motor*|
-|**Y**|*Y Rear Motor*|  
-|**Y1**|*Y Front Motor*|
-|**Z**|*Z Left Motor*|  
-|**Z1**|*Z Right motor*|  
-|**E**|*Extruder Motor*|  
-
-<br>
-
-_Wiring Diagram:_
-
-*Changes are noted in the [Issues](#issues) section below*
-
-![](https://github.com/FYSETC/FYSETC-LH-Stinger/blob/main/LH_Stinger_WIRING.png)
-
-
-<br>
 
 
 # Printed Parts
@@ -85,13 +50,9 @@ _Included in [STL/Breakout Box Parts.3mf](https://github.com/lhndo/LH-Stinger/tr
 
 
 
-# Tips
+# Configuration
 
-<br>
-
-## FYSETC Spider 3 H723 
-
-#### Klipper Firmware
+## Firmware
 
 Fysetc Spider 3.0 H723 - STM32H723VGT6
 
@@ -105,6 +66,50 @@ For more information please consult:
 https://github.com/FYSETC/FYSETC-SPIDER/tree/main?tab=readme-ov-file#42-klipper
 
 <br>
+
+## Klipper
+
+
+:exclamation: It is recommended to use the configuration from the LH Stinger Repository, which is up to date and compatible with the latest LH Stinger changes.
+
+https://github.com/lhndo/LH-Stinger/tree/main/KITS/FYSETC/Klipper_Config_FYSETC
+
+<br>
+
+# Wiring
+
+
+**Stepper Mapping**:
+
+| Driver  | Motor  |
+|---|---|
+|**X**|*X Motor*|
+|**Y**|*Y Rear Motor*|  
+|**Y1**|*Y Front Motor*|
+|**Z**|*Z Left Motor*|  
+|**Z1**|*Z Right motor*|  
+|**E**|*Extruder Motor*|  
+
+<br>
+
+_Wiring Diagram:_
+
+*Changes are noted in the [Issues](#issues) section below*
+
+![](https://github.com/FYSETC/FYSETC-LH-Stinger/blob/main/LH_Stinger_WIRING.png)
+
+
+<br>
+
+# Extra
+
+## Resources
+
+
+#### Fysetc Repo: https://github.com/FYSETC/FYSETC-LH-Stinger/
+
+<br>
+
 
 ## Sherpa Mini
 
