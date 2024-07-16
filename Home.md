@@ -47,7 +47,7 @@ This also helps us improve this document for other builders.  
 
 ## Kits
 
-If you purchased a complete kit, then make sure to read the information linked below.  
+If you purchased a complete kit, then make sure to read the information linked below.  
 Any future updates and issues will be tracked at that location.  
 
 **[[FYSETC Kit]]**
