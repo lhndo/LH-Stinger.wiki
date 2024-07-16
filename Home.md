@@ -15,7 +15,7 @@ This place holds the main documentation of the LH Stinger 3D Printer and its acc
 
 ## Building a LH Stinger
 
-Before starting a build it is essential to read and get familiar with the documentation and CAD models beforehand.   
+Before starting a build it is essential to read and get familiar with the documentation and CAD models beforehand.    
 
 Most of the issues encountered can be traced to not reading the documentation close enough, or not following the recommendations. Take the time to do so and it will save you a lot of frustrations in the end.   
 
@@ -30,11 +30,11 @@ By posting your build progress on the [**LH Stinger Discord**](https://discord.g
 
 ### CAD Viewers
 
-[**Printer**  ](http://tiny.cc/lhs-printer)  
-[**Toolhead**  ](http://tiny.cc/lhs-toolhead)  
-[**Ebox**  ](http://tiny.cc/lhs-ebox)   
-[**Aux Fan**](http://tiny.cc/lhs-aux)      
-[**Breakout Box**](http://tiny.cc/lhs-breakout)   
+[**Printer**  ](http://tiny.cc/lhs-printer)    
+[**Toolhead**  ](http://tiny.cc/lhs-toolhead)   
+[**Ebox**  ](http://tiny.cc/lhs-ebox)     
+[**Aux Fan**](http://tiny.cc/lhs-aux)       
+[**Breakout Box**](http://tiny.cc/lhs-breakout)    
 
 
 
