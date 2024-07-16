@@ -1,6 +1,7 @@
 **Contents:**
 - [General Notes](#general-notes)
     - [Printed Guide Parts](#printed-guide-parts)
+    - [Before Assembly](#before-assembly)
 - [Frame](#frame)
     - [Assembly Order](#assembly-order)
     - [Drill and Tap Guide](#drill-and-tap-guide)
@@ -71,7 +72,14 @@ It is recommended to print these parts and refer to the CAD Printer assembly for
 
 <br>
 
+### Before Assembly
 
+The processes below should be done beforehand to have the components ready at assembly time:
+
+* Cleaning and lubing the Linear Rails
+* [[CF-Carriage-Assembly]] 
+
+<br>
 
 # Frame
 
@@ -484,23 +492,19 @@ Screw Socket Head | M3 45mm | 1
 
 **Motor Pulley Setup**  
 
-- Insert the bearing into the mount.  
-- Attach the pulley to the shaft and _**leave a very small gap not to rub with the stepper motor's face**_.  
-- Insert the stepper with the pulley attached into the mount and bearing.  
- 
- <br>
+- Insert the bearing into the mount  
+- Attach the pulley to the shaft and _**leave a very small gap not to rub with the stepper motor's face**_  
+- Make a mark with a Sharpie at the end of the motor shaft to indicate the flat D slot location
+- Insert the stepper with the pulley attached into the mount and bearing
+- ❗ The front motor needs to have the pulley attached with the grub screws secured on the round/smooth side of the shaft. This is required to sync the AWD Y steppers.
 
-> [!NOTE]
-> The Y front pulley has the grub screws secured on the round/smooth side of the shaft. This will be help syncing the AWD Y steppers.  
-
-<br>
-
-❗ Make sure to leave gaps so that the pulley won't rub against the outer surfaces.  
 
 > [!TIP]   
 > You can print (or make) a 0.2mm thin washer that mates with the inner ring of the outer bearing to help with this.  
-> Another way is to de-flange the pulleys (if possible) as described in the [**Y Pulley Mod**](Y-Pulley-Mod). In that case the pulley can touch the bearing.
+> If you de-flange the pulley  as described in the [**Y Pulley Mod**](Y-Pulley-Mod), the the end of the pulley can touch the bearing.
+>
 
+❗ Leave gaps so that the pulley won't rub against the outer surfaces.  
 
 ![](Images/Guide/y_shaft.png)
 

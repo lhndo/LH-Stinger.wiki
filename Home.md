@@ -1,10 +1,49 @@
-## Welcome to the LH-Stinger wiki!
+## Welcome to the LH Stinger wiki!
 
-Please start with the main **[[Assembly Guide]]**, or check the right sidebar for the list of guides available. 
 
-<br>
+<p align=center>
+<img width=200px src="Images/LH_Stinger_Logo_512px.png">
+
+</p>
+
+This place holds the main documentation of the LH Stinger 3D Printer and its accessories.
 
 > [!NOTE] 
 > This documentation is frequently updated. The changes are announced on the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) 
- server.  
+ server.  
 > Feedback is greatly appreciated!
+
+## Building a LH Stinger
+
+Before starting a build it is essential to read and get familiar with the documentation and CAD models beforehand.   
+
+Most of the issues encountered can be traced to not reading the documentation close enough, or not following the recommendations. Take the time to do so and it will save you a lot of frustrations in the end.   
+
+By posting your build progress on the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) you can get feedback and help from the community. This also helps us improve this document for other builders.    
+
+### Must Know
+
+* During your build you will start and follow the main **[[Assembly Guide]]**. At certain points, you will be instructed to read additional sub-assembly guides present on this wiki. These are also listed on the right sidebar. 
+* At the same time you will be required to have the Online CAD viewer opened to reference the exact hardware components needed. 
+
+:exclamation: It is highly recommended to view the tutorials from the **[[Cad Viewer Primer]]** to learn how to use this resource most efficiently.
+
+### CAD Viewers
+
+[**Printer**  ](http://tiny.cc/lhs-printer)  
+[**Toolhead**  ](http://tiny.cc/lhs-toolhead)  
+[**Ebox**  ](http://tiny.cc/lhs-ebox)   
+[**Aux Fan**](http://tiny.cc/lhs-aux)      
+[**Breakout Box**](http://tiny.cc/lhs-breakout)   
+
+
+
+## Kits
+
+If you purchased a complete kit, then make sure to read the information linked below.  
+Any future updates and issues will be tracked at that location.  
+
+**[[FYSETC Kit]]**
+
+
+
