@@ -5,13 +5,14 @@
 <img width=60% src="https://github.com/lhndo/LH-Stinger/blob/main/Images/New_Frame_v1024.png?raw=true"> <br>
 <img width=200px src="Images/LH_Stinger_Logo_512px.png"><br>
 
-
-This place holds the main documentation of the LH Stinger 3D Printer and its accessories.
+<p align="center">
+<i>This place holds the main documentation of the LH Stinger 3D Printer and its accessories.</i>
+</p>
 
 </p>
 
 > [!NOTE] 
-> This documentation is frequently updated. The changes are announced on the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) 
+> This section is frequently updated and the changes are announced on the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) 
  server.    
 > Feedback is greatly appreciated!
 
