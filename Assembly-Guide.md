@@ -55,7 +55,7 @@ The **CAD Assemblies** can be explored by following the links below:
 
 <br>
 
-*Additional images from the **LH Stinger** prototype build are available in the **[[Build Log]]** section.*
+*Additional images from the **LH Stinger** prototype build are available in the **[[Build Log]]** section.*   
 *Please feel free to join the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) server to ask for advice, or to study other **LH Stinger** builds.*  
 
 <br>
