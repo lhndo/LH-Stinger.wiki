@@ -10,7 +10,7 @@ This place holds the main documentation of the LH Stinger 3D Printer and its acc
 
 > [!NOTE] 
 > This documentation is frequently updated. The changes are announced on the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) 
- server.  
+ server.    
 > Feedback is greatly appreciated!
 
 <br>
