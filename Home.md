@@ -13,13 +13,19 @@ This place holds the main documentation of the LH Stinger 3D Printer and its acc
  server.  
 > Feedback is greatly appreciated!
 
+<br>
+
 ## Building a LH Stinger
 
 Before starting a build it is essential to read and get familiar with the documentation and CAD models beforehand.    
 
-Most of the issues encountered can be traced to not reading the documentation close enough, or not following the recommendations. Take the time to do so and it will save you a lot of frustrations in the end.   
+Most of the issues encountered can be traced to not reading the documentation close enough, or not following the recommendations.  
+Take the time to do so and it will save you a lot of frustrations in the end.   
 
-By posting your build progress on the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) you can get feedback and help from the community. This also helps us improve this document for other builders.    
+By posting your build progress on the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) you can get feedback and help from the community.  
+This also helps us improve this document for other builders.  
+
+<br>  
 
 ### Must Know
 
@@ -28,15 +34,17 @@ By posting your build progress on the [**LH Stinger Discord**](https://discord.g
 
 :exclamation: It is highly recommended to view the tutorials from the **[[Cad Viewer Primer]]** to learn how to use this resource most efficiently.
 
+<br>
+
 ### CAD Viewers
 
-[**Printer**  ](http://tiny.cc/lhs-printer)    
-[**Toolhead**  ](http://tiny.cc/lhs-toolhead)   
-[**Ebox**  ](http://tiny.cc/lhs-ebox)     
-[**Aux Fan**](http://tiny.cc/lhs-aux)       
-[**Breakout Box**](http://tiny.cc/lhs-breakout)    
+[**Printer**](http://tiny.cc/lhs-printer)        
+[**Toolhead**](http://tiny.cc/lhs-toolhead)           
+[**Ebox**](http://tiny.cc/lhs-ebox)             
+[**Aux Fan**](http://tiny.cc/lhs-aux)               
+[**Breakout Box**](http://tiny.cc/lhs-breakout)            
 
-
+<br>
 
 ## Kits
 
@@ -46,4 +54,5 @@ Any future updates and issues will be tracked at that location.  
 **[[FYSETC Kit]]**
 
 
+<br>
 
