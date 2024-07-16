@@ -24,7 +24,6 @@ Take the time to do so and it will save you a lot of frustrations in the end.  
 
 By posting your build progress on the [**LH Stinger Discord**](https://discord.gg/EzssCfnEDS) you can get feedback and help from the community.  
 This also helps us improve this document for other builders.  
-
 <br>  
 
 ### Must Know
