@@ -2,7 +2,6 @@
 
 
 <p align=center>
-
 <img width=60% src="https://github.com/lhndo/LH-Stinger/blob/main/Images/New_Frame_v1024.png?raw=true"> <br>
 <img width=200px src="Images/LH_Stinger_Logo_512px.png"><br>
 
