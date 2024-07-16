@@ -2,8 +2,9 @@
 
 
 <p align=center>
-<img width=200px src="Images/LH_Stinger_Logo_512px.png"><br>
+
 <img width=60% src="https://github.com/lhndo/LH-Stinger/blob/main/Images/New_Frame_v1024.png?raw=true"> <br>
+<img width=200px src="Images/LH_Stinger_Logo_512px.png"><br>
 
 
 This place holds the main documentation of the LH Stinger 3D Printer and its accessories.
