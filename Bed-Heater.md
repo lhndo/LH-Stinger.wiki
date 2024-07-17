@@ -52,6 +52,13 @@ _This guide covers the steps required for soldering and installing the PI flex P
 
 <br><br>
 
+
+Note: If you are planning to use the **LHS Breakbeat** - breakout board, then you will need to solder a **XT60U Male** connector instead of the one depicted.
+
+|![](Images/Guide/xt60.png )
+|-
+
+<br>
     
 # Soldering
 
@@ -68,6 +75,8 @@ _This guide covers the steps required for soldering and installing the PI flex P
 - Heat up the pool of solder inside the connector and the wire. Alternate between each other.    
 - Insert the wire into the solder terminal, and keep applying heat for two seconds.
 - The temperature in the connector is very high, so let it cool for a while before continuing with the other side.
+
+
 
 |![](Images/Heater/2.png )
 |-
