@@ -53,10 +53,9 @@ _This guide covers the steps required for soldering and installing the PI flex P
 <br><br>
 
 
-Note: If you are planning to use the **LHS Breakbeat** - breakout board, then you will need to solder a **XT60U Male** connector instead of the one depicted.
+Note: If you are planning to use the **LHS Breakbeat** - breakout board, then you will need to solder a **XT60U Male** connector.
 
-|![](Images/Guide/xt60.png )
-|-
+![](Images/Guide/xt60.png )
 
 <br>
     
