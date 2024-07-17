@@ -78,6 +78,7 @@ The processes below should be done beforehand to have the components ready at as
 
 * Cleaning and lubing the Linear Rails
 * [[CF-Carriage-Assembly]] 
+* [[Bed Heater]] 
 
 <br>
 
