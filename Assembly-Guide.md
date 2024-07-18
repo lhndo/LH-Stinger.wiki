@@ -174,6 +174,15 @@ You can find a link to the one I use in the bottom **Tools** section of the [**B
 
 ### Frame Assembly
 
+
+ :exclamation: Note:
+
+ * It is recommended to use **Threadlocker** for the screws part of the **Frame** assembly.   
+     Note: **Loctite** cannot touch printed parts, or they will degrade. Use it only for pulleys and large metal to metal assemblies.
+   
+  * Double check the squareness between each member during and after the assembly of each component.  
+   Tightening the screws can pull things out of alignment.
+
 <br>
 
 **Side Bottom Bracket Assembly** (x2)
@@ -195,12 +204,12 @@ Screw Socket Head | M6 12mm | 2
 
 <br>
 
+> [!TIP]
+> If the frame members are not closed on both sides, it is then easier to pre-load the sub-assemblies that use T-nuts by loosely attaching the screws and sliding them in.
 
 
 ![Nut Preloading](Images/Guide/preload.png)
 
-> [!TIP]
-> If the frame members are not closed on both sides, it is then easier to pre-load the sub-assemblies that use T-nuts by loosely attaching the screws and sliding them in.
 
 <br>
 
@@ -219,21 +228,10 @@ Screw Socket Head | M6 12mm | 2
 
 ![Nut Preloading](Images/Guide/ztop.png)
 
-<br>
-
-
- :exclamation: Note:
-
- * It is recommended to use **Threadlocker** for the screws part of the **Frame** assembly.   
-     Note: **Loctite** cannot touch printed parts, or they will degrade. Use it only for pulleys and large metal to metal assemblies.
-   
-  * Double check the squareness between each member during and after the assembly of each component.  
-   Tightening the screws can pull things out of alignment.
 
 <br>
-<br>
 
-**Assembly Steps:**
+#### Assembly Steps
 
 1. Start with the main bottom **3090 - 400mm** extrusion and attach the left  **3060 - 400mm** Z extrusion.  
     Check if the tapped holes at the ends match the required orientation.

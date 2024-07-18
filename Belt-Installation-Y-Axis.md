@@ -24,7 +24,8 @@ Screw Countersunk | M3 10mm | 2
 <br>
 
 
-- Glue the hex nuts into the sockets of the belt clamp (left) to prevent them from falling during installation.   
+- Glue the hex nuts into the sockets of the belt clamp (Left) to prevent them from falling during installation 
+  - Don't worry if the bottom part cracks or breaks. It is not structural, and only meant for ease of assembly
 
 ![](Images/Guide/tensioners.JPEG)
 
@@ -41,10 +42,12 @@ Screw Countersunk | M3 10mm | 2
 
 <br>
 
-- This is the [**Y Belt Tool for setup and tightening**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Other/).
-- One side helps with pre-tensioning the belt and securing the nuts in place for attaching the top tensioning plate.
-- The other side is helps aligning the hex key for tensioning the belt with the bed mounted. 
+[**Y Belt Tool**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Other/) - For Setup and Tightening
+<br>
+- One side helps with pre-tensioning the belt and securing the nuts in place for attaching the top tensioning plate
+- The other side is helps aligning the hex key for tensioning the belt with the bed mounted  
 
+<br>
 
 **Hardware**
 | Item                          | Quantity |
