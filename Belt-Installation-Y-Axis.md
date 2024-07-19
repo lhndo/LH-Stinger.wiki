@@ -112,7 +112,9 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/a9d31df6-dd9f-4abd-b3e7-d25a
 > 
 > ![](Images/Guide/tensionkapt.png)
 >
-> * Due to the heat proximity of the assembly, it is highly recommended to replace the printed top tensioner plate with a 1.6mm drilled PCB (FR4) plate. You can see an example in the videos above.
+> * Due to the heat proximity of the assembly, it is highly recommended to replace the printed top tensioner plate with a ~1.5mm drilled PCB (FR4) plate, or aluminum. Make sure the screws have enough clearance from the heater, not to damage it and cause a short.
+>
+> ![](Images/Guide/bed_tens_plate.jpg)
 
 <br>
 
