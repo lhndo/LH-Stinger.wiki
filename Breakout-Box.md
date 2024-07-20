@@ -4,6 +4,8 @@
   - [LHS Breakbeat Board](#lhs-breakbeat-board)
   - [Cable Routing](#cable-routing)
   - [Wiring Harness](#wiring-harness)
+  - [Ebox Connections](#ebox-connections)
+  - [Notes](#notes)
 
 <br>
 
@@ -92,14 +94,48 @@ If your wires are not long enough, then you can route it the normal way, along t
 Due to the limited space it is advised to bend the bed cable towards the top to achieve a larger bending radius.
 You might have to carefully trim your cable heatshrink if it's too long and inhibits bending. 
 
+<br>
 
 ![](Images/Guide/breakbeat_cable.png)
 
+
+* The XT60U-M variant might give you more space to work with than the standard connector
+
+![](Images/Guide/xt60.png)
 
 <br>
 
 ## Wiring Harness
 
+* For ease of installation you can tape wire bundles together at certain intervals 
+
+![](Images/Guide/h1.jpg)
+
+<br>
+
+* The wire bundles are then inserted in the Techflex (12.7mm Split or larger) sleeve and terminated with smaller sleeve segments that merge with the main one. 
+* You can finish by tying the ends together with PCV or cloth tape. 
+
+![](Images/Guide/h2.jpg)
+
+<br>
+
+## Ebox Connections
+
+* The Ground cable should be connected to the V- of the 24VPSU, preferably stacked with the line that ties the V- of both PSUs 
+
+![](Images/Guide/b_gnd.png)
+
+<br>
+
 :exclamation: For the power delivery cables only use genuine Molex 45750-3111/3112 crimp terminals which are rated for 13A! 
 
 ![](https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbeat%20-%20Wiring%20Harness.png)
+
+
+## Notes
+
+* The FYSETC boards have flipped JST pinouts for the thermistors on the main board.
+* The FYSETC have flipped fan polarity on the main board. 
+
+Please check the [[FYSETC Kit]] section for notes of any required changed from the shipped version.
