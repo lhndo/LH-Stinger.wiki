@@ -5,7 +5,7 @@
 ## **[Y Belt Installation](Belt-Installation-Y-Axis)** 
 ## **[[Bed Heater]]** 
 ## **[[Ebox]]** 
-## **[Breakout](Breakout Box)** 
+## **[Breakout](Breakout-Box)** 
 ## **[[Aux Fan]]** 
 ## **[[Tuning]]** 
 ## **[[Macros]]** 
