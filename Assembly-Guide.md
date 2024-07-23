@@ -415,7 +415,6 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/ef5ee9e3-1d61-4a76-b94c-a92c
 |---|---|---|	 
 Idler | Toothed 2GT-20T - 6mm  | 1
 Shaft | Round 25mm x 5mm | 1
-Shim | 7 x 5 x 0.5mm | 2
 Heat Insert | M3 Short 5x4 | 1
 T-Nut Square | 3030 - M3 | 3
 Hex Nut | M3 | 1
@@ -441,7 +440,9 @@ Assembly Cross Section and Hardware:
   
 <br>
 
-Z Tensioner Assembly Video:
+**Z Tensioner Assembly Video:**
+
+*Note: mounts have been updated to use built-in spacers and don't require shims anymore.*
 
 https://github.com/lhndo/LH-Stinger/assets/42773937/5f1b5af7-190c-4315-98bf-b5c965cf17c0
 
@@ -467,7 +468,6 @@ Pulley | 2GT-20T - for 9mm Belt| 1
 Idler | Toothed 2GT-20T - 9mm Belt - 5mm Bore | 1
 Shaft | Round 30mm x 5mm | 1
 Bearing | 625 2RS | 1
-Shim | 7 x 5 x 0.5mm | 2
 Heat Insert | M3 Long 4.6x5.7 | 3
 Screw Button Head | M3 6mm | 1
 Screw Button Head | M8 16mm | 2
@@ -520,7 +520,9 @@ Screw Socket Head | M3 45mm | 1
 
 <br>
 
-Y Motor Mount Assembly Video:
+**Y Motor Mount Assembly Video:**
+
+*Note: mounts have been updated to use built-in spacers and don't require shims anymore.*
 
 https://github.com/lhndo/LH-Stinger/assets/42773937/de9015c6-8e80-4405-b488-a564659e9774
 
@@ -764,7 +766,7 @@ The following steps are done off the printer:
 |---|---|---|	
 Idler | Toothed for 2GT-20T - 6mm Belt| 1
 Shaft | Round 25mm x 5mm | 1
-Shim | 7 x 5 x 0.5mm | 3
+Shim | 7 x 5 x 0.5mm | 1
 Shim | 10 x 5 x 1 | 1
 T-Nut Square | 2020 - M5 | 2
 Hex Nut | M3 | 1
@@ -791,7 +793,8 @@ Screw Socket Head | M3 22mm | 2
 
 <br>
 
-*Note: The M5 screws and the t-nuts depicted in the image below should be attached only when instructed during the final **X gantry** assembly precedure*
+*Note: The M5 screws and the t-nuts depicted in the image below should be attached only when instructed during the final **X gantry** assembly procedure.*  
+*Mounts have also been updated to use built-in spacers and don't require shims anymore.*
 
 ![](Images/Guide/x3.png)
 
@@ -836,17 +839,21 @@ Screw Socket Head | M5 12mm | 1
   5. Insert the X belt loop into the mount
   6. Insert the stepper motor with the pulley while keeping the belt in the right place  
   7. Secure the screws of the stepper motor
-  8. Temporarely insert the X extrusion into the mount and check for clearance between the pulley and the extrusion end
+  8. Temporarily insert the X extrusion into the mount and check for clearance between the pulley and the extrusion end
   9. Attach the Double Shear insert while making sure it clears all the inner components and tighten it
  
   
   <br>
 
-*Note: The M5 screws and the t-nuts depicted in the image below should be attached only when instructed during the final **X gantry** assembly precedure* 
+_Note: the M5 screws and the t-nuts depicted in the image below should be attached only when instructed during the final **X gantry** assembly procedure._  
 
 
 ![](Images/Guide/x1.png)
 ![](Images/Guide/x2.png)
+
+* The X motor pulley requires a 1.7mm offset from the stepper face, with the middle of the belt sitting at a 13mm offset  
+
+![](Images/Guide/xpulley.png)
 
 <br>
 
