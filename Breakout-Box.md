@@ -72,6 +72,8 @@ https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbea
 
 ![](Images/Guide/bbpcb.png)
 
+![](Images/Guide/breakbeat_ref.png)
+
 **Notes**
 
 * The **F SENS** and **Tach** pins are shared and cannot be used at the same time.  That line also includes a protection diode mainly intended for the Tach reading
