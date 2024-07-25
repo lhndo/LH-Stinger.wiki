@@ -10,6 +10,7 @@
 - [BOM Changes](#bom-changes)
 - [Issues](#issues)
 
+
 <br>
 
 # Printed Parts
@@ -86,6 +87,9 @@ _Wiring Diagram:_
 
 ![](https://github.com/FYSETC/FYSETC-LH-Stinger/blob/main/LH_Stinger_WIRING.png)
 
+![](Images/Guide/spider.png)
+
+![](Images/Guide/breakbeat_ref.png)
 
 <br>
 
@@ -264,6 +268,34 @@ _The Y Spot cable also functions as a 5V power supply to the breakout board. On 
 **Fix:**
 * Swap the Y connector with the F Sens connector, such as the Y Stop cable is connected to Y_MAX. 
 * Make sure the pins match in the configuration (default configuration will be provided for this wiring setup)
+
+<br>
+<br>
+
+## Issue 1008:
+
+<hr>
+
+**Unreliable Hotend Thermistor Reading**
+
+_The PWM value of the hotend heater is seen to pulsate between 0-100% which has been traced back to the hotend thermistor behavior_
+_A permanent fix is being looked at. Until them please try the workaround below_   
+
+![](Images/Guide/th_issue.png)
+
+
+**Workaround A:**
+* Remove the AGND jumper and route an external wire that runs from that pin to the Spider thermistor Ground supply.
+  
+**Workaround B:**
+* Bypass the breakout board and connect thermistor directly to the Spider board by creating a cable extension.
+
+Use the PID values from the default [FYSETC configuration](https://github.com/lhndo/LH-Stinger/blob/main/KITS/FYSETC/Klipper_Config_FYSETC/printer.cfg) for testing.
+Then perform a PID calibration procedure according to the [Tuning Guide](https://github.com/lhndo/LH-Stinger/wiki/Tuning#pid)
+
+Observed the PWM value with the hotend at target temp. Set the fans to 30% and observe its behavior.
+
+Note: if you experience other issues in regards to maintaining the hotend heating power at very high fan values, then it's recommended to install the [AUX Fan Aero Diverter](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/UHF_AUX_Aero_Diverter). This is required due to the large footprint of the heater block exposed to cooling.  
 
 <br>
 <br>
