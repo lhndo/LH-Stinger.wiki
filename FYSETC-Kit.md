@@ -58,7 +58,7 @@ https://github.com/FYSETC/FYSETC-SPIDER/tree/main?tab=readme-ov-file#42-klipper
 ## Klipper
 
 
-:exclamation: It is recommended to use the configuration from the LH Stinger Repository, which is up to date and compatible with the latest LH Stinger changes.
+:exclamation: It is recommended to use the **FYSETC Kit** configuration files from the LH Stinger Repository linked below. Those are up to date and compatible with the latest LH Stinger changes.
 
 https://github.com/lhndo/LH-Stinger/tree/main/KITS/FYSETC/Klipper_Config_FYSETC
 
