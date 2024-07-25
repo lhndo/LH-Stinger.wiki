@@ -126,7 +126,7 @@ _Wiring Diagram:_
 # BOM Changes
 
 * The following list keeps track of BOM changed done to the main project since the V1 Kit release.
- The Kit includes extra fasteners but you might need to suppliment with a few of your own
+ The Kit includes extra fasteners but you might need to supplement with a few of your own
 
 <br>
 
@@ -246,7 +246,7 @@ Flip the middle two wires to match the orientation in the picture above.
 Perform this procedure on both Z and Z1 cables
 
 1. Pull the cable tag down
-2. Lift the plastic tabs on the middle two pins with some tweazers (one at a time)
+2. Lift the plastic tabs on the middle two pins with some tweezers (one at a time)
 3. Pull the middle two wires
 4. Push down on the plastic tabs to revert to their position and retain the wires better
 5. Reinsert the wires in the orientation matching the picture above
@@ -293,7 +293,7 @@ _A permanent fix is being looked at. Until them please try the workaround below_
 Use the PID values from the default [FYSETC configuration](https://github.com/lhndo/LH-Stinger/blob/main/KITS/FYSETC/Klipper_Config_FYSETC/printer.cfg) for testing.
 Then perform a PID calibration procedure according to the [Tuning Guide](https://github.com/lhndo/LH-Stinger/wiki/Tuning#pid)
 
-Observed the PWM value with the hotend at target temp. Set the fans to 30% and observe its behavior.
+Observe the PWM value with the hotend at target temp and fans off. Set the fans to 30% and observe its behavior.
 
 Note: if you experience other issues in regards to maintaining the hotend heating power at very high fan values, then it's recommended to install the [AUX Fan Aero Diverter](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/UHF_AUX_Aero_Diverter). This is required due to the large footprint of the heater block exposed to cooling.  
 
