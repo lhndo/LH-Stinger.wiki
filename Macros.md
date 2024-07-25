@@ -20,6 +20,9 @@
 
 >[!NOTE]
 > Default macro parameters can be configured in the **User Variables** section of **mymacros.cfg**
+> 
+> The LH Stinger **Mainsail Theme** and Macro layout can be found here: 
+> https://github.com/lhndo/LH-Stinger/tree/main/Config/Mainsail_Theme 
 
 <br>
 
@@ -256,7 +259,7 @@ End G-Code:
 
 ## Bed Origin
 
-The printer supports multiple bed sizes. For ease of use, the bed position is defined in the slicer by changing the Origin Offsets, and **not in Klipper's printer.cfg** by changing position_endstop and position_min for X/Y axis. 
+The printer supports multiple bed sizes. For ease of use, the bed position is defined in the slicer by changing the Origin Offsets, and **not in Klipper's printer.cfg** by changing position_endstop and position_min for the X/Y axis. 
 
 <br>
 
