@@ -34,6 +34,9 @@ _Included in [STL/Aux Fan Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/ma
 _Included in [STL/Breakout Box Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/main/STL)_
 
 
+* **ADXL:**  
+[**FYSETC Nozzle ADXL Bed Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Fysetc%20Nozzle%20ADXL%20Bed%20Mount%20-%20%40LH)  
+
 
 
 <br>
@@ -116,6 +119,7 @@ _Wiring Diagram:_
 * Adjust the gearing backlash by unscrewing the left side of the motor and gently set the 8T gear against the POM gear.
 
 ![](Images/Guide/s3.png)
+
 
 
 
