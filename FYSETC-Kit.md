@@ -288,7 +288,7 @@ _A permanent fix is being looked at. Until them please try the workaround below_
 * Remove the AGND jumper and route an external wire that runs from that pin to the Spider thermistor Ground supply.
   
 **Workaround B:**
-* Bypass the breakout board and connect thermistor directly to the Spider board by creating a cable extension.
+* Bypass the breakout board and connect hotend thermistor directly to the Spider board by creating a cable extension.
 
 Use the PID values from the default [FYSETC configuration](https://github.com/lhndo/LH-Stinger/blob/main/KITS/FYSETC/Klipper_Config_FYSETC/printer.cfg) for testing.
 Then perform a PID calibration procedure according to the [Tuning Guide](https://github.com/lhndo/LH-Stinger/wiki/Tuning#pid)
