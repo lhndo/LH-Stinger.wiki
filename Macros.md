@@ -24,6 +24,11 @@
 > The LH Stinger **Mainsail Theme** and Macro layout can be found here: 
 > https://github.com/lhndo/LH-Stinger/tree/main/Config/Mainsail_Theme 
 
+
+>[!IMPORTANT]
+>If the print finishes up very high, close to maximum Z, then **you need** to use **FORCE DOWN** macro before homing next time.    
+>This is due to the probe requiring an initial Z Hop movement, which could cause collisions with the rail stops or the top extrusion.
+
 <br>
 
 # Motion
