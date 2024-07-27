@@ -219,6 +219,8 @@ _The endstop wires have to be routed first though the endstop case, and then sol
 
 **AGND jumper is missing from the LHS Breakbeat board**
 
+:exclamation: Please read [Issue 1008](https://github.com/lhndo/LH-Stinger/wiki/FYSETC-Kit#issue-1008) as a follow-up.
+
 _The AGDN pins provide ground to the thermistors. It is an optional input that allows bringing a filtered analog ground to the sensors. If that is not provided, then the pins should be bridged._  
 
 ![](Images/Guide/agnd.png)
