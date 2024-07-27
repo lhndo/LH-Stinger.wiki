@@ -4,11 +4,14 @@
   - [Firmware](#firmware)
   - [Klipper](#klipper)
 - [Wiring](#wiring)
-- [Extra](#extra)
-  - [Resources](#resources)
-  - [Sherpa Mini](#sherpa-mini)
+- [Notes](#notes)
+    - [PEI Sheet](#pei-sheet)
+    - [Sherpa Mini](#sherpa-mini)
+    - [Resources](#resources)
 - [BOM Changes](#bom-changes)
 - [Issues](#issues)
+
+
 
 
 <br>
@@ -86,27 +89,31 @@ https://github.com/lhndo/LH-Stinger/tree/main/KITS/FYSETC/Klipper_Config_FYSETC
 
 _Wiring Diagram:_
 
-*Changes are noted in the [Issues](#issues) section below*
+:exclamation: The following diagrams include the changes noted in the [Issues](#issues) section below
 
-![](https://github.com/FYSETC/FYSETC-LH-Stinger/blob/main/LH_Stinger_WIRING.png)
+![](Images/LH_Stinger_WIRING%20FYSETC.jpg)
+
+
+**LH Stinger - FYSETC Spider 3.0 H7 HV**
 
 ![](Images/Guide/spider.png)
+
+**LHS Breakbeat**
 
 ![](Images/Guide/breakbeat_ref.png)
 
 <br>
 
-# Extra
+# Notes
 
-## Resources
+### PEI Sheet
 
-
-#### Fysetc Repo: https://github.com/FYSETC/FYSETC-LH-Stinger/
+* The PEI sheet comes with a very thin protection film on top, which is hard to spot. Make sure to remove it before printing.
+* Do not attach the PEI sheet until you are absolutely sure you don't have to disassemble the bed. Doing so you will have to cut access holes for the screws. Printing on the bare CF plate works well with a bit of glue.
 
 <br>
 
-
-## Sherpa Mini
+### Sherpa Mini
 
 * Reverse the motor orientation so that the cables point downwards.
 
@@ -120,7 +127,14 @@ _Wiring Diagram:_
 
 ![](Images/Guide/s3.png)
 
+<br>
 
+### Resources
+
+
+#### Fysetc Repo: https://github.com/FYSETC/FYSETC-LH-Stinger/
+
+<br>
 
 
 <br>
