@@ -320,4 +320,20 @@ Note: if you experience other issues in regards to maintaining the hotend heatin
 <br>
 
 
+## Issue 1009:
 
+<hr>
+
+**Printer Cable Lenghts**
+
+_The cables between the printer and the breakout board are not cut to optimal length_  
+
+
+
+
+**Fix:**
+* Please consult the [Breakout Box - Printer Cable Lengths](https://github.com/lhndo/LH-Stinger/wiki/Breakout-Box#printer-cable-lengths) section for the optimal cable lengths. 
+* It is advised to leave anything related to the toolhead and bed in its existing form for now and only trim the Motor, Endstops and Aux fan cables. 
+
+<br>
+<br>
