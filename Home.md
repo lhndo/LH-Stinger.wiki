@@ -34,7 +34,7 @@ This also helps us improve this document for other builders.  
 * During your build you will start and follow the main **[[Assembly Guide]]**. At certain points, you will be instructed to read additional sub-assembly guides present on this wiki. These are also listed on the right sidebar. 
 * At the same time you will be required to have the Online CAD viewer opened to reference the exact hardware components needed. 
 
-:exclamation: It is highly recommended to view the tutorials from the **[[Cad Viewer Primer]]** to learn how to use this resource most efficiently.
+:exclamation: It is highly recommended to view the tutorials from the **[[Cad Viewer Primer]]** to learn how to use this resource most efficiently, such as how to quickly identify the parts needed or how to isolate assemblies.
 
 <br>
 
