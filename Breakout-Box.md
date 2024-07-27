@@ -1,9 +1,9 @@
 **Contents**
 - [Assembly](#assembly)
-- [Wiring](#wiring)
-  - [LHS Breakbeat Board](#lhs-breakbeat-board)
-  - [Cable Routing](#cable-routing)
-  - [Wiring Harness](#wiring-harness)
+- [LHS Breakbeat Board](#lhs-breakbeat-board)
+- [Printer Cable Lengths](#printer-cable-lengths)
+- [Cable Routing](#cable-routing)
+- [Breakout Wiring Harness](#breakout-wiring-harness)
   - [Ebox Connections](#ebox-connections)
   - [Notes](#notes)
 
@@ -56,10 +56,10 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/23c60d3a-53c7-439f-947f-718d
 ![](Images/Guide/breakout2.png)
 
 
-# Wiring
 
+<br>
 
-## LHS Breakbeat Board
+# LHS Breakbeat Board
 
 **Project:**
 https://github.com/lhndo/LH-Stinger/tree/main/PCB/LHS%20Breakbeat
@@ -79,10 +79,51 @@ https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbea
 * The **F SENS** and **Tach** pins are shared and cannot be used at the same time.  That line also includes a protection diode mainly intended for the Tach reading
 * If CAN bus is used, then the FAN HE port is for the High and Low data lines, while the XT 30 connector supplies power
 
+<br>
+
+# Printer Cable Lengths
+
+The wire lengths are approximate and designed to accommodate the suggested cable management which can be found in the CAD and in the Cable Routing section below.  
+
+Test for fitting before cutting if your existing wires are already close to the recommended size.   
+
+#### Toolhead
+Cable | Length
+-|- 
+ Toolhead | 100-115 cm 
+
+_For all components part of the toolhead_
+_On an unenclosed setup the toolhead wire loom can be routed on the outside of the Z pillar, requiring a shorter cable._  
+
+#### Bed
+Cable | Length
+-|- 
+Bed | 70-80 cm
+
+#### Motors
+| Cable | Length |
+---|---
+X Motor  | 38 cm
+Y Rear Motor  | 26 cm
+Y1 Front Motor  | 52 cm
+Z Left Motor  | 6.5 cm
+Z1 Right Motor  | 38 cm
+
+#### Endstops
+Cable | Length
+-|- 
+X Endstop  | 46 cm
+Y Endstop  | 27 cm
+Z Endstop  | 25 cm
+
+#### Fans
+Cable | Length
+-|- 
+Aux Fans | 80-90 cm
 
 <br>
 
-## Cable Routing
+# Cable Routing
 
 
 Note: the Yellow (Toolhead) route is set in this position for future enclosure compatibility.  
@@ -101,13 +142,13 @@ You might have to carefully trim your cable heatsink if it's too long and inhibi
 ![](Images/Guide/breakbeat_cable.png)
 
 
-* The XT60U-M variant might give you more space to work with than the standard connector
+* The XT60U-M variant has a smaller footprint and will give you more space to work with than the standard connector
 
 ![](Images/Guide/xt60.png)
 
 <br>
 
-## Wiring Harness
+# Breakout Wiring Harness
 
 * For ease of installation you can tape wire bundles together at certain intervals 
 
@@ -122,7 +163,7 @@ You might have to carefully trim your cable heatsink if it's too long and inhibi
 
 <br>
 
-## Ebox Connections
+## Ebox Connection
 
 * The Ground cable should be connected to the V- of the 24VPSU, preferably stacked with the line that ties the V- of both PSUs 
 
@@ -134,6 +175,10 @@ You might have to carefully trim your cable heatsink if it's too long and inhibi
 
 ![](https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbeat%20-%20Wiring%20Harness.png)
 
+
+* **More information in regards to wiring the mainboard side can be found in the [[Ebox]] section.** 
+
+<br>
 
 ## Notes
 

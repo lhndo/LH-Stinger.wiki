@@ -4,6 +4,7 @@
 - [Octopus Pro Wiring](#octopus-pro-wiring)
   - [Configuration Notes](#configuration-notes)
 - [Ebox Assembly](#ebox-assembly)
+- [Ebox Cable Lengths](#ebox-cable-lengths)
 - [Ebox Wiring](#ebox-wiring)
 - [Tips](#tips)
 
@@ -134,6 +135,18 @@ Screw Socket Head| M3 8mm  |	8
 
 <br>
 
+
+## Ebox Cable Lengths
+
+#### Fans
+Cable | Length
+-|- 
+Ebox Fans | 23 cm
+
+_* To be updated_
+
+<br>
+
 ## Ebox Wiring  
 
 ![LHS Ebox Power Wiring Diagram](Images/LHS%20Power%20Wiring.png)
@@ -151,6 +164,8 @@ Screw Socket Head| M3 8mm  |	8
 ![hinge](Images/Guide/eboxzip.png)
 
 <br>
+
+
 
 ## Tips
 * Please ensure you read the [**Safety**](Safety) section of this guide. 
