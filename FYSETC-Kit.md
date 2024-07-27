@@ -302,7 +302,7 @@ _The Y Spot cable also functions as a 5V power supply to the breakout board. On 
 
 **Unreliable Hotend Thermistor Reading**
 
-_The PWM value of the hotend heater is seen to pulsate between 0-100% which has been traced back to the PT1000 thermistor interacting with the onboard ground. 
+_The PWM value of the hotend heater is seen to pulsate between 0-100% which has been traced back to the PT1000 thermistor interacting with the onboard ground._  
 _A permanent fix is being looked at. Until them please try the workaround below_   
 
 ![](Images/Guide/th_issue.png)
