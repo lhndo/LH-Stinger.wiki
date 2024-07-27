@@ -221,7 +221,7 @@ _The endstop wires have to be routed first though the endstop case, and then sol
 
 <hr>
 
-**AGND jumper is missing from the LHS Breakbeat board**
+**AGND jumper not set on the LHS Breakbeat board**
 
 :exclamation: Please read [Issue 1008](https://github.com/lhndo/LH-Stinger/wiki/FYSETC-Kit#issue-1008) as a follow-up.
 
