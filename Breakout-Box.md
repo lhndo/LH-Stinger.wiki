@@ -83,7 +83,7 @@ https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbea
 
 # Printer Cable Lengths
 
-The wire lengths are approximate and designed to accommodate the suggested cable management which can be found in the CAD and in the Cable Routing section below.  
+The cable lengths are approximate and designed to accommodate the suggested cable management which can be found in the CAD and in the Cable Routing section below.  
 
 Test for fitting before cutting if your existing wires are already close to the recommended size.   
 
