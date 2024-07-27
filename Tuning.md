@@ -12,6 +12,7 @@
 - [Extruder Rotation Distance](#extruder-rotation-distance)
 - [Z Offset](#z-offset)
 - [Bed Tramming](#bed-tramming)
+    - [Troubleshooting](#troubleshooting)
 - [Resonance Testing](#resonance-testing)
     - [Tuning](#tuning)
     - [Tips](#tips)
@@ -252,7 +253,7 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 >Do not try to tram the bed by removing the washers or spacers from the initial printer setup. You can risk damaging the PI bed heater if it comes in contact with the screws under the bed, resulting in a potential fire risk. 
 >It is always recommended to increase the bed to carriage spacing instead of trying to lower it.
 
-![Bed flatness](Images/Guide/flatness.png)
+
 
 <br>
 
@@ -260,13 +261,41 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 > The final results can be deceiving based on the color visualization and Z-max scale.  
 > Always observe the Range value. A range between 0.1 and 0.2 will give good results. 
 > Note that the bed mesh is set to sample the very edge of the bed. "Spike" measurements can occur in these areas, and is better to disconsider them when evaluating the flatness.  
+>
+> ![Bed flatness](Images/Guide/flatness.png)
 > <br>
 > Putting some effort into this process can give good results. The CF plate assembly can be very forgiving to tramming, and maintains the same flatness during heat cycles due to the very low thermal expansion of the CFRP characteristics.  
 > <br>
 > Do not get carried away with this process right after setting up the printer. Parts need to settle down and you might have to do other adjustments that might require removing the bed plate. Aim for something satisfactory and come back and redo this process later on.  
 > Things can become frustrating trying to reach perfection. Take a break, do some prints, and come back to at some later date.  
+> 
 
 <br>
+
+
+
+### Troubleshooting 
+
+#### Extreme Twist or Y Tilt
+
+If you encounter issues with Y deviances of 1mm or larger, then the issue most probably stems from the alignment of the rail cart mounts.
+
+In the example below the Points 1 and 2 are almost perfect, while points 3, and 4 display an extreme twist (>1mm).  
+This comes from the rail cart mount which is twisted compare to the rest of the assembly.
+
+![Bed Twist](Images/Guide/twist.png)
+
+
+
+* Grab the bed with both arms (front and back) on the side that displays twist and force it to twist in the opposite direction.
+* Generate a bed mesh again. If nothing change, you might have to loosen a bit the side screws of the mount to rail cart on that side.
+* Repeat the procedure until you get the the front and back into alignment in an acceptable range.
+* Tighten the cart mounts when done
+
+_If the bed twist comes back after some use, then it's most probably caused by the process of detaching printed parts off the bed by using extreme force. This can shift the cart mounts from their position and rotate the entire bed assembly._
+
+<br>
+
 
 **Before** (Twist caused by cart mounts)
 ![Bed Tram Before](Images/Guide/tram_before.jpg)
@@ -276,24 +305,7 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 
 <br>
 
-#### Troubleshooting 
-
-**Extreme Twist**
-
-![Bed Twist](Images/Guide/twist.png)
-
-
-* In his example the Points 1 and 2 are almost perfect. 
-* Points 3, and 4 display an extreme twist (>1mm) which probably comes from position of the cart mount which is twisting the rest of the assembly.
-* Grab the bed with both arms on the side that displays twist and force it to twist in the opposite direction.
-* Generate a bed mesh again. If nothing change, we might have to loosen a bit the side screws of the mount to rail cart on that side.
-* Repeat the procedure until you get the the front and back into alignment in an acceptable range.
-* Tighten the cart mounts when done
-* If the bed twist comes back after some time, it could be from the process of detaching printed parts off the bed by using extreme force. This can cause the cart mounts to shift their position and rotate the bed.  
-
-<br>
-
-**Tilt Issues**
+#### X Tilt Issues
 
 If the bed tilt is not satisfactory on the X axis (left to right), the you might need to adjust the **[z_tilt]** point locations in the quickdrawprobe.cfg file.  
 It is possible that the points sampled for Z Tilt are not ideal, and are in an area that is not flat.  
