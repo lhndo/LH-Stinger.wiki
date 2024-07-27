@@ -92,7 +92,7 @@ Cable | Length
 -|- 
  Toolhead | 100-115 cm 
 
-_For all components part of the toolhead_
+_For all components part of the toolhead._  
 _On an unenclosed setup the toolhead wire loom can be routed on the outside of the Z pillar, requiring a shorter cable._  
 
 #### Bed
