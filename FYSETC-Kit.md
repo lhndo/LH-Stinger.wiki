@@ -302,21 +302,19 @@ _The Y Spot cable also functions as a 5V power supply to the breakout board. On 
 
 **Unreliable Hotend Thermistor Reading**
 
-_The PWM value of the hotend heater is seen to pulsate between 0-100% which has been traced back to the hotend thermistor behavior_
+_The PWM value of the hotend heater is seen to pulsate between 0-100% which has been traced back to the PT1000 thermistor interacting with the onboard ground. 
 _A permanent fix is being looked at. Until them please try the workaround below_   
 
 ![](Images/Guide/th_issue.png)
 
 
 **Workaround A:**
-* Swap FAN PART and FAN HE connectors on the breakout board and in printer.cfg. Test for issues.
 * Remove the AGND jumper and route an external wire that runs from that pin to the Spider thermistor Ground supply.
   
 **Workaround B:**
 * Bypass the breakout board and connect hotend thermistor directly to the Spider board with a cable extension.
 
 Use the PID values from the default [FYSETC configuration](https://github.com/lhndo/LH-Stinger/blob/main/KITS/FYSETC/Klipper_Config_FYSETC/printer.cfg) for testing.
-Then perform a PID calibration procedure according to the [Tuning Guide](https://github.com/lhndo/LH-Stinger/wiki/Tuning#pid)
 
 Observe the PWM value with the hotend at target temp and fans off. Set the fans to 30% and observe its behavior.
 
@@ -330,7 +328,7 @@ Note: if you experience other issues in regards to maintaining the hotend heatin
 
 <hr>
 
-**Printer Cable Lenghts**
+**Printer Cable Lengths**
 
 _The cables between the printer and the breakout board are not cut to optimal length_  
 
