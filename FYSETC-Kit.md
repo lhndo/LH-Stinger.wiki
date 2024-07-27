@@ -102,6 +102,10 @@ _Wiring Diagram:_
 
 ![](Images/Guide/breakbeat_ref.png)
 
+**Breakout Wiring Harness**
+
+![](Images/LHS%20Breakbeat%20-%20Wiring%20Harness%20-%20FYSETC.png)
+
 <br>
 
 # Notes
