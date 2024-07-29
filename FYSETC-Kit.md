@@ -309,11 +309,11 @@ _This is due to a mismatch in ground levels between the PSU and the mainboard_
 
 The issue can be solved by sourcing ground from a different place, closer to the MCU point of reference.
 
-* Cut the fork terminal off the "Ground" wire  
+* Cut the fork terminal off the DC -v "Ground" wire   
  
 ![](Images/Guide/bbfix0.png)
 
-* Solder an AWG 22/24 cable and terminate that with a JST XH
+* Solder splice an AWG 22/24 cable extension and terminate that with a JST XH crimp and connector
 
 ![](Images/Guide/bbfix1b.png)
 
