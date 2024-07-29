@@ -1,12 +1,14 @@
 **Contents**
 - [Assembly](#assembly)
 - [LHS Breakbeat Board](#lhs-breakbeat-board)
+  - [Specifications](#specifications)
 - [Printer Cable Lengths](#printer-cable-lengths)
 - [Cable Routing](#cable-routing)
 - [Breakout Wiring Harness](#breakout-wiring-harness)
   - [Ebox Connection](#ebox-connection)
   - [Notes](#notes)
 - [Issues](#issues)
+
 
 
 <br>
