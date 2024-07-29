@@ -4,8 +4,10 @@
 - [Printer Cable Lengths](#printer-cable-lengths)
 - [Cable Routing](#cable-routing)
 - [Breakout Wiring Harness](#breakout-wiring-harness)
-  - [Ebox Connections](#ebox-connections)
+  - [Ebox Connection](#ebox-connection)
   - [Notes](#notes)
+- [Issues](#issues)
+
 
 <br>
 
@@ -165,15 +167,7 @@ You might have to carefully trim your cable heatsink if it's too long and inhibi
 
 ## Ebox Connection
 
-* The Ground cable should be connected to the V- of the 24VPSU, preferably stacked with the line that ties the V- of both PSUs 
 
-![](Images/Guide/b_gnd.png)
-
-<br>
-
-:exclamation: For the power delivery cables only use genuine Molex 45750-3111/3112 crimp terminals which are rated for 13A! 
-
-![](https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbeat%20-%20Wiring%20Harness.png)
 
 
 * **More information in regards to wiring the mainboard side can be found in the [[Ebox]] section.** 
@@ -186,3 +180,41 @@ You might have to carefully trim your cable heatsink if it's too long and inhibi
 * The FYSETC have flipped fan polarity on the main board. 
 
 Please check the [[FYSETC Kit]] section for notes of any required changed from the shipped version.
+
+
+<br>
+
+
+# Issues
+
+
+## Issue 1001:
+
+<hr>
+
+**Unreliable Hotend Thermistor Reading**
+
+_The PWM value of the hotend heater is seen to pulsate between 0-100% which has been traced back to the PT1000 thermistor ground supply._  
+_This is due to a mismatch in ground levels between the PSU and the mainboard_   
+
+**Fix:**
+
+The issue can be solved by sourcing ground from a different place, closer to the MCU point of reference.
+
+* Cut the fork terminal off the "Ground" wire  
+ 
+![](Images/Guide/bbfix0.png)
+
+* Solder an AWG 22/24 cable and terminate that with a JST XH
+
+![](Images/Guide/bbfix1.png)
+
+* Plug the JST connector as shown
+
+![](Images/Guide/bbfix2.png)
+
+
+Note: if you experience other issues in regards to maintaining the hotend heating power at very high fan values, then it's recommended to install the [AUX Fan Aero Diverter](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/UHF_AUX_Aero_Diverter). This is required due to the large footprint of the heater block exposed to cooling.  
+
+<br>
+<br>

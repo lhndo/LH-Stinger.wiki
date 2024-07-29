@@ -302,21 +302,25 @@ _The Y Spot cable also functions as a 5V power supply to the breakout board. On 
 
 **Unreliable Hotend Thermistor Reading**
 
-_The PWM value of the hotend heater is seen to pulsate between 0-100% which has been traced back to the PT1000 thermistor interacting with the onboard ground._  
-_A permanent fix is being looked at. Until them please try the workaround below_   
+_The PWM value of the hotend heater is seen to pulsate between 0-100% which has been traced back to the PT1000 thermistor ground supply._  
+_This is due to a mismatch in ground levels between the PSU and the mainboard_   
 
-![](Images/Guide/th_issue.png)
+**Fix:**
 
+The issue can be solved by sourcing ground from a different place, closer to the MCU point of reference.
 
-**Workaround A:**
-* Remove the AGND jumper and route an external wire that runs from that pin to the Spider thermistor Ground supply.
-  
-**Workaround B:**
-* Bypass the breakout board and connect hotend thermistor directly to the Spider board with a cable extension.
+* Cut the fork terminal off the "Ground" wire  
+ 
+![](Images/Guide/bbfix0.png)
 
-Use the PID values from the default [FYSETC configuration](https://github.com/lhndo/LH-Stinger/blob/main/KITS/FYSETC/Klipper_Config_FYSETC/printer.cfg) for testing.
+* Solder an AWG 22/24 cable and terminate that with a JST XH
 
-Observe the PWM value with the hotend at target temp and fans off. Set the fans to 30% and observe its behavior.
+![](Images/Guide/bbfix1b.png)
+
+* Plug the JST connector as shown
+
+![](Images/Guide/bbfix3.png)
+
 
 Note: if you experience other issues in regards to maintaining the hotend heating power at very high fan values, then it's recommended to install the [AUX Fan Aero Diverter](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/UHF_AUX_Aero_Diverter). This is required due to the large footprint of the heater block exposed to cooling.  
 
