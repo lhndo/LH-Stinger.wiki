@@ -307,20 +307,23 @@ _This is due to a mismatch in ground levels between the PSU and the mainboard_
 
 **Fix:**
 
-The issue can be solved by sourcing ground from a different place, closer to the MCU point of reference.
+This issue can be solved by sourcing ground from a different place, closer to the MCU point of reference.
 
-* Cut the fork terminal off the DC -v "Ground" wire   
+<br>
+
+1. Cut the fork terminal off the DC -v "Ground" wire   
  
 ![](Images/Guide/bbfix0.png)
 
-* Solder splice an AWG 22/24 cable extension and terminate that with a JST XH crimp and connector
+2. Solder splice an AWG 22/24 cable extension and terminate that with a JST XH crimp and connector
 
 ![](Images/Guide/bbfix1b.png)
 
-* Plug the JST connector as shown
+3. Plug the JST connector as shown
 
 ![](Images/Guide/bbfix3.png)
 
+<br>
 
 Note: if you experience other issues in regards to maintaining the hotend heating power at very high fan values, then it's recommended to install the [AUX Fan Aero Diverter](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/UHF_AUX_Aero_Diverter). This is required due to the large footprint of the heater block exposed to cooling.  
 
