@@ -16,8 +16,10 @@
 ## Safety
 
 >[!IMPORTANT]  
-> Please ensure you read the [**Safety**](Safety) section of this guide. 
-> Do not hot-plug connectors while the printer is turned on
+> * Please ensure you read the [**Safety**](Safety) section of this guide 
+> * Do not hot-plug connectors while the printer is turned on
+> * The board is passive so any miswiring or short will be reflected on the mainboard, and will most probably damage it
+> * Inspect your electronics periodically and don't leave the printer unattended
 
 <br>
 
