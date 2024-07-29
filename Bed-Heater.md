@@ -25,10 +25,21 @@ _This guide covers the steps required for soldering and installing the PI flex P
 > Please ensure you read the [**Safety**](Safety) section of this guide. 
 <br>
 
+
+
+**Disclaimer**
+
+>*This is a DIY (Do-It-Yourself) experimental project. This PCB is provided "as is" without any guarantees or warranty, and is not certified for any commercial or critical applications. Use it at your own risk. 
+The creator assumes no liability for damages or injuries resulting from its use, including but not limited to fire, electric shock, personal injury or property damage.*
+>*By using this PCB, you agree to the terms of this disclaimer.*
+
+<br>
+
+
 #### General Tips
 
 >[!WARNING]
-> This is a DIY (Do-It-Yourself) project. By participating, you acknowledge and assume the associated risks. Please adhere to the following safety guidelines:
+ Please adhere to the following safety guidelines:
 > 1. **Professional Guidance:** Pay close attention to the instructions and seek help from a qualified professional if needed.
 > 2. **Unattended Operation:** Do not leave the heater running unattended.
 > 3. **Component Safety:** Ensure no other components are close to rubbing or touching any parts of the PCB.

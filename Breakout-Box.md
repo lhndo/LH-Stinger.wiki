@@ -17,6 +17,15 @@
 > Please ensure you read the [**Safety**](Safety) section of this guide. 
 > Do not hot-plug connectors while the printer is turned on
 
+<br>
+
+**Disclaimer**
+
+>*This is a DIY (Do-It-Yourself) experimental project. This PCB is provided "as is" without any guarantees or warranty, and is not certified for any commercial or critical applications. Use it at your own risk. 
+The creator assumes no liability for damages or injuries resulting from its use, including but not limited to fire, electric shock, personal injury or property damage.*
+>*By using this PCB, you agree to the terms of this disclaimer.*
+
+<br>
 
 <br>
 
@@ -80,6 +89,20 @@ https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbea
 
 * The **F SENS** and **Tach** pins are shared and cannot be used at the same time.  That line also includes a protection diode mainly intended for the Tach reading
 * If CAN bus is used, then the FAN HE port is for the High and Low data lines, while the XT 30 connector supplies power
+
+<br>
+
+## Specifications
+
+Note: these guideline limits are on top of your mainboard specifications, along with the wires and connectors used for the wire harness.
+
+Circuit | Limit
+--|--
+Hotend Heater | 24V, 115W, 4.8 A 
+Bed Heater | 24V, 220W, 9.2 A
+Fans | 24V, 2 A 
+RGB/5V | 2A
+Steppers | 2.7 A
 
 <br>
 

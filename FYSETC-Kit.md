@@ -73,6 +73,19 @@ https://github.com/lhndo/LH-Stinger/tree/main/KITS/FYSETC/Klipper_Config_FYSETC
 
 # Wiring
 
+>[!IMPORTANT]  
+> Please ensure you read the [**Safety**](Safety) section of this guide. 
+
+<br>
+
+**Disclaimer**
+
+>*This is a DIY (Do-It-Yourself) experimental project. This information is provided "as is" without any guarantees or warranty, and is not certified for any commercial or critical applications. Use it at your own risk. 
+The creator assumes no liability for damages or injuries resulting from its use, including but not limited to fire, electric shock, personal injury or property damage.*
+>*By using this you agree to the terms of this disclaimer.*
+
+<br>
+
 
 **Stepper Mapping**:
 
