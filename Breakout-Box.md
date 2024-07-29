@@ -5,6 +5,7 @@
 - [Printer Cable Lengths](#printer-cable-lengths)
 - [Cable Routing](#cable-routing)
 - [Breakout Wiring Harness](#breakout-wiring-harness)
+  - [Wiring Harness Diagram](#wiring-harness-diagram)
   - [Ebox Connection](#ebox-connection)
   - [Notes](#notes)
 - [Issues](#issues)
@@ -189,6 +190,10 @@ You might have to carefully trim your cable heatsink if it's too long and inhibi
 * You can finish by tying the ends together with PCV or cloth tape. 
 
 ![](Images/Guide/h2.jpg)
+
+## Wiring Harness Diagram
+
+![](https://github.com/lhndo/LH-Stinger/blob/main/PCB/LHS%20Breakbeat/LHS%20Breakbeat%20-%20Wiring%20Harness.png?raw=true)
 
 <br>
 
