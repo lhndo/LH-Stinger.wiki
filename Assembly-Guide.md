@@ -1,5 +1,6 @@
 **Contents:**
 - [General Notes](#general-notes)
+    - [CAD Assemblies](#cad-assemblies)
     - [Printed Guide Parts](#printed-guide-parts)
     - [Before Assembly](#before-assembly)
 - [Frame](#frame)
@@ -45,7 +46,16 @@
 
 <br>
 
-The **CAD Assemblies** can be explored by following the links below:
+**Disclaimer**
+
+>*This is a DIY (Do-It-Yourself) experimental project. This information is provided "as is" without any guarantees or warranty, and is not certified for any commercial or critical applications. Use it at your own risk. 
+The creator assumes no liability for damages or injuries resulting from its use, including but not limited to fire, electric shock, personal injury or property damage.*
+>*By using this you agree to the terms of this disclaimer.*
+
+<br>
+
+
+### CAD Assemblies
 
 [**Printer** - Online CAD Viewer  ](http://tiny.cc/lhs-printer)  
 [**Toolhead** - Online CAD Viewer  ](http://tiny.cc/lhs-toolhead)  
