@@ -133,7 +133,7 @@ Bed | 70-80 cm
 #### Motors
 | Cable | Length |
 ---|---
-X Motor  | 38 cm
+X Motor  | 40 cm
 Y Rear Motor  | 26 cm
 Y1 Front Motor  | 52 cm
 Z Left Motor  | 6.5 cm
@@ -142,7 +142,7 @@ Z1 Right Motor  | 38 cm
 #### Endstops
 Cable | Length
 -|- 
-X Endstop  | 46 cm
+X Endstop  | 50 cm
 Y Endstop  | 27 cm
 Z Endstop  | 25 cm
 
