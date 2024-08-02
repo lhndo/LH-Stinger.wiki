@@ -222,6 +222,10 @@ Turns steppers, heaters and fans off.
 
 Restarts Klipper.
 
+#### SET_ACCEL_FACTOR
+
+Scale acceleration value by factor. Default 1.0
+
 
 <br>
 
