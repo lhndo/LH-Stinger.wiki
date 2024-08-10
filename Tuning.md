@@ -135,7 +135,7 @@ Bed:
 * Leave the fan speed at 0, MPC will control it during the calibration process
   
  Hotend:
-`MPC_CALIBRATE HEATER=extruder TARGET=230 FAN_BREAKPOINTS=7`
+`MPC_CALIBRATE HEATER=extruder TARGET=200 FAN_BREAKPOINTS=7`
 
 Bed:
 `MPC_CALIBRATE HEATER=heater_bed TARGET=90 FAN_BREAKPOINTS=7` 
