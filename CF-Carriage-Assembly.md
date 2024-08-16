@@ -7,13 +7,12 @@
 ## Cutting
 
 - Cut the extra pieces using a small handsaw, Dremel or Jigsaw.
-- Sand the places where the cuts were made.  
 
 ![](Images/Log/c_a.jpg)  
 
 <br>
 
-- Use a file and sandpaper to round the holes in which the belt loops around, to avoid the possibility of the belt being cut by the sharp edge.
+- Use a file to round the holes in which the belt loops around, to avoid the possibility of the belt being cut by the sharp edge.
   
 ![](Images/Guide/filec.png)  
 
@@ -32,11 +31,10 @@
 
 **Steps:**
 
-- Put the plates together and trace the outlines where the plates overlap using a visible pen.
-- Sand the overlapping areas that will make contact together.
-- Clean the surfaces very well using Isopropyl Alcohol.
+- Clean the mating surfaces very well using Isopropyl Alcohol.
 - Prepare a couple of screws, washers, clamps and Vaseline 
-- Add a thin layer of epoxy to one of the sanded areas. 
+- Place the carriages over each other an trace the overlapping area with a pen or marker (white)
+- Add a thin layer of epoxy to one of the areas. 
 - Position the pieces together precisely and clamp them.
 - Add Vaseline to the screws as an epoxy release agent, and secure the plates together, while double checking for alignment
 - Leave to cure according to the instructions.
@@ -45,7 +43,7 @@
 
 <br>
 
-Note: This picture was taked before epoxying the carriage. The final result was not this clean :) 
+Note: This picture was taken before epoxying the carriage. The final result was not this clean :) 
 
 ![](Images/Log/c_c.jpg) 
 
