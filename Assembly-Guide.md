@@ -1,12 +1,14 @@
 **Contents:**
 - [General Notes](#general-notes)
     - [CAD Assemblies](#cad-assemblies)
-    - [Printed Guide Parts](#printed-guide-parts)
+- [Good To Know](#good-to-know)
     - [Before Assembly](#before-assembly)
+    - [Kits](#kits)
+    - [Preloading Square T-Nuts](#preloading-square-t-nuts)
+    - [Printed Guide Parts](#printed-guide-parts)
 - [Frame](#frame)
     - [Assembly Order](#assembly-order)
     - [Drill and Tap Guide](#drill-and-tap-guide)
-    - [Preloading Square T-Nuts](#preloading-square-t-nuts)
     - [Frame Squareness](#frame-squareness)
     - [Frame Assembly](#frame-assembly)
     - [Linear Rails](#linear-rails)
@@ -71,24 +73,81 @@ The creator assumes no liability for damages or injuries resulting from its use,
 <br>
 
 
-### Printed Guide Parts
 
-The [**STL**](https://github.com/lhndo/LH-Stinger/tree/main/STL) folder (and **Other Parts.3mf**) contains an additional set of parts designed to aid you during the assembly process. 
-It is recommended to print these parts and refer to the CAD Printer assembly for instructions on their usage.
 
-<br>
 
-![frame drill guide](Images/Guide/extras.png)
+# Good To Know
 
-<br>
 
 ### Before Assembly
 
-The processes below should be done beforehand to have the components ready at assembly time:
+* This is an advanced build, so please take your time to prepare beforehand, and to get familiar with this guide and the CAD models.
+* The process of building this printer  requires a different mindset than other popular models, and you will be required to have the [**Online CAD Viewer**](#cad-assemblies) opened to reference the exact hardware components needed during the assembly process. 
+  *  It is highly recommended to view the tutorials from the **[[Cad Viewer Primer]]** page to learn how to use this resource most efficiently.
+*  Please follow the step by step instructions where available. The order of assembly is crucial for some sub-assemblies, and failing to follow it will result in a lot of frustration.
+  
 
-* Cleaning and lubing the Linear Rails
-* [[CF-Carriage-Assembly]] 
-* [[Bed Heater]] 
+<br>
+
+* The processes below should be done beforehand to have the components ready at assembly time:
+
+  * Cleaning and lubing the Linear Rails
+  * [[CF-Carriage-Assembly]] 
+  * [[Bed Heater]] 
+<br>
+
+
+
+
+
+### Kits
+
+Must read information regarding kits will be tracked and updated on this wiki.
+
+FYSETC: https://github.com/lhndo/LH-Stinger/wiki/FYSETC-Kit
+
+
+<br>
+
+### Preloading Square T-Nuts 
+
+<br>
+
+
+* Please come back to this section whenever you ***permanently close both ends*** of an extrusion member 
+* You are not required to preload ***all*** the square nuts illustrated below before starting the assembly process
+* It often easier to attach the brackets and hardware to one of the extrusion member and then sliding it into the corresponding part (as illustrated in the [**Frame Assembly**](#frame-assembly) section below)
+* Remember to insert the Z linear rails as [instructed](#linear-rails) before closing the frame
+  
+
+
+<br>
+
+![Nut Preloading](Images/Guide/nut_preload.jpg)
+
+
+
+
+<br>
+
+
+### Printed Guide Parts
+
+The [**Other Parts.3mf**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Other%20Parts.3mf) file contains an additional set of parts designed to aid you during the assembly process. 
+It is recommended to print these parts and refer to the CAD Printer assembly for instructions on their usage.  
+They are also provided as individual [**STLs**](https://github.com/lhndo/LH-Stinger/tree/main/STL) if needed. 
+
+<br>
+
+
+![frame drill guide](Images/Guide/extras.png)
+
+
+<br>
+
+- Clips for holding T-nuts into position can be found among these parts, and can be positioned by inserting a hex key into the circular hole. 
+
+![nut clamp](Images/Guide/nut_clamp.jpg)
 
 <br>
 
@@ -127,7 +186,7 @@ The processes below should be done beforehand to have the components ready at as
 * If your extrusions did not come pre-tapped, then the following areas will have to be tapped to accommodate M8 screws.
 * The highlighted brackets are not made for M8 screws, so the holes marked in blue will have to be enlarged with a drill.    
 
-:exclamation: If you bought a kit with extrusions pre-tapped, make sure to check the orientation of the extrusions before assembling, and how they match with the rest of the parts. The tapping might have been done selectively and requires attention when matching them. 
+:exclamation: **If you bought a kit with extrusions pre-tapped, make sure to check the orientation of the extrusions before assembling, and how they match with the rest of the parts. The tapping might have been done selectively and requires attention when matching them.**  
 
 <br>
 
@@ -137,47 +196,20 @@ The processes below should be done beforehand to have the components ready at as
 
 
 
-### Preloading Square T-Nuts 
-
-<br>
-
-
-* Preload the following Square T-Nuts before closing the extrusion members.  
-
-**T-Nut Preload List:**
-
-| Type | Item  |  Quantity |
-|---|---|---|
-| T-Nut Square | 3030 M6 | 24
-| T-Nut Square | 3030 M5 | 4
-| T-Nut Square | 3030 M3 | 4
-
-<br>
-
-![Nut Preloading](Images/Guide/nut_preload.jpg)
-
-<br>
-
-- Use the printed inserts to hold the square T-nuts into position. You can move the inserts using a hex key inserted into the circular hole.  
-
-![nut clamp](Images/Guide/nut_clamp.jpg)
-![nut clamp](Images/Guide/nut_clamp2.jpg)
-
-<br>
 
 ### Frame Squareness
 
-*The printer was design to be assembled using Die-Cast metal brackets. This will add extra rigidity to the assembly, and ensure that you don't have to rely on the precision of  extrusion cuts. 
-Even so, the quality of the brackets is important, and  checking for their squareness before assembly is recommended. Don't be afraid to shim parts where needed to achieve a square fit!*   
+The printer was design to be assembled using Die-Cast metal brackets. This will add extra rigidity to the assembly, and ensure that you don't have to rely on the precision of  extrusion cuts. Even so, the quality of the brackets is important, and  checking for their squareness before assembly is recommended. Don't be afraid to shim parts where needed to achieve a square fit!   
 
 * Since the main frame is composed by only four extrusions, it is worth spending some extra time during assembly to ensure it is as square as possible.
 * The nature of the high preload rails require precise alignment and care. You will be able to notice small deviations during the carriage movements, and provide feedback if something is not right, or if it binds.
 * This is a by-product of the design decisions, and will ensure the printer is assembled as well as possible.
 
-*The most valuable tool during this process is an **Machinist Square**.*
+<br>
 
 ![assemblies](Images/Guide/esquare.png)
 
+The most valuable tool during this process is an **Machinist Square**.   
 You can find a link to the one I use in the bottom **Tools** section of the [**BOM**](https://docs.google.com/spreadsheets/d/1s8ulLfThmbuy1G_40MvkXXL2oVx9PZhvpAY9hMxqYbg/edit#gid=820214732)
 
 <br>
