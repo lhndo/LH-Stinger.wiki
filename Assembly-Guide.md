@@ -81,8 +81,7 @@ The creator assumes no liability for damages or injuries resulting from its use,
 
 ### Before Assembly
 
-* This is an advanced build, so please take your time to prepare beforehand, and to get familiar with this guide and the CAD models.
-* The process of building this printer  requires a different mindset than other popular models, and you will be required to have the [**Online CAD Viewer**](#cad-assemblies) opened to reference the exact hardware components needed during the assembly process. 
+* This is an advanced build, so please take your time to prepare beforehand, and to get familiar with this guide and the CAD models. The process of building this printer  requires a different mindset than other popular models, and you will be required to have the [**Online CAD Viewer**](#cad-assemblies) opened to reference the exact hardware components needed during the assembly process. 
   *  It is highly recommended to view the tutorials from the **[[Cad Viewer Primer]]** page to learn how to use this resource most efficiently.
 *  Please follow the step by step instructions where available. The order of assembly is crucial for some sub-assemblies, and failing to follow it will result in a lot of frustration.
   
