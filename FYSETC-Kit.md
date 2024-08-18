@@ -201,7 +201,7 @@ _Wiring Diagram:_
 
 **"Sensor" Wiring Harness:**  
 * De-pin the 2 Pin JST XH connectors with the following labels and flip the wires to match the orientation in the image below:  
- **Fan H**  ,  **Fan P**  
+ **Fan H**  ,  **Fan P**  (Not Aux)
 
 ![image](https://github.com/lhndo/LH-Stinger/assets/42773937/b4f359d0-967a-408b-a955-0721f141788a)
 
