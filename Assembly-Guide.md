@@ -83,7 +83,7 @@ The creator assumes no liability for damages or injuries resulting from its use,
 
 * This is an advanced build, so please take your time to prepare beforehand, and to get familiar with this guide and the CAD models. The process of building this printer  requires a different mindset than other popular models, and you will be required to have the [**Online CAD Viewer**](#cad-assemblies) opened to reference the exact hardware components needed during the assembly process. 
   *  It is highly recommended to view the tutorials from the **[[Cad Viewer Primer]]** page to learn how to use this resource most efficiently.
-*  Please follow the step by step instructions where available. The order of assembly is crucial for some sub-assemblies, and failing to follow it will result in a lot of frustration.
+*  Please follow the step by step instructions where available. The order of assembly is crucial for some sub-assemblies, and failing to follow it will result in a lot of frustration and backtracking.
   
 
 <br>
@@ -116,7 +116,7 @@ FYSETC: https://github.com/lhndo/LH-Stinger/wiki/FYSETC-Kit
 * Please come back to this section whenever you ***permanently close both ends*** of an extrusion member 
 * You are not required to preload ***all*** the square nuts illustrated below before starting the assembly process
 * It often easier to attach the brackets and hardware to one of the extrusion member and then sliding it into the corresponding part (as illustrated in the [**Frame Assembly**](#frame-assembly) section below)
-* Remember to insert the Z linear rails as [instructed](#linear-rails) before closing the frame
+* Remember to insert the Z linear rails as [**instructed**](#linear-rails) before closing the frame
   
 
 
