@@ -21,6 +21,16 @@
 
 ## Epoxy
 
+The most commonly available high temp epoxies are:
+- **Loctite Power Epoxy Universal (150C)**  
+- **J-B Weld High Heat (550F)**
+
+Links can be found on the [BOM page](https://docs.google.com/spreadsheets/d/1s8ulLfThmbuy1G_40MvkXXL2oVx9PZhvpAY9hMxqYbg/edit?gid=820214732#gid=820214732)
+
+![](/Images/Guide/epoxy.png)
+
+<br>
+
 >[!CAUTION]
 > Make sure the carriage plates are oriented the right way before gluing them together
 >
@@ -28,6 +38,7 @@
 
 
 <br>
+
 
 **Steps:**
 
