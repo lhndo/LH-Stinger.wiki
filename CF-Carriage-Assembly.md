@@ -27,7 +27,7 @@ The most commonly available high temp epoxies are:
 
 Links can be found on the [BOM page](https://docs.google.com/spreadsheets/d/1s8ulLfThmbuy1G_40MvkXXL2oVx9PZhvpAY9hMxqYbg/edit?gid=820214732#gid=820214732)
 
-![](/Images/Guide/epoxy.png)
+![](Images/Guide/epoxy.png)
 
 <br>
 
