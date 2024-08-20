@@ -144,7 +144,9 @@ They are also provided as individual [**STLs**](https://github.com/lhndo/LH-Stin
 
 <br>
 
-- Clips for holding T-nuts into position can be found among these parts, and can be positioned by inserting a hex key into the circular hole. 
+
+>[!TIP]
+> Clips for holding T-nuts into position can be found among these parts, and can be positioned by inserting a hex key into the circular hole. 
 
 ![nut clamp](Images/Guide/nut_clamp.jpg)
 
@@ -643,7 +645,7 @@ Screw Socket Head | M5 35mm | 1
 >The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to the Y stepper mounts.
   
 
-*It is recommended to use larger washers than the ones in the image below.*  
+*It is recommended to use larger "fender" type washers than the ones in the image below.*  
 
 ![](Images/Guide/feet.JPEG)  
 
