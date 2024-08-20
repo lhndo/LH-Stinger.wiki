@@ -770,10 +770,16 @@ Screw Countersunk | M6 14mm | 2
    - ![](Images/Guide/ymount.png)
 
 <br>
+
+3. Ensure the Y-axis is exactly perpendicular (90 degrees) to the rest of the frame.    This alignment directly affects the X/Y skew of the printed parts.
+
+<br>
+
   
 ![](Images/Log/c_l.jpg)
 
 <br>
+
 
 
 
