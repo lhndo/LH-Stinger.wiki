@@ -185,7 +185,9 @@ They are also provided as individual [**STLs**](https://github.com/lhndo/LH-Stin
 * If your extrusions did not come pre-tapped, then the following areas will have to be tapped to accommodate M8 screws.
 * The highlighted brackets are not made for M8 screws, so the holes marked in blue will have to be enlarged with a drill.    
 
-:exclamation: **If you bought a kit with extrusions pre-tapped, make sure to check the orientation of the extrusions before assembling, and how they match with the rest of the parts. The tapping might have been done selectively and requires attention when matching them.**  
+:exclamation: **If you bought a kit with extrusions and brackets pre-tapped and drill, make sure to check the orientation of the extrusions before assembly. The tapping might have been done selectively and requires attention when matching them. Same with bracket selection.** 
+
+
 
 <br>
 
@@ -216,15 +218,6 @@ You can find a link to the one I use in the bottom **Tools** section of the [**B
 ### Frame Assembly
 
 
- :exclamation: Note:
-
- * It is recommended to use **Threadlocker** for the screws part of the **Frame** assembly.   
-     Note: **Loctite** cannot touch printed parts, or they will degrade. Use it only for pulleys and large metal to metal assemblies.
-   
-  * Double check the squareness between each member during and after the assembly of each component.  
-   Tightening the screws can pull things out of alignment.
-
-<br>
 
 **Side Bottom Bracket Assembly** (x2)
 
@@ -241,15 +234,7 @@ Screw Button Head | M8 16mm | 3
 Screw Countersunk | M6 14mm | 1
 Screw Socket Head | M6 12mm | 2
 
-*Preloaded T-Nuts are included in the tables above*
 
-<br>
-
-> [!TIP]
-> If the frame members are not closed on both sides, it is then easier to pre-load the sub-assemblies that use T-nuts by loosely attaching the screws and sliding them in.
-
-
-![Nut Preloading](Images/Guide/preload.png)
 
 
 <br>
@@ -267,22 +252,50 @@ Screw Socket Head | M6 12mm | 2
 
 *Preloaded T-Nuts are included in the tables above*
 
-![Nut Preloading](Images/Guide/ztop.png)
 
 
 <br>
 
 #### Assembly Steps
 
+<br>
+
+
+> [!NOTE]
+ > It is recommended to use **Threadlocker** for the screws part of the **Frame** assembly.   
+     Note: **Loctite** cannot touch printed parts, or they will degrade. Use it only for pulleys and large metal to metal assemblies.
+     >
+  > Double check the squareness between each member during and after the assembly of each component.  
+   Tightening the screws can pull things out of alignment.
+
+<br>
+
 1. Start with the main bottom **3090 - 400mm** extrusion and attach the left  **3060 - 400mm** Z extrusion.  
     Check if the tapped holes at the ends match the required orientation.
 
+<br>
+
+- > [!TIP]  
+  >If the frame members are not closed on both sides, it is then easier to pre-load the sub-assemblies that use T-nuts by loosely attaching the screws and sliding them in.
+
+
+![Nut Preloading](Images/Guide/preload.png)
+
+<br>  
+
 2. After these are square and fully tightened, preload the [required Square T-Nuts](#preloading-square-t-nuts) and attach the second Z extrusion.
+
+<br>  
    
 3. Proceed with the rest of the preloaded Square T-Nuts and [insert the MGN 12H 250mm Z linear rails](#linear-rails).
 
+<br>  
+
 4. Insert the top **3030 400mm** extrusion with its set of preloaded Square T-Nuts  
-   :exclamation: **The top needs to be tightened in such a way that it keeps the previous squareness in place, and doesn't add any forces that would shift things out of alignment. Don't use the top extrusion to bring things into alignment.**
+   - The top needs to be tightened in such a way that it keeps the previous squareness in place, and doesn't add any forces that would shift things out of alignment 
+   - Do not use the top extrusion to bring things into alignment
+
+![Nut Preloading](Images/Guide/ztop.png)
 
 
 <br>
@@ -327,18 +340,30 @@ Screw Socket Head | M6 12mm | 2
 
  <br>
 
-* :warning:  _**The Linear Rails have to be inserted prior to closing access to the extrusions t-slot!**_
-  * **Z Axis** - Insert the rails before enclosing the frame with the top extrusion.
-  * **Y Axis** - Insert the rails before adding the motor mounts at the end of the extrusion. 
+ #### Assembly Steps
 
-* Use the printed guides for alignment and spacing to position the rails  
- :exclamation: Try mirroring the exact steps, movements, and guide placement on both sides to ensure a precise alignment between the matching rails.  
 
-* Tighten the screws to a consistent torque starting with the middle ones and progressing towards the edges  
+>[!NOTE]
+  >_**The Linear Rails have to be inserted prior to closing access to the extrusions t-slot!**_
+  >* **Z Axis** - Insert the rails before enclosing the frame with the top extrusion.
+  >* **Y Axis** - Insert the rails before adding the motor mounts at the end of the extrusion. 
+ 
+
 
 <br>
 
-Attach the square t-nuts loosely to the rail then slide the rail into the extrusion t-slot.   
+
+1. Attach the square t-nuts loosely to the rail then slide the rail into the extrusion t-slot.  
+
+<br>
+
+2. Use the printed guides for alignment and spacing to position the rails  
+ Mirror the exact steps, movements, and guide orientation on both sides to ensure a precise alignment between the matching rails.   
+
+<br>
+
+3. Tighten the screws to a consistent torque starting with the middle ones and progressing towards the edges  
+
 
 ![](Images/Guide/linearr.png)
 
@@ -352,8 +377,17 @@ Attach the square t-nuts loosely to the rail then slide the rail into the extrus
 
 # Z
 
+<br>
+
 ### Z Mount Assembly
 
+<br>
+
+* Z Bearing Stack Assembly Diagram
+
+![](Images/Guide/z_bearing_stack.png)
+
+<br>
 
 <br>
 
@@ -378,17 +412,20 @@ Screw Socket Head | M3 30mm | 6
 
 <br>
 
-:exclamation: **Notes:**
-* The bearing clamps have markings on them to help with part matching and alignment
-  * Left: A, B, C 
-  * Right: **.** A **.** B 
-* The screws securing the motors are attached with a stack of two washers each onto the mount. This is the prevent creep when tensioning into the plastic part.  
+>[!NOTE]
+>* The bearing clamps have markings on them to help with part matching and alignment
+>  * Left: A, B, C 
+>  * Right: **.** A **.** B 
+
+<br>
+
+The screws securing the motors are attached with a stack of two washers each onto the mount. This is the prevent creep when tensioning into the plastic part.  
 
 ![](Images/Guide/z_mount_mark.png)
 
 <br>
 
-Left Z Drive  Assembly Video:
+**Left Z Drive  Assembly Video**
 
 
 https://github.com/lhndo/LH-Stinger/assets/42773937/cd8c8757-e493-400e-925e-27edbceb6973
@@ -431,7 +468,7 @@ Screw Socket Head | M3 30mm | 4
 
 <br>
 
-Right Z Drive  Assembly Video:
+**Right Z Drive  Assembly Video**
 
 
 https://github.com/lhndo/LH-Stinger/assets/42773937/ef5ee9e3-1d61-4a76-b94c-a92c4b152e9b
@@ -440,11 +477,7 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/ef5ee9e3-1d61-4a76-b94c-a92c
 
 <br>
 
-* Z Bearing Stack Assembly Diagram
 
-![](Images/Guide/z_bearing_stack.png)
-
-<br>
 
 ### Z Tensioners
 
@@ -465,13 +498,13 @@ Screw Socket Head | M3 14mm | 1
 
 <br>
 
-:exclamation: **The printed parts have markings on them to help with alignment and installation.**
+>[!NOTE] The printed parts have markings to help alignment and installation.
 
 ![](Images/Guide/z_tension_mark.png)
 
 <br>
 
-Assembly Cross Section and Hardware:
+**Assembly Cross Section**
 
 ![](Images/Guide/z_tensioner_cross.jpg)
 ![](Images/Guide/z_cross.png)
@@ -523,6 +556,17 @@ Screw Socket Head | M3 45mm | 1
 
 <br>
 
+
+
+
+**Y Motor Mount Assembly Video**
+
+*Note: mounts have been updated to use built-in spacers and don't require shims anymore.*
+
+https://github.com/lhndo/LH-Stinger/assets/42773937/de9015c6-8e80-4405-b488-a564659e9774
+
+<br>
+
 > [!TIP] 
 > For ease of installation, you can pre-insert the small screw that attaches the stepper and secure it temporarily with a hex nut. This is later tightened into the stepper motor though the side access hole.  
 
@@ -530,29 +574,35 @@ Screw Socket Head | M3 45mm | 1
 
 <br>
 
+<br>
+
 **Motor Pulley Setup**  
 
-- Insert the bearing into the mount  
-- Attach the pulley to the shaft and _**leave a very small gap not to rub with the stepper motor's face**_  
-- Make a mark with a Sharpie at the end of the motor shaft to indicate the flat D slot location
-- Insert the stepper with the pulley attached into the mount and bearing
-- ❗ The front motor needs to have the pulley attached with the grub screws secured on the round/smooth side of the shaft. This is required to sync the AWD Y steppers.
+1. Insert the bearing into the mount  
+2. Attach the pulley to the shaft and _**leave a very small gap not to rub with the stepper motor's face**_  
+
+     - ![](Images/Guide/y_shaft.png)
 
 
-> [!TIP]   
-> You can print (or make) a 0.2mm thin washer that mates with the inner ring of the outer bearing to help with this.  
-> If you de-flange the pulley  as described in the [**Y Pulley Mod**](Y-Pulley-Mod), the the end of the pulley can touch the bearing.
->
 
-❗ Leave gaps so that the pulley won't rub against the outer surfaces.  
+3. Make a mark with a Sharpie at the end of the motor shaft to indicate the flat D slot location
 
-![](Images/Guide/y_shaft.png)
+<br>
+
+4. Insert the stepper with the pulley attached into the mount and bearing
+     - The front motor needs to have the pulley attached with the grub screws secured on the round/smooth side of the shaft. This is required to sync the AWD Y steppers.
+
+
 
 
 <br>
 
+
 > [!TIP]  
->  If the bearing is too loose into the mount, you can attach a piece of tape to decrease the tolerance.  
+>  * You can print (or make) a 0.2mm thin washer that mates with the inner ring of the outer bearing to help with this.  
+> If you de-flange the pulley  as described in the [**Y Pulley Mod**](Y-Pulley-Mod), the the end of the pulley can touch the bearing.
+>
+>  * If the bearing is too loose into the mount, you can attach a piece of tape to decrease the tolerance.  
 > The same can be done on the stepper motor inner face plate to change the alignment if necessary. 
 
 <br>
@@ -561,13 +611,6 @@ Screw Socket Head | M3 45mm | 1
 
 <br>
 
-**Y Motor Mount Assembly Video:**
-
-*Note: mounts have been updated to use built-in spacers and don't require shims anymore.*
-
-https://github.com/lhndo/LH-Stinger/assets/42773937/de9015c6-8e80-4405-b488-a564659e9774
-
-<br>
 
 An optional pulley mod is available here: **[[Y-Pulley-Mod]]**
 
@@ -590,8 +633,14 @@ Screw Socket Head | M5 35mm | 1
 
 <br>
 
-*Note: The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to the Y stepper mounts.*  
-*It is recommended to use larger washers than the image below.*  
+
+>[!NOTE]
+>The feet are attached after installing the Y Motor Mounts
+>
+>The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to the Y stepper mounts.
+  
+
+*It is recommended to use larger washers than the ones in the image below.*  
 
 ![](Images/Guide/feet.JPEG)  
 
@@ -624,28 +673,42 @@ Screw Button Head | M3 12mm | 4
 Screw Button Head | M3 30mm | 2
 Screw Button Head | M3 35mm | 1
 
-<br>
 
-- Sand flat the mating side the Y cart mounts. Be careful to keep things flat and not change the 90 degree angle between the cart and the bed carriage planes
-  
-![](Images/Guide/sady.png)
 
 <br>
 
 #### Y Carriage Mounting
 
-* Attach the mounts to the Linear Rail Carts
-* Place the carriage onto the cart mounts
-  * :exclamation: Make sure the tensioner side of the carriage faces the front motor mount. (The front is the side is opposite to the Y endstop, and has a 25mm spacing between the end of the rail and the end of the extrusion)
-* On each side, tighten the carriage to the mount by tensioning the screws progressively, while tightening the middle screw a bit more each time so that the carriage won't bow
-* Proceed with the adjustment section below if the motion is not smooth and the carriage binds
+1. Sand flat the mating side the Y cart mounts. Be careful to keep things flat and not change the 90 degree angle between the cart and the bed carriage planes
+  
+   - ![](Images/Guide/sady.png)
 
+<br>
+
+2. Attach the mounts to the Linear Rail Carts
+    - Push down while tightening to make sure they both have the same alignment against the top plane 
+
+<br>
+
+3. Place the carriage onto the cart mounts
+     * Make sure the tensioner side of the carriage faces the front motor mount. (The front is the side is opposite to the Y endstop, and has a 25mm spacing between the end of the rail and the end of the extrusion)
+
+<br>
+
+4. Tighten the CF carriage assembly to the mount by tensioning the screws progressively, while tightening the middle screw a bit more each time so that the carriage won't bow 
+    - Move the carriage back and forth on the rails throughout the process to make sure the carriage and the mounts align themselves 
+
+<br>
+
+5. Proceed with the adjustment section below if the motion is not smooth and the carriage binds
+
+<br>
 
 #### Adjustment
 
-* After fully tightening, loosen the right side screws of the carriage to the cart mount just enough so things can self adjust (not totally loose or free). Move the carriage back and forth gently a few times.
+* Loosen the three right side screws of the carriage to the cart mount just enough so things can self adjust (not totally loose or free). Move the carriage back and forth gently a few times.
 * Tighten the right side again, as recommended in the first step
-* Loosen the right side screws between the cart mount and the cart (linear bearing) just enough to self adjust. Move the carriage back and forth
+* Loosen the right side screws between the cart mount and the cart (linear rail bearing) just enough to self adjust. Move the carriage back and forth
 * Tighten the mount back to the cart
 * Repeat if needed
 
@@ -654,8 +717,9 @@ Screw Button Head | M3 35mm | 1
 
 If the binding is still very noticeable, then you can try the following procedure:
 
-* With the carriage and cart mounts tightened, loosen up all the right rail screws just enough so it can self adjust. Move the carriage front and back to align the rail to the opposite one. Tighten it back using the same amount of torque/turns for every screw and do not over tighten it.
-Move the cart and notice if there are individual binding spots. Adjust the torque of the screw in that location and see if the binding improves.
+* With the carriage and cart mounts tightened, loosen up all the right rail screws just enough so it can self adjust. Move the carriage front and back to align the linear rail to the opposite one. 
+* Tighten it back using the same amount of torque/turns for every screw and do not over tighten it.
+* Move the cart and notice if there are individual binding spots. Adjust the torque of the screw in that location and see if the binding improves.
 
 <br>
 
@@ -691,12 +755,14 @@ Screw Countersunk | M6 14mm | 2
 
 <br>
 
-1. The Y extrusion is positioned 185mm from the outer Z pillars.
-   Measure the distance or use the printed positioning guide part
+1. Measure the distance or use the printed positioning guide part (the Y extrusion is positioned 185mm from the outer Z pillars)
+  
+
 
 2. Leave a 1mm gap between the rear motor mount and the rear brackets to avoid any potential vibrations between parts. 
 
-![](Images/Guide/ymount.png)
+
+   - ![](Images/Guide/ymount.png)
 
 <br>
   
@@ -748,9 +814,9 @@ Screw Countersunk | M3 22mm | 1
 
 <br>
 
-:exclamation: Notes:  
-* It is not recommended to perform the bed tramming procedure until everything under the bed is tested, set, and stable (such as the belt tension)  
-* Do not installing a bed surface until finishing the bed tramming procedure. If you do so you will have to cut access screw access holes into it
+>[!TIP] 
+> * It is not recommended to perform the bed tramming procedure until everything under the bed is tested, set, and stable (such as the belt tension)  
+> * Do not installing a bed surface until finishing the bed tramming procedure. If you do so you will have to cut access screw access holes into it
 
 
 <br>
@@ -779,20 +845,33 @@ Tip: To help dampening stray resonances originating from the bed cable you can u
 
 <br>
 
-❗ Do not attach the toolhead belt tensioning module to the toolhead until after finishing assembling the X gantry. 
+>[!NOTE]
+> Do not attach the toolhead belt tensioning module to the toolhead until after finishing assembling the X gantry. 
 
-The following steps are done off the printer:
+<br>
 
-* Fold the belt and roughly measure or mark the length of the loop that would go inside the tensioner (the belt loop around the screw depicted in the image below). This will let you know when it's inserted all the way though.
-* Coat the belt loop with water (and soap) to make the insertion easier
-* Push it in using pliers if it doesn't go in easily
-* When you think you are done, you can insert a hex key into the hole and pull the belt to check if it's looped all the way into the cavity.
-* Insert the belt loop retaining screw that threads directly into the plastic 
-* Leave the other side of the belt free until instructed to do otherwise
+**The following steps are done off the printer**
+
+1. Fold the belt and roughly measure or mark the length of the loop that would go inside the tensioner (the belt loop around the screw depicted in the image below). This will let you know when it's inserted all the way though.
+
+
+2. Coat the belt loop with water (and soap) to make the insertion easier
+
+
+3. Push it in using pliers if it doesn't go in easily
+
+
+4. When you think you are done, you can insert a hex key into the hole and pull the belt to check if it's looped all the way into the cavity.
+
+
+5. Insert the belt loop retaining screw that threads directly into the plastic 
+
+
+6. Leave the other side of the belt free until instructed to do otherwise
 
 ![](Images/Guide/x_belt.png)
 
-> [!NOTE]
+> [!TIP]
 >  To make threading and setup process easier, it is recommended to carefully follow the mounting process described in the **X Gantry** section below. 
 
 <br>
@@ -819,22 +898,27 @@ Screw Socket Head | M3 22mm | 2
 
 <br>
 
-**Assembly:**
+<br>
 
-* Insert the the idler shaft, two precision shims/washers, and the toothed idler
-  * Tip: Insert a hex key from the opposite side though the access hole and hold the shims and washers onto it while pushing the shaft from the opposite side
-* Thread the X belt in behind the idler
-* Screw the mount to the cart
+**Assembly Steps**
 
-> [!TIP]
->  If the belt insertion is difficult, you can insert a hex key though the front small hole to push out the idler shaft while retaining the idler and shims. This will give you more space to route the belt though.
->  Keep the hex inserted and thread in the belt.
->  Insert the shaft back in while pushing out the hex key.
+<br>
+
+1. Insert the the idler shaft and the toothed idler
+
+
+2. Thread the X belt in behind the idler
+
+3. Screw the mount to the cart
+
+4. Attach the belt
+
 
 
 <br>
 
-*Note: The M5 screws and the t-nuts depicted in the image below should be attached only when instructed during the final **X gantry** assembly procedure.*  
+*The M5 screws and the t-nuts depicted in the image below should be attached only when instructed during the final **X gantry** assembly procedure.*  
+
 *Mounts have also been updated to use built-in spacers and don't require shims anymore.*
 
 ![](Images/Guide/x3.png)
@@ -852,7 +936,7 @@ Bearing | 625 2RS | 1
 Heat Insert | M3 Short 5x4 | 1
 T-Nut - Square | 2020 - M5 | 2
 Hex Nut | M3 | 1
-Shim | 7 x 5 x 0.5mm | 2
+Shim | 7 x 5 x 0.5mm | 1
 Shim | 10 x 5 x 1mm | 1
 Screw Socket Head | M3 14mm | 2
 Screw Socket Head | M3 12mm | 1
@@ -865,36 +949,39 @@ Screw Socket Head | M5 12mm | 1
 
 <br>
 
-**Assembly:**
+**Assembly Steps**
 
-:warning: **Do not attach the X stepper motor before securing the Z belt to the left mount.**
+<br>
+
+>[!NOTE]
+**Do not attach the X stepper motor before securing the Z belt to the left mount.**
 
 <br>
 
   1. Preload the four rail cart screws thought the round opening.
   2. Screw the mount to the cart by using the hex key access holes from the right side.
-  3. Insert the hex nut in the side opening for the Z belt clamp
+  3. Insert the hex nut into the side opening of the Z belt clamp
   4. Attach the Z belt and tighten the securing screw that goes into the hex nut. 
-     * ❗ This screw is only intended for extra safety. Tensioning it at a high torque will crack the part.
+     * This screw is only intended for extra safety. Tensioning it at a high torque will crack the part.
      * At this step of the process you might need to trim the Z belt precisely
   5. Insert the X belt loop into the mount
   6. Insert the stepper motor with the pulley while keeping the belt in the right place  
+     - The X motor pulley requires a 1.7mm offset from the stepper face, with the middle of the belt sitting at a 13mm offset  
+      - ![](Images/Guide/xpulley.png)
   7. Secure the screws of the stepper motor
   8. Temporarily insert the X extrusion into the mount and check for clearance between the pulley and the extrusion end
-  9. Attach the Double Shear insert while making sure it clears all the inner components and tighten it
+  9.  Attach the Double Shear insert while making sure it clears all the inner components and tighten it
  
   
   <br>
 
-_Note: the M5 screws and the t-nuts depicted in the image below should be attached only when instructed during the final **X gantry** assembly procedure._  
+_The M5 screws and the t-nuts depicted in the image below should be attached only when instructed during the final **X gantry** assembly procedure._  
 
 
 ![](Images/Guide/x1.png)
 ![](Images/Guide/x2.png)
 
-* The X motor pulley requires a 1.7mm offset from the stepper face, with the middle of the belt sitting at a 13mm offset  
 
-![](Images/Guide/xpulley.png)
 
 <br>
 
@@ -902,17 +989,20 @@ _Note: the M5 screws and the t-nuts depicted in the image below should be attach
 
 
 <br> 
-  
-- Make sure to leave a gap in the following places. This is so it permits movement during the Z tilt procedure.  
+
+>[!NOTE]
+ **The X Gantry requires a series of special steps to ensure a proper installation.**  
+**Please read them carefully.**  
+>  
+> Make sure to leave a gap in the following places so it permits movement during the Z tilt procedure.  
 
 ![](Images/Guide/xgap.png)  
 
 <br>
 
-:exclamation: **The X Gantry requires a series of special steps to ensure a proper installation.**  
-**Please read them carefully.**  
 
-**Assembly:**
+
+**Assembly Steps**
 
 1. Preload the extrusion with two 2020 M5 square nuts on each side.
 2. Slide in the toolhead cart onto the rail, but do not attach it to the belt module 
@@ -925,7 +1015,7 @@ _Note: the M5 screws and the t-nuts depicted in the image below should be attach
 7. Ensure that the screws sit on washers, and then tighten them in the following order: 1,4,2,3
    * ❗ The front 1,2 screws require a **medium-low torque**, while the rear ones, 3, 4, require a **low torque**. This is to ensure that the gantry can tilt freely without putting a lot of stress on the mounts
 8. Insert the loose side of the belt into the tensioner module and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw
-9. Now you can attach the toolhead to the belt module
+9. Attach the belt module to the toolhead with the two long screws
 
 <br>
 
@@ -941,7 +1031,11 @@ When you have the printer setup and running, please repeat the following procedu
 
 <br>
 
-❗ Please check the torque of the screws from time to time. It is possible that they will tighten themselves due to the gantry tilt motion.   
+
+>[!NOTE]
+Please check the torque of the screws from time to time. It is possible that they will tighten themselves due to the gantry tilt motion.   
+
+<br>
 
 :arrow_right: **For more information please consult the [[Toolhead]] guide.**
 
@@ -1008,12 +1102,12 @@ Screw Socket Head| M3 12mm | 1
 
 **Microswitch installation:** 
 
-- First test if the microswitch fits into the mount. There are backside holes built into the mounts to push the microswitch back out.
-- Insert two cables though the mount channels (I did it though the cable exit towards the microswitch socket)
-- Solder the outside pins of the microswitch to the cable
-- Insert the microswitch into the mount and attach the M2 screws (if the mount has holes and your microswitch holes are 2mm diameter)
-- Zip tie the cable to the mount
-- Leave 10cm of cable in the back and crimp a two pin female Molex micro-fit  
+1. Test if the microswitch fits into the mount. There are backside holes built into the mounts to push the microswitch back out.
+2. Insert two cables though the mount channels (I did it though the cable exit towards the microswitch socket)
+3. Solder the outside pins of the microswitch to the cable
+4. Insert the microswitch into the mount and attach the M2 screws (if the mount has holes and your microswitch holes are 2mm diameter)
+5. Zip tie the cable to the mount
+6. Leave 10cm of cable in the back and crimp a two pin female Molex micro-fit  
 
 <br>
 
