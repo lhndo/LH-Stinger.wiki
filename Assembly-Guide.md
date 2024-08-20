@@ -185,7 +185,8 @@ They are also provided as individual [**STLs**](https://github.com/lhndo/LH-Stin
 * If your extrusions did not come pre-tapped, then the following areas will have to be tapped to accommodate M8 screws.
 * The highlighted brackets are not made for M8 screws, so the holes marked in blue will have to be enlarged with a drill.    
 
-:exclamation: **If you bought a kit with extrusions and brackets pre-tapped and drill, make sure to check the orientation of the extrusions before assembly. The tapping might have been done selectively and requires attention when matching them. Same with bracket selection.** 
+>[!NOTE]
+ **If you bought a kit with extrusions and brackets pre-tapped and drilled, make sure to check their orientation before assembly. The tapping might have been done selectively and requires attention when matching them. Same with bracket selection.** 
 
 
 
@@ -263,10 +264,11 @@ Screw Socket Head | M6 12mm | 2
 
 > [!NOTE]
  > It is recommended to use **Threadlocker** for the screws part of the **Frame** assembly.   
-     Note: **Loctite** cannot touch printed parts, or they will degrade. Use it only for pulleys and large metal to metal assemblies.
-     >
-  > Double check the squareness between each member during and after the assembly of each component.  
-   Tightening the screws can pull things out of alignment.
+ >
+ >   **Loctite** cannot touch printed parts, or they will degrade. Use it only for pulleys and large metal to metal assemblies.  
+ >
+ > Double check the squareness between each member during and after the assembly of each component.  
+  Tightening the screws can pull things out of alignment.
 
 <br>
 
@@ -275,7 +277,7 @@ Screw Socket Head | M6 12mm | 2
 
 <br>
 
-- > [!TIP]  
+> [!TIP]  
   >If the frame members are not closed on both sides, it is then easier to pre-load the sub-assemblies that use T-nuts by loosely attaching the screws and sliding them in.
 
 
@@ -498,7 +500,8 @@ Screw Socket Head | M3 14mm | 1
 
 <br>
 
->[!NOTE] The printed parts have markings to help alignment and installation.
+>[!NOTE]
+> The printed parts have markings to help alignment and installation.
 
 ![](Images/Guide/z_tension_mark.png)
 
@@ -706,20 +709,20 @@ Screw Button Head | M3 35mm | 1
 
 #### Adjustment
 
-* Loosen the three right side screws of the carriage to the cart mount just enough so things can self adjust (not totally loose or free). Move the carriage back and forth gently a few times.
-* Tighten the right side again, as recommended in the first step
-* Loosen the right side screws between the cart mount and the cart (linear rail bearing) just enough to self adjust. Move the carriage back and forth
-* Tighten the mount back to the cart
-* Repeat if needed
+1. Loosen the three right side screws of the carriage to the cart mount just enough so things can self adjust (not totally loose or free). Move the carriage back and forth gently a few times.
+2. Tighten the right side again, as recommended in the first step
+3. Loosen the right side screws between the cart mount and the cart (linear rail bearing) just enough to self adjust. Move the carriage back and forth
+4. Tighten the mount back to the cart
+5. Repeat if needed
 
 <br>
 
 
 If the binding is still very noticeable, then you can try the following procedure:
 
-* With the carriage and cart mounts tightened, loosen up all the right rail screws just enough so it can self adjust. Move the carriage front and back to align the linear rail to the opposite one. 
-* Tighten it back using the same amount of torque/turns for every screw and do not over tighten it.
-* Move the cart and notice if there are individual binding spots. Adjust the torque of the screw in that location and see if the binding improves.
+1. With the carriage and cart mounts tightened, loosen up all the right rail screws just enough so it can self adjust. Move the carriage front and back to align the linear rail to the opposite one. 
+2. Tighten it back using the same amount of torque/turns for every screw and do not over tighten it.
+3. Move the cart and notice if there are individual binding spots. Adjust the torque of the screw in that location and see if the binding improves.
 
 <br>
 
@@ -1025,9 +1028,9 @@ _The M5 screws and the t-nuts depicted in the image below should be attached onl
 
 When you have the printer setup and running, please repeat the following procedure:
 
-* Run a Home and Z tilt procedure in Klipper (**QD HOME TILT** macro)
-* After the Z tilt has been set and the gantry is aligned to the bed, keep the steppers engaged.
-* Loosen the screws securing the X gantry and redo the extrusion setting by following the installation and tightening steps described above.
+1. Run a Home and Z tilt procedure in Klipper (**QD HOME TILT** macro)
+2. After the Z tilt has been set and the gantry is aligned to the bed, keep the steppers engaged.
+3. Loosen the screws securing the X gantry and redo the extrusion setting by following the installation and tightening steps described above.
 
 <br>
 
