@@ -696,7 +696,7 @@ Screw Button Head | M3 35mm | 1
 <br>
 
 3. Place the carriage onto the cart mounts
-     * Make sure the tensioner side of the carriage faces the front motor mount. (The front is the side is opposite to the Y endstop, and has a 25mm spacing between the end of the rail and the end of the extrusion)
+     * Make sure the tensioner side of the carriage faces the front motor mount. (The front is the side opposite to the Y endstop, and has a 25mm spacing between the end of the rail and the end of the extrusion)
 
 <br>
 
