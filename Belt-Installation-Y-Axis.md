@@ -115,6 +115,10 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/a9d31df6-dd9f-4abd-b3e7-d25a
 > * Due to the heat proximity of the assembly, it is highly recommended to replace the printed top tensioner plate with a ~1.5mm drilled PCB (FR4) plate, or aluminum. Make sure the screws have enough clearance from the heater, not to damage it and cause a short.
 >
 > ![](Images/Guide/bed_tens_plate.jpg)
+>
+>A custom FR4 PCB Plate design can be found in [User_Mods: Y Tensioner PCB Retailer Plate](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Printer/Y%20Tensioner%20PCB%20Retainer%20Plate%20-%20%40LH) 
+>
+>![](https://raw.githubusercontent.com/lhndo/LH-Stinger/main/User_Mods/Printer/Y%20Tensioner%20PCB%20Retainer%20Plate%20-%20%40LH/Assets/1.png)
 
 <br>
 
