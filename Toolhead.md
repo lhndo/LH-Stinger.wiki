@@ -123,13 +123,18 @@ Screw Socket Head | M3 40mm | 1
 
 <br>
 
-* Get familiar with the orientation of the switch and the screws by checking the taper of the side slots
-* Measure the magnets and the inner diameter of the magnet sockets
-* Use a 6mm drill bit to clear up the holes, or reprint the part using shrink compensation if needed
-* Make sure the polarity of the magnets match between the toolhead dock and the probe. 
-  * The polarity between the right and left side doesn't matter much, but it's usually recommended to have them opposite. 
-  * If you do so, then make absolutely sure the Probe is oriented in the correct way, with the screw facing right, and the microswitch bottom closer to the front of the printer.
-* Use a multimeter to check the switch and the continuity of the magnets
+##### Installation Steps
+
+1. Get familiar with the orientation of the switch and the screws by checking the taper of the side slots
+2. Measure the magnets (6x3mm) and the inner diameter of the magnet sockets
+3. Use a 6mm drill bit to clear up the holes, or reprint the part using shrink compensation if needed
+4. Cut the middle pin of the microswitch and insert it into the printed body
+5. push the microswitch pins into the adjacent wall so there's enough room for the magnet
+6. Make sure the polarity of the magnets match between the toolhead dock and the probe 
+     * The polarity between the right and left side doesn't as matter much, but it is usually recommended to have them opposite
+     * If you do so, then make absolutely sure the probe is oriented in the correct way, with the screws facing right, and the microswitch button closer to the front of the printer, and it matches the ones installed inside the dock. 
+7. Insert the magnets fully and make sure they are absolutely level. 
+8. Use a multimeter to check the switch and the continuity of the magnets when done
     
 <br>
 
@@ -151,19 +156,19 @@ Screw Socket Head | M3 40mm | 1
 
 <br>
 
-##### Installation
+##### Installation Steps
 
 - Clean up any excess plastic from the holes and check the diameter before inserting the magnets. A 6mm drill bit can be helpful in this case. 
 - Getting the magnets stuck in the wrong place during insertion is not easiest thing to deal with. 
-  - In case this happens and you can absolutely not position them, try heating up the magnet with a soldering iron and then push it in place.
+  - In case this happens and you can absolutely not remove or insert them fully, try heating up the magnet with a soldering iron and then push it in place white supporting the printed part.
 
 
 
-1. Prepare a longer section of wire and twist the strands together 
+1. Strip a slightly longer section of wire and twist the strands together 
 2. Insert the cable in the dock and out of the magnet holes
 3. Push the magnets in the holes of the dock while keeping the cable on the side.
-   * Make sure the the polarity of the magnets between sides matches the probe if you assembled that one first. If not, then it is usually recommended to have them opposite, but it doesn't matter much.
-   * The magnets should be level and protrude less than 1mm from the dock.
+   * Make sure the the polarity of the magnets matches the probe if you assembled that one first. If not, then it is usually recommended to have them opposite between each side, but it doesn't matter much.
+   * The magnets should be absolutely level and protrude less than 1mm from the dock.
 4. Trim the excess cable
 
 >[!TIP]
