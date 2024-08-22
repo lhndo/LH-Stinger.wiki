@@ -167,7 +167,7 @@ _Wiring Diagram:_
 
 **Parts**
 * Corrected 6x3m Magnets amount from 12 to 16pcs
-* Pneumatic Fitting G1/8" (10mm)
+* Pneumatic Fitting G1/8" (10mm) 2pcs
 
 **Screw Tracker**
 
