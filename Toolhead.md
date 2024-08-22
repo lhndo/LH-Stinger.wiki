@@ -126,7 +126,7 @@ Screw Socket Head | M3 40mm | 1
 * Get familiar with the orientation of the switch and the screws by checking the taper of the side slots
 * Measure the magnets and the inner diameter of the magnet sockets
 * Use a 6mm drill bit to clear up the holes, or reprint the part using shrink compensation if needed
-* Make sure the polarity of the magnets between the toolhead dock and the probe match. 
+* Make sure the polarity of the magnets match between the toolhead dock and the probe. 
   * The polarity between the right and left side doesn't matter much, but it's usually recommended to have them opposite. 
   * If you do so, then make absolutely sure the Probe is oriented in the correct way, with the screw facing right, and the microswitch bottom closer to the front of the printer.
 * Use a multimeter to check the switch and the continuity of the magnets
@@ -151,13 +151,13 @@ Screw Socket Head | M3 40mm | 1
 
 <br>
 
+##### Installation
+
 - Clean up any excess plastic from the holes and check the diameter before inserting the magnets. A 6mm drill bit can be helpful in this case. 
 - Getting the magnets stuck in the wrong place during insertion is not easiest thing to deal with. 
   - In case this happens and you can absolutely not position them, try heating up the magnet with a soldering iron and then push it in place.
 
 
-##### Installation
-- Use a 6mm drill bit to clear up the holes if needed
 
 1. Prepare a longer section of wire and twist the strands together 
 2. Insert the cable in the dock and out of the magnet holes
