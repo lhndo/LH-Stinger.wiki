@@ -100,7 +100,7 @@ Screw Socket Head | M3 40mm | 1
    This solution showed a considerable improvement in resonance testing.
 1. Add a threadlocker to the screws
 2. Tighten the screws into the block while keeping an eye to the side gap between the cart and the toolhead.   
-   The screws should be snug against the cart, but not so they would bend the printed part (too much : ) ).
+   The screws should be snug against the cart, but not so they would bend the printed part (too much : ) )
 
 ![](Images/Guide/xclamp.png)
 
@@ -179,7 +179,7 @@ Screw Socket Head | M3 40mm | 1
 <br>
 
 - When done. measure the continuity between the magnet and the cable at the other end
-- The Probe wire is inserted though the following holes and secured with a zip cable tie.
+- The Probe wire is inserted though the following holes and secured with a zip cable tie
   
 ![](Images/Guide/qdwire.png) 
 
@@ -193,7 +193,7 @@ Screw Socket Head | M3 40mm | 1
 **Toolhead**
 
 - ~12.30 mm for Orbiter 2.0 and Dragon HF
-- Flat cut on the hotend side, tapered bore on the extruder side.
+- Flat cut on the hotend side, tapered bore on the extruder side
   
 ![](Images/Guide/bowden.JPEG)
 
