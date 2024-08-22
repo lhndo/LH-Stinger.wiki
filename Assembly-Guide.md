@@ -90,6 +90,7 @@ The creator assumes no liability for damages or injuries resulting from its use,
 
 * The processes below should be done beforehand to have the components ready at assembly time:
 
+  * [Printed Parts](https://github.com/lhndo/LH-Stinger/tree/main/STL)
   * Cleaning and lubing the Linear Rails
   * [[CF-Carriage-Assembly]] 
   * [[Bed Heater]] 
