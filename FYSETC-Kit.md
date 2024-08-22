@@ -160,8 +160,7 @@ _Wiring Diagram:_
 
 # BOM Changes
 
-The following list keeps track of BOM changes or differences to the main project since the FYSETC V1 Kit release.
-These differences are being communicated back to FYSETC 
+The following list keeps track of BOM changes or differences to the main project since the FYSETC V1 Kit release. These differences are being communicated back to FYSETC.  
 The Kit includes extra fasteners but you might need to supplement with a few of your own.
 
 
