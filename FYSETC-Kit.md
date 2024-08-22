@@ -180,8 +180,8 @@ The Kit includes extra fasteners but you might need to supplement with a few of 
 **Breakout Box:**
 * 1x M3 12mm SHCS
 * 1x M3 30mm SHCS
-* 11x M3 10mm FHCS
-* 10x M3 4x5 Heat Insert
+* 10x M3 10mm FHCS
+* 9x M3 4x5 Heat Insert
 * 2x T-Nut - Drop In 3030 M3
  
 
