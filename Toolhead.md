@@ -52,7 +52,7 @@ Washer | M3 7x0.5mm | 2
 <br>
 
 - The heated insert in this location has to be done with the iron sideways at 90°
-  - The hole should self align the insert, but if there are issues with that, you can heat up the brass part and then insert a screw to fix the alignment.
+  - The hole should self align the insert, but if there are issues with that, you can heat up the brass part and then insert a screw though the backside to fix the alignment.
 
 ![](Images/Guide/thins.png)  
 
@@ -69,7 +69,7 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/e78657a8-f34e-4cee-94e4-286f
 **Tensioner Block Part List:**
 | Type | Item  |  Quantity |
 |---|---|---|
-|Heat Insert | M3 Long 4.6x5.7| 4
+|Heat Insert | M3 Long 4.6x5.7| 3
 |Heat Insert | M3 Short 5x4|2
 Screw Button Head | M3 6mm | 2
 Screw Countersunk | M3 16mm | 1
@@ -126,6 +126,9 @@ Screw Socket Head | M3 40mm | 1
 * Get familiar with the orientation of the switch and the screws by checking the taper of the side slots
 * Measure the magnets and the inner diameter of the magnet sockets
 * Use a 6mm drill bit to clear up the holes, or reprint the part using shrink compensation if needed
+* Make sure the polarity of the magnets between the toolhead dock and the probe match. 
+  * The polarity between the right and left side doesn't matter much, but it's usually recommended to have them opposite. 
+  * If you do so, then make absolutely sure the Probe is oriented in the correct way, with the screw facing right, and the microswitch bottom closer to the front of the printer.
 * Use a multimeter to check the switch and the continuity of the magnets
     
 <br>
@@ -154,13 +157,17 @@ Screw Socket Head | M3 40mm | 1
 
 
 ##### Installation
+- Use a 6mm drill bit to clear up the holes if needed
 
 1. Prepare a longer section of wire and twist the strands together 
-2. Insert the cable in the dock
+2. Insert the cable in the dock and out of the magnet holes
 3. Push the magnets in the holes of the dock while keeping the cable on the side.
-   1. Make sure the the polarity of the magnets between sides is opposite from each other (it's fine either way if you got it wrong) and matches the probe ones.
-   2. The magnets should be level and protrude less than 1mm from the dock.
+   * Make sure the the polarity of the magnets between sides matches the probe if you assembled that one first. If not, then it is usually recommended to have them opposite, but it doesn't matter much.
+   * The magnets should be level and protrude less than 1mm from the dock.
 4. Trim the excess cable
+
+>[!TIP]
+> If the magnets are too loose then you can insert another dummy wire on the side of the holes to secure it better 
 
 ![](Images/Guide/tp1.png) 
 
