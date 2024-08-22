@@ -160,14 +160,17 @@ _Wiring Diagram:_
 
 # BOM Changes
 
-* The following list keeps track of BOM changed done to the main project since the V1 Kit release.
- The Kit includes extra fasteners but you might need to supplement with a few of your own
+The following list keeps track of BOM changes or differences to the main project since the FYSETC V1 Kit release.
+These differences are being communicated back to FYSETC 
+The Kit includes extra fasteners but you might need to supplement with a few of your own.
+
 
 <br>
 
 **Parts**
 * Corrected 6x3m Magnets amount from 12 to 16pcs
 * Pneumatic Fitting G1/8" (10mm) 2pcs
+* M3x4.6x**7** heat inserts are provided instead of M3x4.6x**5.7** (Heat Insert M3 Long)
 
 **Screw Tracker**
 
