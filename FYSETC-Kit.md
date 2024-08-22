@@ -102,7 +102,7 @@ The creator assumes no liability for damages or injuries resulting from its use,
 
 _Wiring Diagram:_
 
-:exclamation: The following diagrams include the changes noted in the [Issues](#issues) section below
+:exclamation: The following diagrams include the fixes noted in the [Issues](#issues) section below, and are compatible with the configuration found on this repository.
 
 ![](Images/LH_Stinger_WIRING%20FYSETC.jpg)
 
