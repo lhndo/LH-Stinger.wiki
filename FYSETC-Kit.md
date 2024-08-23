@@ -21,7 +21,7 @@
 Ready made Orca slicer Plates are available:
 https://github.com/lhndo/LH-Stinger/tree/main/STL
 
-Select the **FYSETC** labeled plates and omit the parts that these replace. 
+Select the **FYSETC** labeled plates and omit the parts which these replace. 
 
 
 ![](https://raw.githubusercontent.com/lhndo/LH-Stinger/main/Images/prev_o_printer.png)
