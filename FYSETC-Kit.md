@@ -18,27 +18,27 @@
 
 # Printed Parts
 
-The following parts are required to match the component configuration of the **FYSETC** kit:
+Ready made Orca slicer Plates are available:
+https://github.com/lhndo/LH-Stinger/tree/main/STL
 
-* **Toolhead:**   
-    [**Toolhead Dragon UHF + Sherpa Mini**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/Toolhead%20Dragon%20UHF%20%2B%20Sherpa%20%20Mini%20-%20%40LH)  
-
-* **Aux Fan:**  
-[**Flap UHF x2**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Printer/Aux%20Fan/Flap%20UHF%20x2.stl)  
-_Included in [STL/Aux Fan Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/main/STL) (Plate: Optional UHF )_
+Select the **FYSETC** labeled plates and omit the parts that these replace. 
 
 
-* **Ebox:**  
-[**FYSETC Spider Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Ebox/FYSETC%20Spider%20V3%20Mount%20-%20%40MakerMylo)  
+![](https://raw.githubusercontent.com/lhndo/LH-Stinger/main/Images/prev_o_printer.png)
 
 
-* **LHS Breakbeat - Breakout Box:**  
-[**Breakout Box**](https://github.com/lhndo/LH-Stinger/tree/main/STL/Printer/Breakout%20Box)  
-_Included in [STL/Breakout Box Parts.3mf](https://github.com/lhndo/LH-Stinger/tree/main/STL)_
+
+If you prefer to download the individual parts, then the following ones are required to match the component configuration of the **FYSETC** kit:
+
+* **Toolhead:**       [**Toolhead Dragon UHF + Sherpa Mini**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/Toolhead%20Dragon%20UHF%20%2B%20Sherpa%20%20Mini%20-%20%40LH)  
+
+* **Aux Fan:**  [**Flap UHF x2**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Printer/Aux%20Fan/Flap%20UHF%20x2.stl)  
+
+* **Ebox:** [**FYSETC Spider Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Ebox/FYSETC%20Spider%20V3%20Mount%20-%20%40MakerMylo)  
 
 
-* **ADXL:**  
-[**FYSETC Nozzle ADXL Bed Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Fysetc%20Nozzle%20ADXL%20Bed%20Mount%20-%20%40LH)  
+
+* **ADXL:**  [**FYSETC Nozzle ADXL Bed Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Fysetc%20Nozzle%20ADXL%20Bed%20Mount%20-%20%40LH)  
 
 
 
