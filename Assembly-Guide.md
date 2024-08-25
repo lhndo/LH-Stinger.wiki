@@ -1114,12 +1114,14 @@ Screw Socket Head| M3 12mm | 1
 
 **Microswitch installation:** 
 
-1. Test if the microswitch fits into the mount. There are backside holes built into the mounts to push the microswitch back out.
+Note: The printed microswitch mounts have sacrificial bridges on the backside M2 screw holes. Break those before installation.  
+
+1. Test if the microswitch fits into the mount. If stuck, there are backside holes built into the mounts to push the microswitch back out.
 2. Insert two cables though the mount channels (I did it though the cable exit towards the microswitch socket)
 3. Solder the outside pins of the microswitch to the cable
 4. Insert the microswitch into the mount and attach the M2 screws (if the mount has holes and your microswitch holes are 2mm diameter)
 5. Zip tie the cable to the mount
-6. Leave 10cm of cable in the back and crimp a two pin female Molex micro-fit  
+
 
 <br>
 
