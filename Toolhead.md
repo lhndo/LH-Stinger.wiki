@@ -47,7 +47,7 @@ Washer | M3 7x0.5mm | 2
 
 <br>
 
-![](Images/Guide/toolheadhardware.png)
+![](Images/Guide/toolheadhardware2.png)
 
 <br>
 
