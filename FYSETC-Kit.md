@@ -154,7 +154,7 @@ _Wiring Diagram:_
 
 
 <br>
-<br>
+
 
 
 # BOM Changes
@@ -165,23 +165,18 @@ The Kit includes extra fasteners but you might need to supplement with a few of 
 
 <br>
 
-**Parts**
+
+**Corrections:**
 * Corrected 6x3m Magnets amount from 12 to 16pcs
-* Pneumatic Fitting G1/8" (10mm) 2pcs
-* M3x4.6x**7** heat inserts are provided instead of M3x4.6x**5.7** (Heat Insert M3 Long)
+* M3 4.6x7 Heat Inserts are provided instead of M3 4.6x5.7 (Heat Insert M3 Long) (39 pcs total)
+  * Bag is also mislabeled as Threaded Insert Short instead of Threaded Insert Long
 
-**Screw Tracker**
 
-**Ebox:**
-* 1x M3 FHCS
-* 9x M3 4x5 Heat Insert
+**Additions :**
+* +2pcs Pneumatic Fitting G1/8" (10mm) 
+* +30pcs M3 4x5 Heat Insert Short (100 pcs total)
+* +12pcs M3 10mm FHCS (35 pcs total)
 
-**Breakout Box:**
-* 1x M3 12mm SHCS
-* 1x M3 30mm SHCS
-* 10x M3 10mm FHCS
-* 9x M3 4x5 Heat Insert
-* 2x T-Nut - Drop In 3030 M3
  
 
 <br>
@@ -207,7 +202,7 @@ The Kit includes extra fasteners but you might need to supplement with a few of 
 ![image](https://github.com/lhndo/LH-Stinger/assets/42773937/b4f359d0-967a-408b-a955-0721f141788a)
 
 
-How to Remove and swap leads for xh2.54 Terminal:   
+How to Remove and swap leads for JST XH 2.54 Terminal:   
 https://www.youtube.com/watch?v=q8tU_NEZK9g
 
 <br>
