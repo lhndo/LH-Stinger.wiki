@@ -4,7 +4,7 @@
 - [Hardware Setup](#hardware-setup)
 - [Software](#software)
   - [DFU Mode](#dfu-mode)
-  - [Flashing](#flashing)
+  - [Firmware Flashing](#firmware-flashing)
 
 ## Prerequisites
 
@@ -19,7 +19,6 @@ This installation process is based on the [KIAUH](https://github.com/dw-0/kiauh)
 
 ## Hardware Setup
 
-![](Images/spi)
 
 >[!WARNING]
 > Never change jumpers or hot plug things while the board is powered on.
@@ -57,7 +56,7 @@ To flash the firmware the board has to be booted into USB DFU mode.
    -![](Images/FFirm/lsusb.png)
    - The board should show up as DFU Mode. If it doesn't, repeat the procedure at step no. 2. 
   
-### Flashing
+### Firmware Flashing
 
 1. Start KIAUH
 ```
