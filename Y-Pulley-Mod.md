@@ -1,8 +1,13 @@
 
+
+Printed tools available here: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Press%20Pulley%20Extractors%20-%20%40LH
+
 <br>
 
-:exclamation: Note: The removal of the pulley's outer ring is optional.  
-  This is done to maximise the contact area between the shaft and the supporting bearing. This way the bearing can sit flush with the pulley.
+
+  This mod is done to maximize the contact area between the shaft and the supporting bearing. This way the bearing can sit flush with the pulley and avoid the situation below.
+
+
 
 
   ![](Images/Guide/y_shaft.png)
