@@ -97,8 +97,7 @@ And then **[Build + FLash] (4)**
 
 5. Quit KIAUH, reset the board and then run: `ls /dev/serial/by-id/*` and `lsusb` 
 
-   - If the firmware flashing process was successful - [Prerequisites](#prerequisites)
- you should see the following device:
+   - If the firmware flashing process was successful then you should see the following device listed:
 
 ![](Images/FFirm/k6.png)
 
