@@ -43,7 +43,7 @@ If it is already mounted then proceed with no. 1. below.*
 
 ### DFU Mode
 
-You have to boot the board in USB DFU mode to flash the firmware.
+To flash the firmware the board has to be booted into USB DFU mode. 
 
 1. Power the board and make sure the 5V and 3.3V leds are active 
 
@@ -54,7 +54,7 @@ You have to boot the board in USB DFU mode to flash the firmware.
 3. Open a SSH connection to the PI and run: `lsusb`
 
    -![](Images/FFirm/lsusb.png)
-   - The board should show up as DFU Mode. If it doesn't, repeat the procedure at no. 2. 
+   - The board should show up as DFU Mode. If it doesn't, repeat the procedure at step no. 2. 
   
 ### Flashing
 
@@ -72,21 +72,28 @@ And then **[Build + FLash] (4)**
 ![](Images/FFirm/k2.png)
 
 
+<br>
+
 2. Set the firmware to the following settings, then press **Q** to finish and save the settings.
    - If you connect the board to the PI though the Serial UART interface then switch the communication to:  **Serial Communication interface (USART1 PA10/PA9)**
 
 
 ![](Images/FFirm/k3.png)
 
+<br>
+
 3. Proceed with the flashing process and select the options highlighted below:
 
 ![](Images/FFirm/k4.png)
 
+<br>
 
 4. Proceed with the flashing procedure. 
    - Ignore the other error messages and check to see if the file download process was successful. 
 
 ![](Images/FFirm/k5.png)
+
+<br>
 
 5. Quit KIAUH, reset the board and then run: `ls /dev/serial/by-id/*` and `lsusb` 
 
