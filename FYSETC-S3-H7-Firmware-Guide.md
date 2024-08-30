@@ -1,5 +1,6 @@
 
 **Contents**
+- [Prerequisites](#prerequisites)
 - [Hardware Setup](#hardware-setup)
 - [Software](#software)
   - [DFU Mode](#dfu-mode)
