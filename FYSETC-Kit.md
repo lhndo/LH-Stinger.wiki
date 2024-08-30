@@ -58,8 +58,7 @@ Fysetc Spider 3.0 H723 - STM32H723VGT6
 * USB Communication interface (PA11/PA12) 
   * or Serial Communication interface (USART1 PA10/PA9) for direct UART to Pi connection
 
-For more information please consult: 
-https://github.com/FYSETC/FYSETC-SPIDER/tree/main?tab=readme-ov-file#42-klipper
+For firmware flashing instruction please visit: [[FYSETC S3 H7 Firmware Guide]]
 
 
 ## Klipper
@@ -149,7 +148,7 @@ _Wiring Diagram:_
 ### Resources
 
 
-#### Fysetc Repo: https://github.com/FYSETC/FYSETC-LH-Stinger/
+#### Fysetc Repo (Outdated): https://github.com/FYSETC/FYSETC-LH-Stinger/
 
 <br>
 

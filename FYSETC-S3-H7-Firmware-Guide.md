@@ -1,0 +1,101 @@
+
+**Contents**
+- [Hardware Setup](#hardware-setup)
+- [Software](#software)
+  - [DFU Mode](#dfu-mode)
+  - [Flashing](#flashing)
+
+## Prerequisites
+
+This installation process is based on the [KIAUH](https://github.com/dw-0/kiauh) installation scripts.
+
+- Please follow the [KIAUH Download and Installation](https://github.com/dw-0/kiauh?tab=readme-ov-file#-download-and-use-kiauh) instructions to set it up.
+
+![](https://raw.githubusercontent.com/dw-0/kiauh/master/resources/screenshots/kiauh.png)
+
+
+<br>
+
+## Hardware Setup
+
+![](Images/spi)
+
+>[!WARNING]
+> Never change jumpers or hot plug things while the board is powered on.
+
+*The easiest way to flash the board is before installing it into the Ebox and connecting anything else to it.
+If it is already mounted then proceed with no. 1. below.*
+
+
+1. If you are using the Serial UART connector to the PI GPIO pins, please disconnect that first.
+
+2. If your board already receives 24V power then set the blue jumper in position **A** 
+    - If you board is powered by USB then set it to position **B**
+    - Make sure to switch it to back to position **A** when finishing installing the board and connecting it to the PSU
+  
+    -![](Images/FFirm/jump.png)
+
+3. Connect the board to the PI with a USB C cable. 
+
+<br>
+
+## Software
+
+### DFU Mode
+
+You have to boot the board in USB DFU mode to flash the firmware.
+
+1. Power the board and make sure the 5V and 3.3V leds are active 
+
+2. Hold the Boot (1) momentary switch and then press the RST (2) one. Release both buttons.
+   
+   -![](Images/FFirm/but.png)
+
+3. Open a SSH connection to the PI and run: `lsusb`
+
+   -![](Images/FFirm/lsusb.png)
+   - The board should show up as DFU Mode. If it doesn't, repeat the procedure at no. 2. 
+  
+### Flashing
+
+1. Start KIAUH
+```
+cd kiauh
+./kiauh
+```
+   - Select **[Advanced] (4)** from the menu 
+
+![](Images/FFirm/k1.png)
+
+And then **[Build + FLash] (4)**
+
+![](Images/FFirm/k2.png)
+
+
+2. Set the firmware to the following settings, then press **Q** to finish and save the settings.
+   - If you connect the board to the PI though the Serial UART interface then switch the communication to:  **Serial Communication interface (USART1 PA10/PA9)**
+
+
+![](Images/FFirm/k3.png)
+
+3. Proceed with the flashing process and select the options highlighted below:
+
+![](Images/FFirm/k4.png)
+
+
+4. Proceed with the flashing procedure. 
+   - Ignore the other error messages and check to see if the file download process was successful. 
+
+![](Images/FFirm/k5.png)
+
+5. Quit KIAUH, reset the board and then run: `ls /dev/serial/by-id/*` and `lsusb` 
+
+   - If the firmware flashing process was successful - [Prerequisites](#prerequisites)
+ you should see the following device:
+
+![](Images/FFirm/k6.png)
+
+
+<br>
+
+*P.S. Remember to switch the 5V power jumper back if needed*
