@@ -7,7 +7,7 @@ Printed tools available here: https://github.com/lhndo/LH-Stinger/tree/main/User
 
   This mod is done to maximize the contact area between the shaft and the supporting bearing. This way the bearing can sit flush with the pulley and avoid the situation below.
 
-
+  Note that not all pulleys support this flange and ring removal operation. Genuine Gates do.
 
 
   ![](Images/Guide/y_shaft.png)
