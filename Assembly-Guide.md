@@ -174,7 +174,12 @@ They are also provided as individual [**STLs**](https://github.com/lhndo/LH-Stin
 <br>
 
 * Due to the modular nature of the design, you are free to build the main assemblies in any order you like.
-* My personal preference was the build them in the following sequence: **EBox**, **Toolhead**, **Main Frame**, **X Axis**, **Y Axis**.
+
+* My personal preference is to approach the build in the following sequence: **EBox** > **Toolhead** > **Main Frame** > **X Axis** > **Y Axis**.
+
+<br>
+
+:blue_book: It is recommended to assemble the Y axis independent from the rest of the frame and to mount it onto the printer in the end.
 
 <br>
 
@@ -660,7 +665,9 @@ Screw Socket Head | M5 35mm | 1
 
 <br>
 
-:arrow_right: **For the Carbon Fiber Bed Carriage assembly instructions please check out the [[CF-Carriage-Assembly]] guide.**
+:children_crossing: The order of assembly is the following: **Cart Mounts > Carriage > Belts > Bed**
+
+:arrow_forward: **For the Carbon Fiber Bed Carriage assembly instructions please check out the [[CF-Carriage-Assembly]] guide.**
 
 ![](Images/Log/c_c.jpg) 
 
