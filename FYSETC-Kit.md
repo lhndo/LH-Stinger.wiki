@@ -4,7 +4,7 @@
   - [Firmware](#firmware)
   - [Klipper](#klipper)
 - [Wiring](#wiring)
-- [Notes](#notes)
+- [Kit Notes](#notes)
     - [PEI Sheet](#pei-sheet)
     - [Sherpa Mini](#sherpa-mini)
     - [Resources](#resources)
@@ -64,9 +64,10 @@ For firmware flashing instruction please visit the [[FYSETC S3 H7 Firmware Guide
 ## Klipper
 
 
-:heavy_exclamation_mark: It is recommended to use the **FYSETC Kit** configuration files from the LH Stinger Repository linked below. Those are up to date and compatible with the latest LH Stinger changes.
+ :children_crossing: It is recommended to use the **FYSETC Kit** configuration files from the LH Stinger Repository linked below.  
+ These are up to date and compatible with the latest LH Stinger changes.
 
- :arrow_forward: This configuration is set up to include all the changes mentioned in the [Issues](#issues) section below
+ :blue_book: This configuration is set up to include all the changes mentioned in the [Issues](#issues) section below
 
 https://github.com/lhndo/LH-Stinger/tree/main/KITS/FYSETC/Klipper_Config_FYSETC
 
@@ -103,7 +104,7 @@ The creator assumes no liability for damages or injuries resulting from its use,
 
 _Wiring Diagram:_
 
-:exclamation: The following diagrams include the fixes noted in the [Issues](#issues) section below, and are compatible with the configuration found on this repository.
+:children_crossing: The following diagrams include the fixes noted in the [Issues](#issues) section below, and are compatible with the configuration found on this repository.
 
 ![](Images/LH_Stinger_WIRING%20FYSETC.jpg)
 
@@ -122,7 +123,7 @@ _Wiring Diagram:_
 
 <br>
 
-# Notes
+# Kit Notes
 
 ### PEI Sheet
 
@@ -234,7 +235,7 @@ _The endstop wires have to be routed first though the endstop case, and then sol
 
 **AGND jumper not set on the LHS Breakbeat board**
 
-:exclamation: Please read [Issue 1008](https://github.com/lhndo/LH-Stinger/wiki/FYSETC-Kit#issue-1008) as a follow-up.
+:children_crossing: Please read [Issue 1008](https://github.com/lhndo/LH-Stinger/wiki/FYSETC-Kit#issue-1008) as a follow-up.
 
 _The AGDN pins provide ground to the thermistors. It is an optional input that allows bringing a filtered analog ground to the sensors. If that is not provided, then the pins should be bridged._  
 
