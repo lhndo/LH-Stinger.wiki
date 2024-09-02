@@ -646,11 +646,15 @@ Screw Socket Head | M5 35mm | 1
 <br>
 
 
->[!NOTE]
->The feet are attached after installing the Y Motor Mounts
->
->The Square nuts in the assembly below have to be pre-inserted into the extrusion prior to the Y stepper mounts.
-  
+ 
+ :children_crossing: The Square nuts in the assembly below have to be pre-loaded into the Y extrusion prior to attaching the Y stepper mounts.  
+  The feet are then attached after installing the Y Motor Mounts.
+
+
+![](Images/Guide/feet-hw.png)  
+
+
+
 
 *It is recommended to use larger "fender" type washers than the ones in the image below.*  
 
@@ -665,7 +669,7 @@ Screw Socket Head | M5 35mm | 1
 
 <br>
 
-:children_crossing: The order of assembly is the following: **Cart Mounts > Carriage > Belts > Bed**
+:children_crossing: The recommended order of assembly is the following: **Cart Mounts > Carriage > Belts > Bed**
 
 :arrow_forward: **For the Carbon Fiber Bed Carriage assembly instructions please check out the [[CF-Carriage-Assembly]] guide.**
 
