@@ -64,7 +64,9 @@ For firmware flashing instruction please visit the [[FYSETC S3 H7 Firmware Guide
 ## Klipper
 
 
-:exclamation: It is recommended to use the **FYSETC Kit** configuration files from the LH Stinger Repository linked below. Those are up to date and compatible with the latest LH Stinger changes.
+:heavy_exclamation_mark: It is recommended to use the **FYSETC Kit** configuration files from the LH Stinger Repository linked below. Those are up to date and compatible with the latest LH Stinger changes.
+
+ :arrow_forward: This configuration is set up to include all the changes mentioned in the [Issues](#issues) section below
 
 https://github.com/lhndo/LH-Stinger/tree/main/KITS/FYSETC/Klipper_Config_FYSETC
 
