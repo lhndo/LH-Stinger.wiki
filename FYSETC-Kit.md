@@ -179,7 +179,6 @@ The Kit includes extra fasteners but you might need to supplement with a few of 
 
 
 **Additions :**
-* +2pcs Pneumatic Fitting G1/8" (10mm) 
 * +30pcs M3 4x5 Heat Insert Short (100 pcs total)
 * +12pcs M3 10mm FHCS (35 pcs total)
 
