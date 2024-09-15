@@ -362,3 +362,23 @@ _The cables between the printer and the breakout board are not pre-cut to optima
 
 <br>
 <br>
+
+## Issue 1010:
+
+<hr>
+
+**PWM/RGB Connector**
+
+_The PWM wire is not set into the appropriate place_  
+
+![](Images/Guide/fpwm.png)
+
+
+
+**Fix:**
+* De-pin the PWM wire (**A**) and connect it into the middle slot next to the RGB one (**B**).
+
+![](Images/Guide/fpwm2.png)
+
+<br>
+<br>
