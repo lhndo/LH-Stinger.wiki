@@ -77,6 +77,16 @@ And then **[Build + FLash] (4)**
 2. Set the firmware to the following settings, then press **Q** to finish and save the settings.
    - If you connect the board to the PI though the Serial UART interface then switch the communication to:  **Serial Communication interface (USART1 PA10/PA9)**
 
+```
+[*] Enable extra low-level configuration options
+   Micro-controller Architecture (STMicroelectronics STM32)
+   Processor model (STM32H723)
+   Bootloader offset (No bootloader)
+   Clock Reference (25 Mhz crystal)
+   Communication interface (USB (on PA11/PA12))
+   USB ids (leave default)
+() GPIO pins to set at micro-controller startup
+```
 
 ![](Images/FFirm/k3.png)
 
@@ -85,6 +95,8 @@ And then **[Build + FLash] (4)**
 3. Proceed with the flashing process and select the options highlighted below:
 
 ![](Images/FFirm/k4.png)
+
+*Note: your MCU #1 ID might differ than the one above which has been previously flashed*
 
 <br>
 
