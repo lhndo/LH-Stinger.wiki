@@ -17,7 +17,6 @@
 - [Resonance Testing](#resonance-testing)
     - [Tuning](#tuning)
     - [Tips](#tips)
-
 - [Printing](#printing)
 
 <br>
