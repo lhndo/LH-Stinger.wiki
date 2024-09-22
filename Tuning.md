@@ -13,10 +13,11 @@
 - [Z Offset](#z-offset)
 - [Bed Tramming](#bed-tramming)
     - [Troubleshooting](#troubleshooting)
+- [Bed Mesh](#bed-mesh)
 - [Resonance Testing](#resonance-testing)
     - [Tuning](#tuning)
     - [Tips](#tips)
-- [Bed Mesh](#bed-mesh)
+
 - [Printing](#printing)
 
 <br>
@@ -317,6 +318,26 @@ In the latest Stinger configuration the sample points were moved more towards th
 
 <br>
 
+# Bed Mesh
+
+
+**Calibration**
+1. Home the printer and move the toolhead manually to the bed origin (left front).
+2. Compare the values to the reference origin (X18, Y38) used here
+3. If they differ, then add those offsets to the min/max X,Y values below in the `[bed_mesh]`  section of **quickdrawprobe.cfg** 
+4. Run a **BED_MESH_CALIBRATE** to test your configuration while holding your hand on the `EMERGENCY STOP`
+5. Update your slices bed mesh Origin setting if needed as described in the [Macros - Bed Origin Guide](https://github.com/lhndo/LH-Stinger/wiki/Macros#bed-origin) 
+
+<br>
+
+![](Images/bed_size.png)
+
+For safety reasons it is recommended to patch the screw holes with some squares of kapton tape. 
+
+![](Images/Guide/kapton.png)
+
+<br>
+
 # Resonance Testing
 
 >[!Note]
@@ -386,25 +407,6 @@ For detailed discussions and assistance, join the [**LH Stinger Discord**](https
 
 <br>
 
-# Bed Mesh
-
-
-**Calibration**
-1. Home the printer and move the toolhead manually to the bed origin (left front).
-2. Compare the values to the reference origin (X18, Y38) used here
-3. If they differ, then add those offsets to the min/max X,Y values below in the `[bed_mesh]`  section of **quickdrawprobe.cfg** 
-4. Run a **BED_MESH_CALIBRATE** to test your configuration while holding your hand on the `EMERGENCY STOP`
-5. Update your slices bed mesh Origin setting if needed as described in the [Macros - Bed Origin Guide](https://github.com/lhndo/LH-Stinger/wiki/Macros#bed-origin) 
-
-<br>
-
-![](Images/bed_size.png)
-
-For safety reasons it is recommended to patch the screw holes with some squares of kapton tape. 
-
-![](Images/Guide/kapton.png)
-
-<br>
 
 
 # Printing
