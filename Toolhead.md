@@ -98,9 +98,9 @@ Screw Socket Head | M3 40mm | 1
 
 - The two side screws are used to add extra stiffness to the assembly by clamping the linear rail cart.  
    This solution showed a considerable improvement in resonance testing.
-1. Add a threadlocker to the screws
-2. Tighten the screws into the block while keeping an eye to the side gap between the cart and the toolhead.   
-   The screws should be snug against the cart, but not so they would bend the printed part (too much : ) )
+1. Add a threadlocker to the screws (1)
+2. Tighten the screws into the block while keeping an eye to the side gap between the cart and the toolhead (2).   
+   The screws should be snug against the cart, but not so they would bend the printed part (too much :smiley: )
 
 ![](Images/Guide/xclamp.png)
 

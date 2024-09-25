@@ -597,7 +597,7 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/de9015c6-8e80-4405-b488-a564
 
 
 
-3. Make a mark with a Sharpie at the end of the motor shaft to indicate the flat D slot location
+3. Make a mark with a Sharpie at the end of the motor shaft to indicate the flat D slot location. This will be needed for the next step. 
 
 <br>
 
@@ -697,7 +697,7 @@ Screw Button Head | M3 35mm | 1
 
 #### Y Carriage Mounting
 
-1. Sand flat the mating side the Y cart mounts. Be careful to keep things flat and not change the 90 degree angle between the cart and the bed carriage planes
+1. Sand flat the mating side the Y cart mounts. Be careful to keep things flat and not change the 90 degree angle between the cart and the bed carriage planes. Try not to remove too much material.
   
    - ![](Images/Guide/sady.png)
 
@@ -879,10 +879,10 @@ Tip: To help dampening stray resonances originating from the bed cable you can u
 1. Fold the belt and roughly measure or mark the length of the loop that would go inside the tensioner (the belt loop around the screw depicted in the image below). This will let you know when it's inserted all the way though.
 
 
-2. Coat the belt loop with water (and soap) to make the insertion easier
+2. If the belt insertion is difficult you can try coating the belt loop with water (and soap) to make it slide a bit easier
 
 
-3. Push it in using pliers if it doesn't go in easily
+3. Push it in using pliers if it doesn't go in easily. Be careful not to damage the belt
 
 
 4. When you think you are done, you can insert a hex key into the hole and pull the belt to check if it's looped all the way into the cavity.
