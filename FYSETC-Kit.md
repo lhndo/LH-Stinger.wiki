@@ -65,7 +65,7 @@ Fysetc Spider 3.0 H723 - STM32H723VGT6
 () GPIO pins to set at micro-controller startup
 ```
 
-*\* or Serial Communication interface (USART1 PA10/PA9) for direct UART to Pi connection*
+*\* or Serial Communication interface (USART1 PA10/PA9) for direct UART to Pi connection (USB recommended)*
 
 For firmware flashing instruction please visit the **[[FYSETC S3 H7 Firmware Guide]]**
 
