@@ -54,11 +54,20 @@ Fysetc Spider 3.0 H723 - STM32H723VGT6
 
 **Flash with the following settings:**
 
-* "128KiB bootloader" and a "25Mhz crystal"
-* USB Communication interface (PA11/PA12) 
-  * or Serial Communication interface (USART1 PA10/PA9) for direct UART to Pi connection
+```
+[*] Enable extra low-level configuration options
+   Micro-controller Architecture (STMicroelectronics STM32)
+   Processor model (STM32H723)
+   Bootloader offset (No bootloader)
+   Clock Reference (25 Mhz crystal)
+   Communication interface (USB (on PA11/PA12)) *
+   USB ids (leave default)
+() GPIO pins to set at micro-controller startup
+```
 
-For firmware flashing instruction please visit the [[FYSETC S3 H7 Firmware Guide]]
+*\* or Serial Communication interface (USART1 PA10/PA9) for direct UART to Pi connection*
+
+For firmware flashing instruction please visit the [[**FYSETC S3 H7 Firmware Guide**]]
 
 
 ## Klipper
