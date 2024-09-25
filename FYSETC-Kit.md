@@ -67,7 +67,7 @@ Fysetc Spider 3.0 H723 - STM32H723VGT6
 
 *\* or Serial Communication interface (USART1 PA10/PA9) for direct UART to Pi connection*
 
-For firmware flashing instruction please visit the [[**FYSETC S3 H7 Firmware Guide**]]
+For firmware flashing instruction please visit the **[[FYSETC S3 H7 Firmware Guide]]**
 
 
 ## Klipper
