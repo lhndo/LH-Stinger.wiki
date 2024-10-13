@@ -438,7 +438,7 @@ The following calibrations stay valid as long as the extruder/hotend/nozzle setu
 
 # Slicing
 
-## Quick Note Layer Stacking 
+## Quick Note on Layer Stacking 
 
 When inspecting prints for Layer Stacking artifacts, before questioning your Z-axis, make sure to open the slicer and review the Speed, Flow, and most importantly, the **Layer Time (log)** in the g-code preview.
 In most cases, you'll be able to trace the source of these artifacts there.  
