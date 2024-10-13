@@ -453,3 +453,9 @@ Some infill profiles, such as "Cross Hatch," are also known to cause irregular l
 <br>
 
 ![](Images/Guide/slicer_artifacts.jpg)
+
+
+On the LH Stinger, Z-axis mechanical issues will manifest as regular artifacts every 40 or 10mm intervals starting from an arbitrary height.    
+In that case inspect your Z drive pulleys and the tightness of the 188mm closed belt loop.  
+
+<br>
