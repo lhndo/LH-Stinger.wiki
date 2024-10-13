@@ -18,6 +18,7 @@
     - [Tuning](#tuning)
     - [Tips](#tips)
 - [Printing](#printing)
+- [Slicing](#slicing)
 
 <br>
 <br>
@@ -433,3 +434,22 @@ The following calibrations stay valid as long as the extruder/hotend/nozzle setu
 * Cooling Parameters 
   
 
+  <br>
+
+# Slicing
+
+## Quick Note Layer Stacking 
+
+When inspecting prints for Layer Stacking artifacts, before questioning your Z-axis, make sure to open the slicer and review the Speed, Flow, and most importantly, the **Layer Time (log)** in the g-code preview.
+In most cases, you'll be able to trace the source of these artifacts there.  
+
+
+These artifacts often result from irregular cooling of the previous layer, causing variations in the solidity of the plastic. When a new perimeter is squished onto that, the extrusion profile changes depending on the stiffness of the base it's laid upon.  
+This issue is more common in cooling-limited scenarios or layers with extreme variations in layer times.  
+
+
+Some infill profiles, such as "Cross Hatch," are also known to cause irregular layer times due to their changing profile every n layers.  
+
+<br>
+
+![](Images/Guide/slicer_artifacts.jpg)
