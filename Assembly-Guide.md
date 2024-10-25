@@ -422,13 +422,6 @@ Screw Socket Head | M3 30mm | 6
 
 <br>
 
->[!NOTE]
-> **Ignore this section if your blearing clamps don't have any markings on them. The latest version  has them interchangeable**.
->* The top bearing clamps have markings on them to help with part matching and alignment
->  * Left: A, B, C 
->  * Right:  **.** A **.** B 
-
-<br>
 
 
 
@@ -943,7 +936,6 @@ Screw Socket Head | M3 22mm | 2
 
 *The M5 screws and the t-nuts depicted in the image below should be attached only when instructed during the final **X gantry** assembly procedure.*  
 
-*Mounts have also been updated to use built-in spacers and don't require shims anymore.*
 
 ![](Images/Guide/x3.png)
 
