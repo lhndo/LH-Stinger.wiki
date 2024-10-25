@@ -106,8 +106,7 @@ For the 2 wire PT1000 hotend thermistor connected to the Octopus Pro though the 
 | Type | Item  |  Quantity |
 |---|---|---|
 Magnet | 6x3 mm | 4
-Heat Insert| M3 Long 4.6x5 |	1
-Heat Insert| M3 Short 5x4  |49
+Heat Insert| M3 Short 5x4  |50
 Screw Button Head| M3 10mm  |	3
 Screw Button Head| M3 20mm  |	1
 Screw Button Head| M3 6mm  |	5
