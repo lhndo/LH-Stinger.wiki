@@ -48,7 +48,7 @@ Screw Countersunk M3 8mm  | 1
 
 
 **Notes:**
-*You will also need a free stepper driver on your mainboard, or an ERCF EASY BRD or EBB42 board*
+*You will also need a free stepper driver on your mainboard, or an ERCF EASY BRD or EBB42 board*  
 *A filament hub and a toolhead filament sensor is also required* 
 
 <br>
