@@ -4,6 +4,7 @@
 - [Octopus Pro Wiring](#octopus-pro-wiring)
   - [Configuration Notes](#configuration-notes)
 - [Ebox Assembly](#ebox-assembly)
+  - [Hardware Views](#hardware-views)
 - [Ebox Cable Lengths](#ebox-cable-lengths)
 - [Ebox Wiring](#ebox-wiring)
 - [Tips](#tips)
@@ -115,7 +116,6 @@ Screw Countersunk| M3 10m |	17
 Screw Countersunk| M3 20mm  |	1
 Screw Countersunk| M3 8mm  |10
 Screw Countersunk| M4 10mm  |	3
-Screw Countersunk| M4 25mm  |	1
 Screw Socket Head| M2.5 8mm  |	4
 Screw Socket Head| M3 30mm |	8
 Screw Socket Head| M3 8mm  |	8
@@ -133,10 +133,28 @@ Screw Socket Head| M3 8mm  |	8
 
 <br>
 
-- The hinges are connected using a filament segment as a pin
-  
-![hinge](Images/Guide/eboxhinge.png)
+### Hardware Views
 
+
+**View Map:**
+
+![ebox glue](Images/Guide/ebox_all.png)
+
+**Sections:**
+
+![ebox glue](Images/Guide/ebox_A.png)
+
+![ebox glue](Images/Guide/ebox_B.png)
+
+![ebox glue](Images/Guide/ebox_C.png)
+
+![ebox glue](Images/Guide/ebox_D.png)
+
+![ebox glue](Images/Guide/ebox_E.png)
+
+![ebox glue](Images/Guide/ebox_F.png)
+
+![ebox glue](Images/Guide/ebox_G.png)
 
 
 <br>
