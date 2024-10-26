@@ -101,6 +101,10 @@ Rubber or silicone patches might also work instead.
 Video:
 
 
+https://github.com/user-attachments/assets/9c9595f5-44c6-4c4d-97ec-6a70c5e83886
+
+
+
 
 For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 
@@ -125,6 +129,7 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 
 
 ![](Images/MMU/macros.png)
+
 **Remember to use the dropdown arrow on the macro buttons for parameters** :arrow_down:
 
 <br>
