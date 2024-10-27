@@ -872,7 +872,7 @@ Tip: To help dampening stray resonances originating from the bed cable you can u
 1. Fold the belt and roughly measure or mark the length of the loop that would go inside the tensioner (the belt loop around the screw depicted in the image below). This will let you know when it's inserted all the way though.
 
 
-2. If the belt insertion is difficult you can try coating the belt loop with water (and soap) to make it slide a bit easier
+2. If the belt insertion is difficult you can try coating the belt loop with water (and soap) to make it slide a bit easier. (Try it dry first)
 
 
 3. Push it in using pliers if it doesn't go in easily. Be careful not to damage the belt
@@ -1166,7 +1166,8 @@ The following steps will ensure that the probe dock is properly set to work with
 
 # Cable Routing
 
-➡️  Please check the [Printer CAD](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c995e544902a3da36e0?mode=embed) assembly for the recommended cable routing setup. 
+➡️  Please check the [Printer CAD](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c995e544902a3da36e0?mode=embed) assembly for the latest recommended cable routing setup.
+The addition of the breakout box changed things a bit.  
 
 ![](Images/Guide/p1.JPEG)
 ![](Images/Guide/p2.JPEG)
