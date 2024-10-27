@@ -187,7 +187,7 @@ Lets you load or test the filament operations between the HUB and the extruder
 
 `SP_LOAD_HOTEND and SP_UNLOAD_HOTEND`
 
-Loads and unloads the filament previously parked in the coldzone. It automatically heads the hotend if needed
+Loads and unloads the filament previously parked in the coldzone. It automatically heats the hotend if needed
 
 <br>
 
@@ -305,9 +305,10 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 * You can also use the unit as a filament selector for single color prints. Make sure you assign the right filament/lane to the objects in the slicer (Select Object > Right Click > Change Filament) and the _SP_PRINT_START macro will automatically unload and load the right filament before starting the print.
 
-* The operation success of the MMU is highly dependent on the tip forming procedure. Make sure you experiment and adjust this to get consistent results, and that your tips are sharp when parked inside the hub and don't leave any filament blobs blocking the extruder tube past the gears. The user **_SP_TIP_FORM** macro can be found in the **sp_mmu.cfg** 
+* The operational success of the MMU is highly dependent on the tip forming procedure. Make sure you experiment and adjust this to get consistent results, and that your tips are sharp when parked inside the hub and don't leave any filament blobs blocking the extruder tube past the gears. The user **_SP_TIP_FORM** macro can be found in the **sp_mmu.cfg** 
   * Verify your klipper [extruder] limits for extrude only moves and make sure they are set high enough to be able to perform fast moves
   * Use dry filament
   * Make sure your hotend is cooled properly and doesn't suffer from heat creep or clogs when moving hot filament inside the coldzone
 
-* Be smart when slicing or picking up the models to print. Try to minimize the color changes as much as possible to reduce filament waste, time, or chances of failure due to heat creep and other issues. It is usually best to print multiple objects and the same time and trying to have enough volume of filament moving though the hotend between changes. 
+* Be smart when slicing or picking up the models to print. Try to minimize the color changes as much as possible to reduce filament waste, time, or chances of failure due to heat creep and other issues. It is usually best to print multiple objects and the same time and trying to have enough volume of filament moving though the hotend between changes.  
+* If printing the same material type then equalize your material temperature presets between filaments. Otherwise the hotend will have to heat up and cool down between changes. 
