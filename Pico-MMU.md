@@ -10,6 +10,7 @@
     - [Orca Slicer](#orca-slicer)
 - [Setup and Calibration](#setup-and-calibration)
 - [Tips](#tips)
+- [Troubleshoot](#troubleshoot)
 
 <br>
 
@@ -311,3 +312,11 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 * Be smart when slicing or picking up the models to print. Try to minimize the color changes as much as possible to reduce filament waste, time, or chances of failure due to heat creep and other issues. It is usually best to print multiple objects and the same time and trying to have enough volume of filament moving though the hotend between changes.  
 * If printing the same material type then equalize your material temperature presets between filaments. Otherwise the hotend will have to heat up and cool down between changes. 
+
+
+# Troubleshoot
+
+<br>
+
+* Timer too close error
+  *  Make sure to have your sensor wired to a pin that has a hardware pullup. On a Fysetc Spider these can be found on the Z Max, Z Min ports. The BTT Octopus Pro all of the endstops are pulled up.  
