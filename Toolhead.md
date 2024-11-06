@@ -32,7 +32,7 @@
 | Type | Item  |  Quantity |
 |---|---|---|
 Cooling Fan | Radial 5015 | 2
-Cooling Fan | Axial 4010 | 2
+Cooling Fan | Axial 4010 | 1
 Hotend | Phaetus Dragon HF | 1
 Extruder | Orbiter V2.0 | 1
 Heat Insert | M3 Long 4.6x5.7 | 4
