@@ -137,8 +137,8 @@ _Wiring Diagram:_
 ### PEI Sheet
 
 
-* :warning: It is advised to not install the supplied PEI sheet due to the difficulty of removing the adhesive. 
-Printing on the bare CF plate works well with a bit of glue, and it is recommended to try this method, at least in the beginning.  
+* :warning: It is advised to not install the supplied PEI sheet **due to the difficulty of removing the adhesive**! 
+Printing on the bare CF plate works well with or without a bit of glue. It is recommended to try this method, at least in the beginning.  
 
 * Do not attach any bed surface sheet until you are absolutely sure you don't have to disassemble the bed soon enough, otherwise you will have to cut access holes for the screws. 
 

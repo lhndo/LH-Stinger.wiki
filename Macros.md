@@ -193,8 +193,8 @@ The _**MAX_FAN**_ dropdown contains a extensive links of controls that can overr
   * **-1** disables the manual fan control
   *  **0** turns fan off
   * **1-100%** manual fan speed
-  * **LINK_AUX** (0/1) links the Aux fan speeds to the Part fan
-  * **AUX_RATIO** when linked, it sets the ratio between the Part fan and Aux fan. 0.5 equals 50% of the Part fan speed
+* **LINK_AUX** (0/1) links the Aux fan speeds to the Part fan
+* **AUX_RATIO** when linked, it sets the ratio between the Part fan and Aux fan. 0.5 equals 50% of the Part fan speed
 
 <br>
 

@@ -44,7 +44,7 @@
 > ***It is highly recommended to thoroughly read this guide and consult the **CAD Assemblies** before and during the build process.  
 > The models have been designed to reflect a real build as close as possible and will serve as your main reference guide.***
 >
->The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for this purpose.  
+>The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for component identification, assembly isolation, etc.  
 
 <br>
 
@@ -59,11 +59,15 @@ The creator assumes no liability for damages or injuries resulting from its use,
 
 ### CAD Assemblies
 
+
 [**Printer** - Online CAD Viewer  ](http://tiny.cc/lhs-printer)  
 [**Toolhead** - Online CAD Viewer  ](http://tiny.cc/lhs-toolhead)  
 [**Ebox** - Online CAD Viewer  ](http://tiny.cc/lhs-ebox)   
 [**Aux Fan** - Online CAD Viewer  ](http://tiny.cc/lhs-aux)      
 [**Breakout Box** - Online CAD Viewer  ](http://tiny.cc/lhs-breakout)      
+
+>[!IMPORTANT] 
+The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for component identification, assembly isolation, etc.
 
 <br>
 
@@ -116,7 +120,7 @@ FYSETC: https://github.com/lhndo/LH-Stinger/wiki/FYSETC-Kit
 
 * Please come back to this section whenever you ***permanently close both ends*** of an extrusion member 
 * You are not required to preload ***all*** the square nuts illustrated below before starting the assembly process
-* It often easier to attach the brackets and hardware to one of the extrusion member and then sliding it into the corresponding part (as illustrated in the [**Frame Assembly**](#frame-assembly) section below)
+* It is often easier to attach the brackets and hardware to one of the extrusion member and then sliding it into the corresponding part (as illustrated in the [**Frame Assembly**](#frame-assembly) section below)
 * Remember to insert the Z linear rails as [**instructed**](#linear-rails) before closing the frame
   
 
@@ -281,7 +285,8 @@ Screw Socket Head | M6 12mm | 2
 <br>
 
 1. Start with the main bottom **3090 - 400mm** extrusion and attach the left  **3060 - 400mm** Z extrusion.  
-    Check if the tapped holes at the ends match the required orientation.
+   :exclamation: **Check if the tapped M8 holes at the ends of the bottom extrusion match the required orientation!**  
+
 
 <br>
 
