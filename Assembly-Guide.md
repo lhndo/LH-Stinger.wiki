@@ -1176,6 +1176,10 @@ The following steps will ensure that the probe dock is properly set to work with
 ➡️  Please check the [Printer CAD](https://undoz.autodesk360.com/g/shares/SHd38bfQT1fb47330c995e544902a3da36e0?mode=embed) assembly for the latest recommended cable routing setup.
 The addition of the breakout box changed things a bit.  
 
+* The printed Cable Clips with the built in T-Nuts are set in place by inserting then into the extrusion channel and then twisting them into the final position  
+
+<br>
+
 ![](Images/Guide/p1.JPEG)
 ![](Images/Guide/p2.JPEG)
 ![](Images/Guide/p3.JPEG)
