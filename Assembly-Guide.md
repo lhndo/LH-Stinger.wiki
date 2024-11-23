@@ -44,7 +44,7 @@
 > ***It is highly recommended to thoroughly read this guide and consult the **CAD Assemblies** before and during the build process.  
 > The models have been designed to reflect a real build as close as possible and will serve as your main reference guide.***
 >
->The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for this purpose.  
+>The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for component identification, assembly isolation, etc.  
 
 <br>
 
@@ -59,11 +59,15 @@ The creator assumes no liability for damages or injuries resulting from its use,
 
 ### CAD Assemblies
 
+
 [**Printer** - Online CAD Viewer  ](http://tiny.cc/lhs-printer)  
 [**Toolhead** - Online CAD Viewer  ](http://tiny.cc/lhs-toolhead)  
 [**Ebox** - Online CAD Viewer  ](http://tiny.cc/lhs-ebox)   
 [**Aux Fan** - Online CAD Viewer  ](http://tiny.cc/lhs-aux)      
 [**Breakout Box** - Online CAD Viewer  ](http://tiny.cc/lhs-breakout)      
+
+>[!IMPORTANT] 
+The **[[CAD Viewer Primer]]** contains a series of videos on how to use the **Online CAD Viewer** for component identification, assembly isolation, etc.
 
 <br>
 
