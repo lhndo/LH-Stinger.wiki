@@ -151,7 +151,7 @@ They are also provided as individual [**STLs**](https://github.com/lhndo/LH-Stin
 
 
 >[!TIP]
-> Clips for holding T-nuts into position can be found among these parts, and can be positioned by inserting a hex key into the circular hole. 
+> Clips for holding T-nuts into position (from each side) can be found among these parts, and can be positioned by inserting a hex key into the circular hole. 
 
 ![nut clamp](Images/Guide/nut_clamp.jpg)
 
@@ -298,15 +298,16 @@ Screw Socket Head | M6 12mm | 2
 
 <br>  
 
-2. After these are square and fully tightened, preload the [required Square T-Nuts](#preloading-square-t-nuts) and attach the second Z extrusion.
+2. After these are square and fully tightened, preload the [required Square T-Nuts](#preloading-square-t-nuts) and attach the second Z extrusion.  
 
-<br>  
    
-3. Proceed with the rest of the preloaded Square T-Nuts and [insert the MGN 12H 250mm Z linear rails](#linear-rails).
+3. Proceed with the rest of the preloaded Square T-Nuts 
 
-<br>  
+4.  [Insert the MGN 12H 250mm Z linear rails](#linear-rails) **before attaching the top extrusion and closing the frame :exclamation:**
 
-4. Insert the top **3030 400mm** extrusion with its set of preloaded Square T-Nuts  
+
+
+5. Insert the top **3030 400mm** extrusion with its set of preloaded Square T-Nuts  
    - The top needs to be tightened in such a way that it keeps the previous squareness in place, and doesn't add any forces that would shift things out of alignment 
    - Do not use the top extrusion to bring things into alignment
 
