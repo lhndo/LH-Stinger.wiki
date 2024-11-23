@@ -116,7 +116,7 @@ FYSETC: https://github.com/lhndo/LH-Stinger/wiki/FYSETC-Kit
 
 * Please come back to this section whenever you ***permanently close both ends*** of an extrusion member 
 * You are not required to preload ***all*** the square nuts illustrated below before starting the assembly process
-* It often easier to attach the brackets and hardware to one of the extrusion member and then sliding it into the corresponding part (as illustrated in the [**Frame Assembly**](#frame-assembly) section below)
+* It is often easier to attach the brackets and hardware to one of the extrusion member and then sliding it into the corresponding part (as illustrated in the [**Frame Assembly**](#frame-assembly) section below)
 * Remember to insert the Z linear rails as [**instructed**](#linear-rails) before closing the frame
   
 
