@@ -370,10 +370,11 @@ Screw Socket Head | M6 12mm | 2
 
 
 1. Attach the square t-nuts loosely to the rail then slide the rail into the extrusion t-slot.  
+   Consult the CAD model for the number of screws and the spacing required for each rail type.
 
 <br>
 
-2. Use the printed guides for alignment and spacing to position the rails  
+1. Use the printed guides for alignment and spacing to position the rails  
  Mirror the exact steps, movements, and guide orientation on both sides to ensure a precise alignment between the matching rails.   
 
 <br>
