@@ -281,7 +281,8 @@ Screw Socket Head | M6 12mm | 2
 <br>
 
 1. Start with the main bottom **3090 - 400mm** extrusion and attach the left  **3060 - 400mm** Z extrusion.  
-    Check if the tapped holes at the ends match the required orientation.
+    :exclamation: Check if the tapped M8 holes at the ends match the required orientation.  
+
 
 <br>
 
