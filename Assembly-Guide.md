@@ -309,7 +309,7 @@ Screw Socket Head | M6 12mm | 2
 
 5. Insert the top **3030 400mm** extrusion with its set of preloaded Square T-Nuts  
    - The top needs to be tightened in such a way that it keeps the previous squareness in place, and doesn't add any forces that would shift things out of alignment 
-   - Do not use the top extrusion to bring things into alignment
+   - Do not use the top extrusion to bring things into alignment. Due to the stiffness of the brackets it can bend the aluminum frame.
 
 ![Nut Preloading](Images/Guide/ztop.png)
 
