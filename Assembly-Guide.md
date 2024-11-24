@@ -581,6 +581,7 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/de9015c6-8e80-4405-b488-a564
 
 > [!TIP] 
 > For ease of installation, you can pre-insert the small screw that attaches the stepper and secure it temporarily with a hex nut. This is later tightened into the stepper motor though the side access hole.  
+> If you missed this step, you can still insert it afterwards, but will require a bit of effort.
 
 ![](Images/Guide/y_screw.png)
 
