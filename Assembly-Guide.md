@@ -561,6 +561,11 @@ Screw Socket Head | M3 30mm | 3
 Screw Socket Head | M3 35mm | 2
 Screw Socket Head | M3 45mm | 1
 
+<br>
+
+:exclamation: Note:  
+*   The linear rails have to be inserted before mounting the second Y motor mount.
+*  Make sure to have the required pre-loaded square nuts in place before closing access to the extrusion channels 
 
 <br>
 
