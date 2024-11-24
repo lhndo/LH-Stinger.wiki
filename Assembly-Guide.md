@@ -593,6 +593,7 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/de9015c6-8e80-4405-b488-a564
 
 1. Insert the bearing into the mount  
 2. Attach the pulley to the shaft and _**leave a very small gap not to rub with the stepper motor's face**_  
+  Do not add threadlocker to the front stepper motor since the pulley will require to be loosened for the AWD Sync procedure
 
      - ![](Images/Guide/y_shaft.png)
 
