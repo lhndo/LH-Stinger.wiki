@@ -165,13 +165,24 @@ Printing on the bare CF plate works well with or without a bit of glue. It is re
 
 <br>
 
-
-### Wiring
+### E Driver Wiring
 
 * For ease of cable routing, on the EBOX side, instead of using the E plug from the sensor harness you can use the X1 plug from the motor harness to connect the E motor driver.  
 Then on the breakout board side you connect the E motor cable from the toolhead to the X1 port.
 
 <br>
+
+### Phaetus Dragon UHF
+
+* Due to the thickness of the heater wire sleeves it is recommended to mount the Dragon UHF hotend at 90 degrees for easier cable routing
+
+![](Images/Guide/uhf.png)
+
+
+<br>
+
+
+
 
 ### Resources
 
@@ -239,15 +250,17 @@ https://www.youtube.com/watch?v=q8tU_NEZK9g
 
 <hr>
 
-**Endstop microswitches pre-soldered to the cables**
+**Endstop microswitches**
 
-_The endstop wires have to be routed first though the endstop case, and then soldered to the microswitch_  
+_The endstop wires have to be routed first though the endstop case._  
 
 ![](Images/Guide/microwire.png)
 
 
 **Fix:**
-* Desolder the microswitches from the cable prior to endstop/probe assembly
+
+* Remove the crimps and thread the cable though the endstop mounts. Re-crimp after mounting the microswitch to the mount and measuring the required cable length. 
+
 
 <br>
 
