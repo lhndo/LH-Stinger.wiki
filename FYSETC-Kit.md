@@ -346,7 +346,7 @@ Perform this procedure on both Z and Z1 cables
 
 **Y Stop Cable 5V Source**
 
-_The Y Spot cable also functions as a 5V power supply to the breakout board. On the Spider, this is found on the Y_MAX port, Y_MIN supplying only 3.3V_  
+_The Y Stop cable also functions as a 5V power supply to the breakout board. On the Spider, this is found on the Y_MAX port, Y_MIN supplying only 3.3V_  
 
 ![](Images/Guide/fystop.png)
 
