@@ -189,7 +189,7 @@ _Image by Aavikkokettu_
 This will provide better hotend shielding and part cooling 
 https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/UHF_AUX_Aero_Diverter
 
-![]([Images/Guide/uhf.png](https://raw.githubusercontent.com/lhndo/LH-Stinger/refs/heads/main/User_Mods/Toolhead/UHF_AUX_Aero_Diverter/1.png))
+![](https://raw.githubusercontent.com/lhndo/LH-Stinger/refs/heads/main/User_Mods/Toolhead/UHF_AUX_Aero_Diverter/1.png)
 
 <br>
 
@@ -386,6 +386,8 @@ This issue can be solved by sourcing ground from a different place, closer to th
 <br>
 
 Note: if you experience other issues in regards to maintaining the hotend heating power at very high fan values, then it's recommended to install the [AUX Fan Aero Diverter](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/UHF_AUX_Aero_Diverter). This is required due to the large footprint of the heater block exposed to cooling.  
+
+
 
 <br>
 <br>
