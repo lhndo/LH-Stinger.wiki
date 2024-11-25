@@ -7,11 +7,11 @@
 - [Kit Notes](#kit-notes)
     - [PEI Sheet](#pei-sheet)
     - [Sherpa Mini](#sherpa-mini)
-    - [Wiring](#wiring-1)
+    - [E Driver Wiring](#e-driver-wiring)
+    - [Phaetus Dragon UHF](#phaetus-dragon-uhf)
     - [Resources](#resources)
 - [BOM Changes](#bom-changes)
 - [Issues](#issues)
-
 
 
 
