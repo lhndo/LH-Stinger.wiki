@@ -240,7 +240,9 @@ The Kit includes extra fasteners but you might need to supplement with a few of 
 
 <hr>
 
-**An error was found in the **Breakbeat Wiring Harness specifications V1.0**, which had the 2 Pin JST HX Fan connectors polarity flipped.**
+**An error was found in the **Breakbeat Wiring Harness specifications V1.0**, which had the 2 Pin JST HX Fan connectors polarity flipped.**  
+
+*This was due to the fact that Fysetc boards use reversed fan polarity and the harness ended up in a "double flip" situation when it's only meant as a passive passthrough*  
 
 **Fix:**
 
