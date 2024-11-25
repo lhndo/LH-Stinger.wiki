@@ -167,7 +167,7 @@ Printing on the bare CF plate works well with or without a bit of glue. It is re
 
 ### E Driver Wiring
 
-* For ease of cable routing, on the EBOX side, instead of using the E plug from the sensor harness you can use the X1 plug from the motor harness to connect the E motor driver.  
+* For ease of cable routing, on the EBox side, instead of using the E plug from the sensor harness you can use the X1 plug from the motor harness to connect the E motor driver.  
 Then on the breakout board side you connect the E motor cable from the toolhead to the X1 port.
 
 <br>
@@ -246,7 +246,7 @@ The Kit includes extra fasteners but you might need to supplement with a few of 
 
 **Fix:**
 
-**"Sensor" Wiring Harness:**  
+**"Sensor" Wiring Harness (EBox side):**  
 * De-pin the 2 Pin JST XH connectors with the following labels and flip the wires to match the orientation in the image below:  
  **Fan H**  ,  **Fan P**  (Not Aux)
 
