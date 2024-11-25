@@ -183,6 +183,16 @@ _Image by Aavikkokettu_
 <br>
 
 
+### UHF Aux Fan Aero Diverter
+
+* For UHF hotend variatnts it is recommended to use the Aux Aero diverter from User Mods
+This will provide better hotend shielding and part cooling 
+https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/UHF_AUX_Aero_Diverter
+
+![]([Images/Guide/uhf.png](https://raw.githubusercontent.com/lhndo/LH-Stinger/refs/heads/main/User_Mods/Toolhead/UHF_AUX_Aero_Diverter/1.png))
+
+<br>
+
 
 
 ### Resources
