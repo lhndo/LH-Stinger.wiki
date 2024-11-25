@@ -117,6 +117,9 @@ _Wiring Diagram:_
 
 :children_crossing: The following diagrams include the fixes noted in the [Issues](#issues) section below, and are compatible with the configuration found on this repository.
 
+[Diagram](Images/LH_Stinger_WIRING%20FYSETC.jpg)
+
+
 ![](Images/LH_Stinger_WIRING%20FYSETC.jpg)
 
 
