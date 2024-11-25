@@ -177,6 +177,7 @@ Then on the breakout board side you connect the E motor cable from the toolhead 
 * Due to the thickness of the heater wire sleeves it is recommended to mount the Dragon UHF hotend at 90 degrees for easier cable routing
 
 ![](Images/Guide/uhf.png)
+_Image by Aavikkokettu_
 
 
 <br>
