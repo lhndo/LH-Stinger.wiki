@@ -4,12 +4,14 @@
   - [Firmware](#firmware)
   - [Klipper](#klipper)
 - [Wiring](#wiring)
-- [Kit Notes](#notes)
+- [Kit Notes](#kit-notes)
     - [PEI Sheet](#pei-sheet)
     - [Sherpa Mini](#sherpa-mini)
+    - [Wiring](#wiring-1)
     - [Resources](#resources)
 - [BOM Changes](#bom-changes)
 - [Issues](#issues)
+
 
 
 
@@ -157,6 +159,14 @@ Printing on the bare CF plate works well with or without a bit of glue. It is re
 * Adjust the gearing backlash by unscrewing the left side of the motor and gently set the 8T gear against the POM gear.
 
 ![](Images/Guide/s3.png)
+
+<br>
+
+
+### Wiring
+
+* For ease of cable routing, on the EBOX side, instead of using the E plug from the sensor harness you can use the X1 plug from the motor harness to connect the E motor driver.  
+Then on the breakout board side you connect the E motor cable from the toolhead to the X1 port.
 
 <br>
 
