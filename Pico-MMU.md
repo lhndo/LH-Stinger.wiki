@@ -29,7 +29,7 @@ https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU
 Item | Quantity
 -|- 
 [EMAX ES3004 Servo](https://emaxmodel.com/products/emax-es3004-17g-3-5kg-0-13sec-23t-metal-gear-analog-servo-for-rc-airplane-es3104-upgrade)  | 1
-Nema 17 (LDO-1684AC 40cm) | 1
+Nema 17 (max 40mm length) | 1
 Steel D-Shaft 5mm x 72mm  | 2
 Bearing MR115  | 4
 Bearing MR83  | 3
@@ -305,7 +305,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 * You can also use the unit as a filament selector for single color prints. Make sure you assign the right filament/lane to the objects in the slicer (Select Object > Right Click > Change Filament) and the _SP_PRINT_START macro will automatically unload and load the right filament before starting the print.
 
-* The operational success of the MMU is highly dependent on the tip forming procedure. Make sure you experiment and adjust this to get consistent results, and that your tips are sharp when parked inside the hub and don't leave any filament blobs blocking the extruder tube past the gears. The user **_SP_TIP_FORM** macro can be found in the **sp_mmu.cfg** 
+* The operational success of the MMU highly dependent on the tip forming procedure. Make sure you experiment and adjust this to get consistent results, and that your tips are sharp when parked inside the hub and don't leave any filament blobs blocking the extruder tube past the gears. The user **_SP_TIP_FORM** macro can be found in the **sp_mmu.cfg** 
   * Verify your klipper [extruder] limits for extrude only moves and make sure they are set high enough to be able to perform fast moves
   * Use dry filament
   * Make sure your hotend is cooled properly and doesn't suffer from heat creep or clogs when moving hot filament inside the coldzone
