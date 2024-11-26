@@ -1206,11 +1206,15 @@ The addition of the breakout box changed things a bit.
 If you reached this stage in your build congratulations and many thanks for your patience and perseverance! 🎉
 
 I hope the Stinger serves you well, and you'll enjoy using it for your projects. 
-Before obsessing over fine details I recommend going though some daily prints, having fun with it and maybe not jumping straight away into exploring the absolute limits of the machine :) 
+Before obsessing over fine details I recommend going though some daily prints, having fun with it, and maybe not jumping straight away into exploring the absolute limits of the machine until gaining more experience with it :) 
 
 As a next step I recommend getting familiar with the following guides:
 
-[[Tuning]]
+[[Tuning]]  
 [[Macros]]
+
+Configurations, macros, themes and profiles can be found here: 
+ https://github.com/lhndo/LH-Stinger/tree/main/Config
+https://github.com/lhndo/LH-Stinger/tree/main/KITS/FYSETC/Klipper_Config_FYSETC
 
 <br>
