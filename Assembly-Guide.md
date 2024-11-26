@@ -885,6 +885,8 @@ Tip: To help dampening stray resonances originating from the bed cable you can u
 
 **The following steps are done off the printer**
 
+1. Prepare the Tensioner Block according to the [instructions](Toolhead#tensioner-block)
+
 1. Fold the belt and roughly measure or mark the length of the loop that would go inside the tensioner (the belt loop around the screw depicted in the image below). This will let you know when it's inserted all the way though.
 
 
@@ -1036,8 +1038,10 @@ _The M5 screws and the t-nuts depicted in the image below should be attached onl
 
 **Assembly Steps**
 
+:exclamation: It is recommended to have the [Toolhead](Toolhead) built and attached to the rail cart at this point and have it sit on a dummy plastic rail holder
+
 1. Preload the extrusion with two 2020 M5 square nuts on each side.
-2. Slide in the toolhead cart onto the rail, but do not attach it to the belt module 
+2. Slide in the toolhead cart with the toolhead onto the rail, but do not attach it to the belt module 
 3. Insert the X extrusion into the mounts
 4. Push the X belt into the bottom extrusion groove
 4. Check the left and right spacings to make sure they are even
@@ -1047,9 +1051,9 @@ _The M5 screws and the t-nuts depicted in the image below should be attached onl
 7. Attach the endstop mount. Leave a small gap on the left side to account for the extrusion tilt motion 
 8. Ensure that the screws sit on washers, and then tighten them in the following order: 1,4,2,3
    * ❗ The front 1,2 screws require a **medium-low torque**, while the rear ones, 3, 4, require a **low torque**. This is to ensure that the gantry can tilt freely without putting a lot of stress on the mounts
-9.  Insert the loose side of the belt into the tensioner module and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw.  
+9.  Insert the loose side of the belt into the [Tensioner Block](Toolhead#tensioner-block) and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw.  
   The toothed insert piece has a very thin wall so make sure the heat insert doesn't bulge out sideways. Try reheating it and pushing against a flat surface. Eventually sand the surface until it's flat.
-10. Attach the belt module to the toolhead with the two long screws
+10. Attach the Belt Module to the toolhead with the two long screws
 
 <br>
 
