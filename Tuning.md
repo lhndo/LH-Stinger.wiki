@@ -8,7 +8,6 @@
 - [Heater Calibration](#heater-calibration)
   - [PID](#pid)
   - [MPC](#mpc)
-- [Extruder Tension](#extruder-tension)
 - [Extruder Rotation Distance](#extruder-rotation-distance)
 - [Z Offset](#z-offset)
 - [Bed Tramming](#bed-tramming)
@@ -145,33 +144,7 @@ Bed:
 
 <br>
 
-# Extruder Tension
 
-Note: This procedure is a bit overkill. In general you can just tighten the tensioning knob at max, and then back off two turns on the Orbiter 2.0 :)
-
-![Extrusion Test](Images/Guide/extrusion_test.png)
-
-For this step we will use an in-air max flow test.  
-
-***Adjusting extruder tension***
-
-* Heat your hotend to the a temperature able to sustain a high flow extrusion rate (eg. PLA 235C+)
-* Tension your extruder screw at maximum, then back off a turn
-* Start increasing the extrusion feed rate until you find the exact point where the motor start skipping
-* Start backing off the screw the tension, and find the point where the motor stops skipping and starts slipping filament. You should be able to hear the grinding
-* Increase the tension a just tiny bit to be back into motor skipping zone
- Note that you might have to increase the feed rate as you lower the extruder tension  
-
-_Note: the procedure above might will have to be redone when using different filament types such as filled filaments._
-<br>
-
-For the **Orbiter 2.0** extruder, you should also check the following video for adjusting the filament guide and the gear alignment. Make sure not to set the exit filament guide to close to the gear otherwise you'll start seeing metal shavings under the extruder and inside the nozzle. 
-
-[Orbiter v2.0 filament path adjustment guide](https://www.youtube.com/watch?v=8vf_gY5Qg2o)
-
-
-
-<br>
 
 # Extruder Rotation Distance
 
@@ -218,7 +191,7 @@ Note: When printing with higher nozzle temperatures, reaching 300C, you will hav
 
 While the Z Tilt procedure takes care of the X bed to gantry alignment (to a certain point), the bed requires to be trammed on the Y axis for optimal bed flatness. This will ensure alignment between the bed plate and the direction of motion.  
 
-This procedure will require adjusting the cart mounts position and shimming the bed screws with washers, paper, or other materials that not creep under heat. Just ensure that the outer diameter of the shim is small enough not to damage the PI heater.
+This procedure will require adjusting the cart mounts position or shimming the bed screws with washers, paper, or other materials that not creep under heat. Just ensure that the outer diameter of the shim is small enough not to damage the PI heater.
 
 
 **Procedure**
@@ -228,11 +201,60 @@ This procedure will require adjusting the cart mounts position and shimming the 
 >The alignment between the left and right sides is done automatically by Z-Tilt procedure.
 >Ignore the values of the extreme corners as well. 
 
+
+
+#### Coarse Tune
+
 * Run a home and tilt process by using the "**QD HOME TILT**" macro
 * Generate a bed mesh
 
+<br>
 
-![Extrusion Test](Images/Guide/tram.png)
+If you encounter issues with Y deviances of 0.5mm or larger, those most probably stems from the alignment/twist of the rail cart mounts.
+
+In the example below the Points 1 and 2 are almost perfect, while points 3, and 4 display an extreme twist (>1mm).  
+One of the rail cart mounts is twisted compare to the rest of the assembly.
+
+![Bed Twist](Images/Guide/twist.png)
+
+
+
+* Grab the bed with both arms (front and back) on the side that displays twist and force it to twist in the opposite direction.
+* Generate a bed mesh again. If nothing change, you might have to loosen a bit the side screws of the mount to rail cart on that side.
+* Repeat the procedure until you get the the front and back into alignment in an acceptable range.
+* Tighten the cart mounts when done
+
+
+<br>
+
+An alternative quick and dirty method is by using the probe as a visual reference illustrated in the video below.
+
+
+
+<br>
+
+
+_If the bed twist comes back after some use, then it's most probably caused by the process of detaching printed parts off the bed by using extreme force. This can shift the cart mounts from their position and rotate the entire bed assembly._
+
+<br>
+
+
+**Before** (Twist caused by cart mounts)
+![Bed Tram Before](Images/Guide/tram_before.jpg)
+**After**
+![Bed Tram After](Images/Guide/tram_after.jpg)
+*Images by @abstractFlo*
+
+<br>
+
+#### Fine Tune
+
+The following procedure is meant for bringing the deviation range under 0.2 or 0.1mm 
+
+* Run a home and tilt process by using the "**QD HOME TILT**" macro
+* Generate a bed mesh
+
+![](Images/Guide/tram.png)
 
 * Looking at the Y axis, take note of the Z values of the points marked above (hover the mouse cursor over the points to read the values).
 * We want the Z values of the A1 and A2 points to match. The same with the B1 and B2 pair. 
@@ -280,40 +302,14 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 
 ### Troubleshooting 
 
-#### Extreme Twist or Y Tilt
 
-If you encounter issues with Y deviances of 1mm or larger, then the issue most probably stems from the alignment of the rail cart mounts.
-
-In the example below the Points 1 and 2 are almost perfect, while points 3, and 4 display an extreme twist (>1mm).  
-This comes from the rail cart mount which is twisted compare to the rest of the assembly.
-
-![Bed Twist](Images/Guide/twist.png)
-
-
-
-* Grab the bed with both arms (front and back) on the side that displays twist and force it to twist in the opposite direction.
-* Generate a bed mesh again. If nothing change, you might have to loosen a bit the side screws of the mount to rail cart on that side.
-* Repeat the procedure until you get the the front and back into alignment in an acceptable range.
-* Tighten the cart mounts when done
-
-_If the bed twist comes back after some use, then it's most probably caused by the process of detaching printed parts off the bed by using extreme force. This can shift the cart mounts from their position and rotate the entire bed assembly._
-
-<br>
-
-
-**Before** (Twist caused by cart mounts)
-![Bed Tram Before](Images/Guide/tram_before.jpg)
-**After**
-![Bed Tram After](Images/Guide/tram_after.jpg)
-*Images by @abstractFlo*
-
-<br>
 
 #### X Tilt Issues
 
-If the bed tilt is not satisfactory on the X axis (left to right), the you might need to adjust the **[z_tilt]** point locations in the quickdrawprobe.cfg file.  
-It is possible that the points sampled for Z Tilt are not ideal, and are in an area that is not flat.  
-In the latest Stinger configuration the sample points were moved more towards the center to avoid bowed edges which can give wrong tilt results.  
+* If the bed tilt is not satisfactory on the X axis (left to right), the you might need to adjust the **[z_tilt]** point locations in the quickdrawprobe.cfg file.  
+  It is possible that the points sampled for Z Tilt are not ideal, and are in an area that is not flat.  
+  In the latest Stinger configuration the sample points were moved more towards the center to avoid bowed edges which can give wrong tilt results.  
+* Another issue can be caused by the probe body touching the bed. Observe the probe during the X tilt calibration process. 
 
 
 <br>
