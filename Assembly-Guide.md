@@ -1038,9 +1038,9 @@ _The M5 screws and the t-nuts depicted in the image below should be attached onl
 
 **Assembly Steps**
 
-:exclamation: It is recommended to have the [Toolhead](Toolhead) built and attached to the rail cart at this point and have it sit on a dummy plastic rail holder
+:exclamation: It is recommended to have the [Toolhead](Toolhead) built and attached to the rail cart at this point and have it sitting on the dummy plastic rail holder
 
-1. Preload the extrusion with two 2020 M5 square nuts on each side.
+1. Preload the extrusion with two 2020 M5 square nuts on each side
 2. Slide in the toolhead cart with the toolhead onto the rail, but do not attach it to the belt module 
 3. Insert the X extrusion into the mounts
 4. Push the X belt into the bottom extrusion groove
