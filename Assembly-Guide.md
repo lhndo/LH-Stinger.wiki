@@ -1002,7 +1002,7 @@ Screw Socket Head | M5 12mm | 1
       - ![](Images/Guide/xpulley.png)
   7. Secure the screws of the stepper motor
   8. Temporarily insert the X extrusion into the mount and check for clearance between the pulley and the extrusion end
-  9.  Attach the Double Shear insert while making sure it clears all the inner components and tighten it
+  9.  Insert the bearing into the the Double Shear insert and place it into the mount while making sure it aligns with the bottom screw hole, it clears all the inner components, and the belt can travel freely
  
   
   <br>
@@ -1042,12 +1042,14 @@ _The M5 screws and the t-nuts depicted in the image below should be attached onl
 4. Push the X belt into the bottom extrusion groove
 4. Check the left and right spacings to make sure they are even
 5. Press down the extrusion to ensure that it sits flat, then pull it towards the front so it's aligned against with mount's front wall
-6. Loosely attach the screws. We want the extrusion to be able to tilt freely
+6. Loosely attach the screws. We want the extrusion to be able to tilt freely.  
+   Tilting the printer towards the back might help the screws grab into the T-nuts.
 7. Attach the endstop mount. Leave a small gap on the left side to account for the extrusion tilt motion 
-7. Ensure that the screws sit on washers, and then tighten them in the following order: 1,4,2,3
+8. Ensure that the screws sit on washers, and then tighten them in the following order: 1,4,2,3
    * ❗ The front 1,2 screws require a **medium-low torque**, while the rear ones, 3, 4, require a **low torque**. This is to ensure that the gantry can tilt freely without putting a lot of stress on the mounts
-8. Insert the loose side of the belt into the tensioner module and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw
-9. Attach the belt module to the toolhead with the two long screws
+9.  Insert the loose side of the belt into the tensioner module and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw.  
+  The toothed insert piece has a very thin wall so make sure the heat insert doesn't bulge out sideways. Try reheating it and pushing against a flat surface. Eventually sand the surface until it's flat.
+10. Attach the belt module to the toolhead with the two long screws
 
 <br>
 
