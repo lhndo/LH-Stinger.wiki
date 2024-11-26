@@ -1002,7 +1002,7 @@ Screw Socket Head | M5 12mm | 1
       - ![](Images/Guide/xpulley.png)
   7. Secure the screws of the stepper motor
   8. Temporarily insert the X extrusion into the mount and check for clearance between the pulley and the extrusion end
-  9.  Insert the bearing into the the Double Shear insert and place it into the mount while making sure it aligns with the bottom screw hole, it clears all the inner components, and the belt can travel freely
+  9.  Insert the bearing into the the Double Shear piece and place it into the mount while making sure it aligns with the bottom screw hole, it clears all the inner components, and the belt can travel freely. The bearing should not ride on the face of the pulley. 
  
   
   <br>
