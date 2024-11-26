@@ -991,7 +991,7 @@ Screw Socket Head | M5 12mm | 1
   1. Preload the four rail cart screws thought the round opening.
   2. Screw the mount to the cart by using the hex key access holes from the right side.
   3. Insert the hex nut into the side opening of the Z belt clamp
-  4. Attach the Z belt (6mm width) and tighten the securing screw that goes into the hex nut. 
+  4. Attach the Z belt and tighten the securing screw that goes into the hex nut. 
      * This screw is only intended for extra safety. Tensioning it at a high torque will crack the part.
      * At this step of the process you might need to trim the Z belt precisely
   5. Insert the X belt loop into the mount
