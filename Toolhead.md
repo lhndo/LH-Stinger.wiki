@@ -47,7 +47,7 @@ Washer | M3 7x0.5mm | 2
 
 <br>
 
-:exclamation: It is recommended to build the toolhead off the printer and mounted onto the rail cart detached from the linear rail, sitting on a dummy plastic rail piece (part of Other Parts.3mf).  
+:exclamation: It is recommended to fully build the toolhead off the printer and mounted onto the rail cart detached from the linear rail, sitting on a dummy plastic rail piece (part of Other Parts.3mf).  
 
 <br>
 
