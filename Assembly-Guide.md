@@ -1206,11 +1206,11 @@ The addition of the breakout box changed things a bit.
 If you reached this stage in your build congratulations and many thanks for your patience and perseverance! 🎉
 
 I hope the Stinger serves you well, and you'll enjoy using it for your projects. 
-Before obsessing over fine details I recommend going though some daily prints and having fun with it. Maybe don't jump straight into exploring the absolute limits of the machine :) 
-This printer excels in its motion path quality at high speeds and I was never meant as a 3D benchy 
+Before obsessing over fine details I recommend going though some daily prints, having fun with it and maybe not jumping straight away into exploring the absolute limits of the machine :) 
 
 As a next step I recommend getting familiar with the following guides:
 
 [[Tuning]]
 [[Macros]]
 
+<br>
