@@ -1213,8 +1213,8 @@ As a next step I recommend getting familiar with the following guides:
 [[Tuning]]  
 [[Macros]]
 
-Configurations, macros, themes and profiles can be found here: 
- https://github.com/lhndo/LH-Stinger/tree/main/Config
-https://github.com/lhndo/LH-Stinger/tree/main/KITS/FYSETC/Klipper_Config_FYSETC
+Configurations, macros, themes and profiles can be found here:  
+https://github.com/lhndo/LH-Stinger/tree/main/Config  
+https://github.com/lhndo/LH-Stinger/tree/main/KITS/FYSETC/Klipper_Config_FYSETC  
 
 <br>
