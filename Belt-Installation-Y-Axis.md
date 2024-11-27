@@ -39,7 +39,7 @@ Screw Countersunk | M3 10mm | 2
 
 >[!TIP]
 >
->* The rear belt clamp can be installed before mounting the carriage onto the mounts
+>* It is easier to install the rear belt clamp and the belt before mounting the carriage onto the mounts, so do so if you haven't done so already.
 >
 >* To pull the belt though the carriage hole once the carriage is installed, you can insert a narrow piece of tape though the carriage hole and then tape it on both sides of the belt to pull it though.  
   Pull the belt though.
