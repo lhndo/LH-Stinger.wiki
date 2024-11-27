@@ -183,7 +183,8 @@ _* To be updated_
 
 <br>
 
-* The main wire loom is secured with a zip tie though the holes in the cable guide 
+* The main wire loom is secured with a zip tie though the holes in the cable guide    
+  It is easier to install it by having the outer insert piece loose
 
 ![hinge](Images/Guide/eboxzip.png)
 
