@@ -864,6 +864,10 @@ Screw Button Head | M3 6mm | 2
 
 <br>
 
+The Cable Relief printed piece is optional, and if you'd like, you can zip tie the cable loom directly to the CF relief part. 
+
+<br>
+
 ![](Images/Guide/bedcable.png)
 
 Tip: To help dampening stray resonances originating from the bed cable you can use a some PVC tape to cover the arm surface that contacts the bed carriage. 
