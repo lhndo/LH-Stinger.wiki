@@ -89,7 +89,7 @@ Screw Socket Head | M3 40mm | 1
 
 <br>
 
-- Sand flat the mating area of the tensioner block
+- Sand flat the mating area of the tensioner block and clean any hanging bridges, or obstructions from inside the cavity which holds the sliding toothed block. 
   
 ![](Images/Guide/sandx.png)  
 

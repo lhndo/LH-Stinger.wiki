@@ -9,9 +9,12 @@
     - [Sherpa Mini](#sherpa-mini)
     - [E Driver Wiring](#e-driver-wiring)
     - [Phaetus Dragon UHF](#phaetus-dragon-uhf)
+    - [UHF Aux Fan Aero Diverter](#uhf-aux-fan-aero-diverter)
+    - [ADXL](#adxl)
     - [Resources](#resources)
 - [BOM Changes](#bom-changes)
 - [Issues](#issues)
+
 
 
 
@@ -194,6 +197,14 @@ https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/UHF_AUX_Aero_Di
 <br>
 
 
+### ADXL
+
+The Fysetc Nozzle ADXL doesn't get permanently mounted on the Toolhead Tensioner Block like the base Stinger variant.  
+It is meant to be nozzle mounted only during the X axis resonance testing procedure.   
+
+When testing the Y axis, it is mounted on the [**FYSETC Nozzle ADXL Bed Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Fysetc%20Nozzle%20ADXL%20Bed%20Mount%20-%20%40LH), which is also included in the **Other Parts.3mf**  plate
+
+<br>
 
 ### Resources
 

@@ -1052,8 +1052,8 @@ _The M5 screws and the t-nuts depicted in the image below should be attached onl
 8. Ensure that the screws sit on washers, and then tighten them in the following order: 1,4,2,3
    * ❗ The front 1,2 screws require a **medium-low torque**, while the rear ones, 3, 4, require a **low torque**. This is to ensure that the gantry can tilt freely without putting a lot of stress on the mounts
 9.  Insert the loose side of the belt into the [Tensioner Block](Toolhead#tensioner-block) and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw.  
-  The toothed insert piece has a very thin wall so make sure the heat insert doesn't bulge out sideways. Try reheating it and pushing against a flat surface. Eventually sand the surface until it's flat.
-10. Attach the Belt Module to the toolhead with the two long screws
+  The toothed insert piece has a very thin wall so make sure the heat insert doesn't bulge out sideways. Try reheating it and pushing against a flat surface. Eventually sand the surface until it's flat. 
+1.  Attach the Belt Module to the toolhead with the two long screws
 
 <br>
 
