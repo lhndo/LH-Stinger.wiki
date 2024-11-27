@@ -42,13 +42,14 @@ Links can be found on the [BOM page](https://docs.google.com/spreadsheets/d/1s8u
 
 **Steps:**
 
-- Clean the mating surfaces very well using Isopropyl Alcohol.
-- Prepare a couple of screws, washers, clamps and Vaseline 
-- Place the carriages over each other an trace the overlapping area with a pen or marker (white)
-- Add a thin layer of epoxy to one of the areas. 
-- Position the pieces together precisely and clamp them.
-- Add Vaseline to the screws as an epoxy release agent, and secure the plates together, while double checking for alignment
-- Leave to cure according to the instructions.
+1. Clean the mating surfaces very well using Isopropyl Alcohol.
+2. Prepare a couple of screws, washers, clamps and Vaseline 
+3. Place the carriages over each other an trace the overlapping area with a pen or marker (white)
+4. Apply a very thin layer of epoxy to one of the areas. 
+5. Position the pieces together precisely and clamp them. Make sure they are positioned the right way as illustrated above!
+5. Add Vaseline to the screws as an epoxy release agent, and secure the plates together, while double checking for alignment.  
+Tip: You can take a glob of Vaseline on a paper towel and dunk the screws in as you place them. Don't worry about the overspill
+6. Leave to cure according to the instructions
 
 ![](Images/Log/c_b.jpg) 
 
