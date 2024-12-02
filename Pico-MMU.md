@@ -16,9 +16,13 @@
 
 # LH Stinger - Pico MMU
 
-https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU
+GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU
+
+**CAD:** [**Online CAD Viewer**](http://tiny.cc/lhs-pico-mu)
 
 ![alt text](https://github.com/lhndo/LH-Stinger/blob/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20@LH/Assets/1.png?raw=true)
+
+
 
 
 <br>
@@ -60,10 +64,10 @@ Screw Countersunk M3 8mm  | 1
 * 3 perimeters, 95% infill - It is highly recommended to use the print settings included in the Orca files 
 * Make sure your extrusion multiplier is spot on. The tolerances are very small so print some parts and check for fitting. 
 * Some slight post processing might be needed.
-* The Idler arms have to be printed top face down on a smooth sheet (not textured PEI) 
+* :exclamation: The Idler arms have to be printed top face down on a smooth sheet (not textured PEI) 
 
-The assembly uses two small **TPU** 2mm tabs for pushing force. 
-Rubber or silicone patches might also work instead.  
+The assembly uses two small **TPU** 2mm tabs for pushing force.   
+Rubber or silicone patches cut from random household items might also work.  
 
 
 <br>
@@ -319,4 +323,4 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 <br>
 
 * Timer too close error
-  *  Make sure to have your sensor wired to a pin that has a hardware pullup. On a Fysetc Spider these can be found on the Z Max, Z Min ports. The BTT Octopus Pro all of the endstops are pulled up.  
+  *  :exclamation:  Make sure to have your sensor wired to a pin that has a hardware pullup. On a Fysetc Spider these can be found on the Z Max, Z Min ports. The BTT Octopus Pro all of the endstops are pulled up.  
