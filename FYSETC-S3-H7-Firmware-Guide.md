@@ -107,7 +107,9 @@ And then **[Build + FLash] (4)**
 
 <br>
 
-5. Quit KIAUH, reset the board and then run: `ls /dev/serial/by-id/*` and `lsusb` 
+5. Quit KIAUH and reset the board. If you flashed for a serial UART connection, please remove the USB and reconnect the UART cable.
+   
+6.  Run: `ls /dev/serial/by-id/*` and `lsusb` (for USB connection) 
 
    - If the firmware flashing process was successful then you should see the following device listed:
 
