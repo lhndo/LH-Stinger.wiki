@@ -124,16 +124,23 @@ _Wiring Diagram:_
 
 ![](Images/LH_Stinger_WIRING%20FYSETC.jpg)
 
+<br>
 
 **LH Stinger - FYSETC Spider 3.0 H7 HV**
 
+https://github.com/FYSETC/FYSETC-SPIDER-H7
+
+<br>
+
 ![](Images/Guide/spider.png)
+
+<br>
 
 **LHS Breakbeat**
 
 ![](Images/Guide/breakbeat_ref.png)
 
-**Breakout Wiring Harness**
+**FYSETC Breakout Wiring Harness**
 
 ![](Images/LHS%20Breakbeat%20-%20Wiring%20Harness%20-%20FYSETC.png)
 
