@@ -165,7 +165,14 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 1. Place the files above in your config directory and add `[include sp_mmu.cfg]` to your **printer.cfg** below any other macro includes  
 (This renames the base RESUME macro)
 
-2. Edit **sp_mmu.cfg** and configure your hardware settings and user variables
+2. Adjust the following parameters in your **printer.cfg** to allow for fast retractions during the tip forming procedure
+   If your extruder is not capable of these speeds, then set them to the maximum it can reach
+
+```
+[extruder] 
+max_extrude_only_velocity: 120
+max_extrude_only_accel: 2800
+```
 
 <br>
 
@@ -392,7 +399,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
   * Cam not applying enough pressure
      *  Insert a TPU tab that has a higher hardness
      *  Layer CA glue on the cam tips to increase their radius
-     *  Layer some of tape (kapton) on the top smooth surface of the arm
+     *  Add a layer or two of tape (kapton) on the top smooth surface of the arm
      *  Print the optional arms with increased dimensions (+0.2mm)  
        
   *  Cam applying too much pressure and jamming the servo
