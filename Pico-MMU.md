@@ -101,9 +101,9 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Spool%20Hold
 
 <br>
 
-### Other Parts 
+### Accessories 
 
-GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Other%20Parts%20-%20%40LH
+GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%20-%20%40LH
 
 
 
