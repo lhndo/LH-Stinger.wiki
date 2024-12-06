@@ -35,7 +35,7 @@ If it is already mounted then proceed with no. 1. below.*
   
     -![](Images/FFirm/jump.png)
 
-3. Connect the board to the PI with a USB C cable. 
+3. Connect the board to the PI (USB C cable on the board side, USB A on the PI side) 
 
 <br>
 
