@@ -405,7 +405,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
   *  Cam applying too much pressure and jamming the servo
      *  Gently sand the tip of the cam until the desired force is achieved
 
-Note: new setups     
+*Note: New builds might require a bit of time for the parts and tolerances to settle in place*   
 
-* **Timer too close error**
+* **Klipper: Timer too close error**
   *  :exclamation:  Make sure to have your sensor wired to a pin that has a hardware pullup. On a Fysetc Spider these can be found on the Z Max, Z Min ports. The BTT Octopus Pro all of the endstops are pulled up.  
