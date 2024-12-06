@@ -2,15 +2,22 @@
 - [LH Stinger - Pico MMU](#lh-stinger---pico-mmu)
   - [BOM](#bom)
   - [Print](#print)
-  - [Assembly](#assembly)
+  - [Options](#options)
+    - [Filament Hub](#filament-hub)
+    - [Spool Holder](#spool-holder)
+    - [Other Parts](#other-parts)
+- [Assembly](#assembly)
 - [Software](#software)
   - [Klipper](#klipper)
+- [Setup and Calibration](#setup-and-calibration)
   - [Macros](#macros)
+    - [TESTS](#tests)
+    - [OPERATIONS](#operations)
+    - [SET](#set)
   - [Slicer](#slicer)
     - [Orca Slicer](#orca-slicer)
-- [Setup and Calibration](#setup-and-calibration)
 - [Tips](#tips)
-- [Troubleshoot](#troubleshoot)
+- [Troubleshooting](#troubleshooting)
 
 <br>
 
@@ -25,23 +32,21 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU
 
 
 
-<br>
-
 
 ## BOM
 
 Item | Quantity
 -|- 
-[EMAX ES3004 Servo](https://emaxmodel.com/products/emax-es3004-17g-3-5kg-0-13sec-23t-metal-gear-analog-servo-for-rc-airplane-es3104-upgrade)  | 1
-Nema 17 (max 40mm length) | 1
-Steel D-Shaft 5mm x 72mm  | 2
-Bearing MR115  | 4
-Bearing MR83  | 3
-BMG Drive Gear  | 3
-PTFE Tube 4mm OD, 3mm ID  | 1
-ECAS 4 Collet  | 6
-Kevlar or Low Stretch Braided Fishing Line ~0.3mm | 1
-Heat Insert M3 4x5mm  | 17
+[EMAX ES3004 Servo](https://s.click.aliexpress.com/e/_Dev5Qlb) [(EMAX)](https://emaxmodel.com/products/emax-es3004-17g-3-5kg-0-13sec-23t-metal-gear-analog-servo-for-rc-airplane-es3104-upgrade)  | 1
+[Nema 17](https://s.click.aliexpress.com/e/_DDhtjPj) (max 40mm length) | 1
+[Steel D-Shaft 5mm x 72mm](https://s.click.aliexpress.com/e/_DEqV7oV)  | 2
+[Bearing MR115](https://s.click.aliexpress.com/e/_DeqGPvP)  | 4
+[Bearing MR83](https://s.click.aliexpress.com/e/_DDpZxF7)  | 3
+[BMG Drive Gear](https://s.click.aliexpress.com/e/_DErKaQz)  | 3
+[PTFE Tube 4mm OD, 3mm ID](https://s.click.aliexpress.com/e/_DCqpjY5)  | 1
+[ECAS 4 Collet](https://s.click.aliexpress.com/e/_DBXcy4h)  | 6
+[Kevlar or Low Stretch Braided Fishing Line](https://s.click.aliexpress.com/e/_DdfdWYt) ~0.4mm | 1
+[Heat Insert M3 4x5mm](https://s.click.aliexpress.com/e/_Dci6SvT)  | 17
 Screw Cap Head M3 10mm  | 2
 Screw Cap Head M3 22mm  | 2
 Screw Cap Head M3 30mm  | 2
@@ -53,9 +58,11 @@ Screw Countersunk M3 8mm  | 1
 
 **Notes:**
 *You will also need a free stepper driver on your mainboard, or an ERCF EASY BRD or EBB42 board*  
-*A filament hub and a toolhead filament sensor is also required* 
+*[A filament hub and a toolhead filament sensor is also required](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH)*
 
 <br>
+
+
 
 ## Print
 
@@ -72,7 +79,40 @@ Rubber or silicone patches cut from random household items might also work.
 
 <br>
 
-## Assembly
+
+## Options
+
+### Filament Hub 
+
+GitHub: 
+* *Orbiter 2* - https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH
+
+
+![](Images/MMU/o2_hub.png)
+
+<br>
+
+### Spool Holder 
+
+GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Spool%20Holder%20-%20%40LH
+
+
+![](Images/MMU/spool.png)
+
+<br>
+
+### Other Parts 
+
+GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Other%20Parts%20-%20%40LH
+
+
+
+![](Images/MMU/parts.png)
+
+
+<br>
+
+# Assembly
 
 
 **CAD:** [**Online CAD Viewer**](http://tiny.cc/lhs-pico-mu)
@@ -128,6 +168,41 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 2. Edit **sp_mmu.cfg** and configure your hardware settings and user variables
 
 <br>
+
+
+# Setup and Calibration
+
+
+
+<br>
+
+1. Set up your pins corresponding to your hardware in **sp_mmu.cfg**
+2. Use **SP_TEST_SERVO** and **SP_FORCE_MOVE_LANE** macros to verify that the motors are functional
+3. Calibrate the servo engagement angles then the rotation distance of the stepper motor
+4. Calibrate the distance variables according to your setup from **sp_mmu.cfg**   
+   It is recommended to leave the speeds as set by default for now 
+5. Go though the macros and test their operation in the order listed in the **Macros** section below
+
+More information is outlined in the comments included in the configuration file. 
+
+<br>
+
+**Servo Pinout**
+
+![](Images/MMU/servo.png)
+
+<br>
+
+
+
+
+*Note: The filament tips breaks off at the transition point between the coldzone and the hotzone*
+
+![](Images/MMU/toolhead.png)
+
+
+<br>
+
 
 ## Macros
 
@@ -290,18 +365,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 <br>
 
 
-# Setup and Calibration
 
-<br>
-
-....
-
-*The filament tips breaks off at the transition point between the coldzone and the hotzone*
-
-![](Images/MMU/toolhead.png)
-
-
-<br>
 
 # Tips
 
@@ -318,9 +382,23 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 * If printing the same material type then equalize your material temperature presets between filaments. Otherwise the hotend will have to heat up and cool down between changes. 
 
 
-# Troubleshoot
+<br>
+
+# Troubleshooting
 
 <br>
 
-* Timer too close error
+* **Not enough pressure on the lane selectors**
+  * Cam not applying enough pressure
+     *  Insert a TPU tab that has a higher hardness
+     *  Layer CA glue on the cam tips to increase their radius
+     *  Layer some of tape (kapton) on the top smooth surface of the arm
+     *  Print the optional arms with increased dimensions (+0.2mm)  
+       
+  *  Cam applying too much pressure and jamming the servo
+     *  Gently sand the tip of the cam until the desired force is achieved
+
+Note: new setups     
+
+* **Timer too close error**
   *  :exclamation:  Make sure to have your sensor wired to a pin that has a hardware pullup. On a Fysetc Spider these can be found on the Z Max, Z Min ports. The BTT Octopus Pro all of the endstops are pulled up.  
