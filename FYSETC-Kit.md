@@ -136,9 +136,19 @@ https://github.com/FYSETC/FYSETC-SPIDER-H7
 
 <br>
 
+![](Images/h7_pinout.png)
+
+<br>
+
 **LHS Breakbeat**
 
 ![](Images/Guide/breakbeat_ref.png)
+
+<br>
+
+![](Images/Guide/bbpcb.png)
+
+<br>
 
 **FYSETC Breakout Wiring Harness**
 
