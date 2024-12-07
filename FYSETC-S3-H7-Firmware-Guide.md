@@ -108,6 +108,8 @@ And then **[Build + FLash] (4)**
 <br>
 
 5. Quit KIAUH and reset the board. If you flashed for a serial UART connection, please remove the USB and reconnect the UART cable.
+
+<br>
    
 6.  Run: `ls /dev/serial/by-id/*` and `lsusb` (for USB connection) 
 
@@ -119,3 +121,16 @@ And then **[Build + FLash] (4)**
 <br>
 
 *P.S. Remember to switch the 5V power jumper back if needed*
+
+
+# Troubleshooting
+
+### UART Connection Not Established on Raspberry Pi
+
+  - Run `sudo apt-get remove brtty` to remove a possible brtty serial conflict
+  - Launch the raspi configuration `sudo raspi-config` 
+    - Select “Interface Options” > “Serial Port” to enable UART, then answer Yes to Serial HW and No to Serial Console if asked
+  - Enter `sudo nano /boot/cmdline.txt`
+  - Delete "console=serial10,115200" if present
+  - Reboot `sudo reboot now` 
+
