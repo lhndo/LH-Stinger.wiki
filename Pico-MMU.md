@@ -81,15 +81,25 @@ The assembly uses two small 2mm **TPU** tabs for pushing force.
 If you don't have access to TPU then you can substitute them with some rubber or silicone patches.  
 
 
-
+<br>
 
 ## Options
+
+### 4 Lane Version
+
+An *untested* four lane version is now available.  
+Requires two 90mm+ D-Shafts, an extra BMG extruder gear, and two ECAS Collets.
+
+Printed parts and CAD available on [GitHub](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU)
+
+![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Assets/3.png)
 
 ### Filament Hub 
 
 GitHub: 
 * *Orbiter 2* - https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH
 
+* A four lane version is available on [LH Stinger Discord](https://discord.gg/EzssCfnEDS) for now
 
 ![](Images/MMU/o2_hub.png)
 
