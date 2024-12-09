@@ -45,20 +45,21 @@ Screw Countersunk | M3 10mm | 2
 
 ## Y Belt Routing
 
-1. Attach the rear Y belt clamp to the carriage 
+1. Attach the Y belt and rear clamp to the carriage with two M3 8mm Button Head screws.
+
+![](Images/Guide/yclamp.png)
+
 
 >[!TIP]
 >
->* It is easier to install the rear belt clamp and the belt before mounting the carriage onto the mounts, so do so if you haven't done it already.
->
->* To pull the belt though the carriage hole once the carriage is installed, you can insert a narrow piece of tape though the carriage hole and then tape it on both sides of the belt to pull it though.  
+>* If you already routed the belt prior to this, then you can insert a narrow piece of tape though the carriage hole and then tape it on both sides of the belt to pull it though.  
 > Pull the belt though.
 
 ![](Images/Log/c_e.jpg)
 
 <br>
 
-2. Route the belt though the back motor mount, under the extrusion, and then out of the front motor mount.
+1. Route the belt though the back motor mount, under the extrusion, and then out of the front motor mount.
 
 ![](Images/Guide/ybeltloop.png)
 
