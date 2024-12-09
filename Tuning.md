@@ -354,6 +354,7 @@ If the probe reaches one of the holes it might not to trigger and will cause a t
 * The ADXL **Y axis bed mount** is secured with double sided mounting tape which should be very strong and thin <= 0.1mm. 
   * When testing the Y axis, the ADXL cable should be taped on the bed as  well (using regular tape)
 
+![](Images/Guide/bed_adxl.png)
 
 * When setting up **Resonance Testing**, the primary objective is to gather accurate and repeatable data. One crucial parameter to tune is the **"accel_per_hz"** which determines the intensity of vibrations during testing. This adjustment helps elevate the resonating peak above the noise floor level, revealing the system's true resonating frequency. Typically, stiffer or heavier systems require higher excitation to generate a peak resonant frequency. 
 
