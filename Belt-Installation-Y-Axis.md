@@ -1,4 +1,11 @@
 
+- [Assembly](#assembly)
+- [Y Belt Routing](#y-belt-routing)
+- [Y Belt Tool](#y-belt-tool)
+- [Y Tensioner Installation Procedure](#y-tensioner-installation-procedure)
+- [Belt Tension](#belt-tension)
+
+
 
 ##  Assembly
 
@@ -29,12 +36,14 @@ Screw Countersunk | M3 10mm | 2
 
 ![](Images/Guide/tensioners.JPEG)
 
+
 - Attach a screw to the hex nut and push it inside the tensioner (right). Some force might be needed.
 
 ![](Images/Guide/screw.png)
 
 <br>
 
+## Y Belt Routing
 
 
 >[!TIP]
@@ -42,18 +51,30 @@ Screw Countersunk | M3 10mm | 2
 >* It is easier to install the rear belt clamp and the belt before mounting the carriage onto the mounts, so do so if you haven't done it already.
 >
 >* To pull the belt though the carriage hole once the carriage is installed, you can insert a narrow piece of tape though the carriage hole and then tape it on both sides of the belt to pull it though.  
-  Pull the belt though.
+> Pull the belt though.
 
 ![](Images/Log/c_e.jpg)
 
 <br>
 
-[**Y Belt Tool**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Other/) - For Setup and Tightening
-<br>
-- One side helps with pre-tensioning the belt and securing the nuts in place for attaching the top tensioning plate
-- The other side is helps aligning the hex key for tensioning the belt with the bed mounted  
+* Route the belt though the back motor mount, under the extrusion, and then back out of the front motor.
+
+![](Images/Guide/ybeltloop.png)
 
 <br>
+
+## Y Belt Tool
+
+* *The parts for this tool are found in the **Other Parts.3mf***
+
+The **Y Belt Tool** is used for attaching the top tensioning plate on the front belt loop and for securing the nuts in place during the installation.  
+It also helps pre-tensioning the belt which is necessary due to the short travel of the tensioning block and the high tension required for the belt.
+
+Orientated the opposite way it helps tensioning the belt while the bed is mounted on the printer by guiding the hex key though its channels towards the tensioning screws.
+
+<br>
+
+
 
 **Hardware**
 | Item                          | Quantity |
@@ -69,12 +90,15 @@ Screw Countersunk | M3 10mm | 2
 
 ![](Images/Guide/y_tensioner.jpg)
 
+![](Images/Guide/ybelttoolcross.png)
+
 <br>
 
-#### Procedure
+## Y Tensioner Installation Procedure
 
 - Loosen the grub screws of the front Y stepper motor pulley
-- Insert the hex nuts into the tensioning tool and set it in possible
+- Insert the hex nuts into the Y Belt Tool next to the magnets
+- Slide the Y Belt Tool under the carriage so that the hex nuts align with the screw holes for the tensioning mechanism
     - If it's blocked by the carriage, lift the front of the carriage a bit until it clears it 
 
 
@@ -128,7 +152,7 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/a9d31df6-dd9f-4abd-b3e7-d25a
 
 <br>
 
-### Belt Tension
+## Belt Tension
 
  * Please refer to the **[Tuning Guide](Tuning#Belt-Tension)** for setting the belt tension and stepper sync.
 
