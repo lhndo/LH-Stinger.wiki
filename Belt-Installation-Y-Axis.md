@@ -101,7 +101,7 @@ Orientated the opposite way, it helps tensioning the belt with the bed mounted o
 <br>
 
 - Loosen the grub screws of the front Y stepper motor pulley
-- Insert the hex nuts into the Y Belt Tool next to the magnets
+- :exclamation: **Insert the two M3 hex nuts into the Y Belt Tool next to the magnets**
 - Slide the Y Belt Tool under the carriage so that the hex nuts align with the screw holes for the tensioning mechanism
     - If it's blocked by the carriage, lift the front of the carriage a bit until it clears it 
 
