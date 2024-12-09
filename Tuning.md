@@ -38,7 +38,7 @@
 - Loosen up the front motor pulley grub screws 
 - Insert the [Y belt tool](https://github.com/lhndo/LH-Stinger/wiki/Belt-Installation-Y-Axis) with the tensioning side towards the bed (check for markings on the tool) and under the carriage.  
   - Note: the bed doesn't have to be removed
-- Insert the hex key into the tool channels until it reaches the tensioning screw and tighten/loosen them progressively.  
+- Insert the hex key into the tool channels until it reaches the tensioning screw and tighten/loosen both screws progressively.  
   - Adjust while verifying the belt frequency 
 - Finish by tightening the pulley grub screws or by running the stepper sync procedure. 
 
@@ -296,10 +296,9 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 > <br>
 > Putting some effort into this process can give good results. The CF plate assembly can be very forgiving to tramming, and maintains the same flatness during heat cycles due to the very low thermal expansion of the CFRP characteristics.   
 >
-> <br>
 > :exclamation: Do not get carried away with this process right after setting up the printer. Parts need to settle down and you might have to do other adjustments that might require removing the bed plate. Aim for something satisfactory and come back and redo this process later on.  
 > Things can become frustrating trying to reach perfection. Take a break, do some prints, and come back to at some later date.  
-> 
+
 
 <br>
 
@@ -334,7 +333,7 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 ![](Images/bed_size.png)
 
 :exclamation: For safety reasons it is recommended to patch the screw holes with some squares of kapton tape.   
-If the probe reaches that hole it might not to trigger and crash into the bed.
+If the probe reaches one of the holes it might not to trigger and will cause a toolhead crash into the bed.
 
 ![](Images/Guide/kapton.png)
 
