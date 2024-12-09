@@ -45,6 +45,7 @@ Screw Countersunk | M3 10mm | 2
 
 ## Y Belt Routing
 
+1. Attach the rear Y belt clamp to the carriage 
 
 >[!TIP]
 >
@@ -57,7 +58,7 @@ Screw Countersunk | M3 10mm | 2
 
 <br>
 
-* Route the belt though the back motor mount, under the extrusion, and then back out of the front motor.
+2. Route the belt though the back motor mount, under the extrusion, and then out of the front motor mount.
 
 ![](Images/Guide/ybeltloop.png)
 
@@ -67,10 +68,9 @@ Screw Countersunk | M3 10mm | 2
 
 * *The parts for this tool are found in the **Other Parts.3mf***
 
-The **Y Belt Tool** is used for attaching the top tensioning plate on the front belt loop and for securing the nuts in place during the installation.  
-It also helps pre-tensioning the belt which is necessary due to the short travel of the tensioning block and the high tension required for the belt.
+The **Y Belt Tool** is used for attaching the top tensioning plate on the front belt loop and for securing the nuts in place during the installation. It is also used for pre-tensioning the belt. This is necessary due to the short travel of the tensioning block and the high tension required.
 
-Orientated the opposite way it helps tensioning the belt while the bed is mounted on the printer by guiding the hex key though its channels towards the tensioning screws.
+Orientated the opposite way, it helps tensioning the belt with the bed mounted on the printer by guiding the hex key though its channels towards the tensioning screws.
 
 <br>
 
@@ -95,6 +95,10 @@ Orientated the opposite way it helps tensioning the belt while the bed is mounte
 <br>
 
 ## Y Tensioner Installation Procedure
+
+*In the following steps we will be attaching the front belt loop to the carriage, pre-tensioning the belt, and securing the tensioner mechanism.*
+
+<br>
 
 - Loosen the grub screws of the front Y stepper motor pulley
 - Insert the hex nuts into the Y Belt Tool next to the magnets
