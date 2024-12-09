@@ -120,7 +120,8 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/01562589-4b69-44e2-9192-d635
 
 <br>
 
-- Insert the adjustable belt clamp (make sure the screws are flush with hex nuts)
+- Insert the adjustable belt tensioning block.  
+  - :exclamation: Make sure the screws are set inside it and  are flush with hex nuts on the back side!
 - Secure the top plate 
 
 
@@ -130,7 +131,7 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/227d3983-90fa-44c6-971e-ab92
 
 - Remove the tensioning tool
 - Move the carriage back and adjust the belt tension by using the two screws in adjustable clamp
-   - Note: You don't have to use the tensioning like I do in the video. That side of the tool is mainly intended for tensioning with the bet attached.
+   - Note: You don't have to use the tensioning like I do in the video. That side of the tool is mainly intended for tensioning with the bed attached.
 
 https://github.com/lhndo/LH-Stinger/assets/42773937/a9d31df6-dd9f-4abd-b3e7-d25a2c7de683
 
