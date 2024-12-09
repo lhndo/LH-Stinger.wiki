@@ -123,7 +123,8 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/01562589-4b69-44e2-9192-d635
 
 - Insert the adjustable belt tensioning block.  
   - :exclamation: Make sure the screws are set inside it and  are flush with hex nuts on the back side!
-- Secure the top plate 
+- Secure the top plate
+  - The M3 10mm Countersunk screws have a very small tolerance so you might need to push down hard for them to grab onto the hex nuts underneath the carriage 
 
 
 https://github.com/lhndo/LH-Stinger/assets/42773937/227d3983-90fa-44c6-971e-ab9281ccc1b5
