@@ -295,7 +295,7 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 >
 > <br>
 > Putting some effort into this process can give good results. The CF plate assembly can be very forgiving to tramming, and maintains the same flatness during heat cycles due to the very low thermal expansion of the CFRP characteristics.   
->
+
 > :exclamation: Do not get carried away with this process right after setting up the printer. Parts need to settle down and you might have to do other adjustments that might require removing the bed plate. Aim for something satisfactory and come back and redo this process later on.  
 > Things can become frustrating trying to reach perfection. Take a break, do some prints, and come back to at some later date.  
 
