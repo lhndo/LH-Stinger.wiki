@@ -36,8 +36,10 @@
 
 - Move the carriage all the way to the back 
 - Loosen up the front motor pulley grub screws 
-- Insert the tensioning aid tool
-- Adjust the screws while verifying the belt frequency 
+- Insert the [Y belt tool](https://github.com/lhndo/LH-Stinger/wiki/Belt-Installation-Y-Axis) with the tensioning side towards the bed (check for markings on the tool) and under the carriage.  
+  - Note: the bed doesn't have to be removed
+- Insert the hex key into the tool channels until it reaches the tensioning screw and tighten/loosen them progressively.  
+  - Adjust while verifying the belt frequency 
 - Finish by tightening the pulley grub screws or by running the stepper sync procedure. 
 
 <br>
@@ -295,7 +297,7 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 > Putting some effort into this process can give good results. The CF plate assembly can be very forgiving to tramming, and maintains the same flatness during heat cycles due to the very low thermal expansion of the CFRP characteristics.   
 >
 > <br>
-> Do not get carried away with this process right after setting up the printer. Parts need to settle down and you might have to do other adjustments that might require removing the bed plate. Aim for something satisfactory and come back and redo this process later on.  
+> :exclamation: Do not get carried away with this process right after setting up the printer. Parts need to settle down and you might have to do other adjustments that might require removing the bed plate. Aim for something satisfactory and come back and redo this process later on.  
 > Things can become frustrating trying to reach perfection. Take a break, do some prints, and come back to at some later date.  
 > 
 
@@ -321,7 +323,7 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 
 
 **Calibration**
-1. Home the printer and move the toolhead manually to the bed origin (left front).
+1. Home the printer and move the toolhead manually using the dashboard controls to the bed origin (left front).
 2. Compare the values to the reference origin (X18, Y38) used here
 3. If they differ, then add those offsets to the min/max X,Y values below in the `[bed_mesh]`  section of **quickdrawprobe.cfg** 
 4. Run a **BED_MESH_CALIBRATE** to test your configuration while holding your hand on the `EMERGENCY STOP`
@@ -331,7 +333,8 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 
 ![](Images/bed_size.png)
 
-For safety reasons it is recommended to patch the screw holes with some squares of kapton tape. 
+:exclamation: For safety reasons it is recommended to patch the screw holes with some squares of kapton tape.   
+If the probe reaches that hole it might not to trigger and crash into the bed.
 
 ![](Images/Guide/kapton.png)
 
@@ -340,29 +343,37 @@ For safety reasons it is recommended to patch the screw holes with some squares 
 # Resonance Testing
 
 >[!Note]
->To streamline your Resonance Testing process, it's recommended to utilize [**ResHelper**](https://github.com/lhndo/ResHelper).  
->A ResHelper [**accel_per_hz branch**](https://github.com/lhndo/ResHelper/tree/accel_per_hz) is available, allowing dynamic adjustment of the acceleration per hertz value during testing without the need to modify configurations or restart Klipper.
+>To streamline your Resonance Testing process, it's recommended to utilize [**ResHelper**](https://github.com/lhndo/ResHelper).
+>
+> The following guide was updated to make use of the new **sweeping vibrations resonance test** from Klipper.
+> This produces more consistent readings with less tuning required.
 
+
+#### Things to know
+
+* The X axis is tested with the ADXL probe mounted on the toolhead while the Y axis uses the provided bed mounts (part of **Other Parts.3mf**).
+* The ADXL **Y axis bed mount** is secured with double sided mounting tape which should be very strong and thin <= 0.1mm. 
+  * When testing the Y axis, the ADXL cable should be taped on the bed as  well (using regular tape)
 
 
 * When setting up **Resonance Testing**, the primary objective is to gather accurate and repeatable data. One crucial parameter to tune is the **"accel_per_hz"** which determines the intensity of vibrations during testing. This adjustment helps elevate the resonating peak above the noise floor level, revealing the system's true resonating frequency. Typically, stiffer or heavier systems require higher excitation to generate a peak resonant frequency. 
 
-  The initial values in the LH Stinger configuration (adxl_pico.cfg) serve as a good starting point, calibrated based on empirical testing considering the weight and stiffness of each axis. Ensure to comment/uncomment the relevant code section based on the axis under measurement.
+  The initial values in the LH Stinger configuration (adxl.cfg) serve as a good starting point, calibrated based on empirical testing considering the weight and stiffness of each axis.
 
-  **X Axis** - accel_per_hz: 80  
-  **Y Axis** - accel_per_hz: 180
+The most optimal accel_per_hz values found for the sweeping test are the following:
 
-  Aim for graphs displaying peaks around the following values:
+  **X Axis** - accel_per_hz: 60  
+  **Y Axis** - accel_per_hz: 90
 
-   **X Axis** PSD > **8** on **1e4** scale  
-   **Y Axis** PSD >  **1** on **1e5** scale
+:exclamation: Aim for graphs displaying peaks above **1e5 Power Spectral Density** (PSD) scale.
+If the result is lower, the graph might display totally false data, so always check for this!
+
 
 | ![](https://github.com/lhndo/LH-Stinger/raw/main/Images/X.png)  | ![](https://github.com/lhndo/LH-Stinger/raw/main/Images/Y.png)  |
 |---|---|
 
-* If the peak intensity is not achieved, increment the "accel_per_hz" value by 10 and monitor the peak progression. Once stable data is obtained, and no significant differences are observed with further increments, consider reducing the value while monitoring the vibration percentage (vibr%) of the ZV curve. Find a sweet spot where measurements are ideal, and vibration intensity doesn't introduce stray resonances. The ZV values are the most useful ones to compare between measurement.
-
 After establishing a baseline measurement workflow, proceed with tuning or debugging your system.
+If the results are inconclusive, please use the included configuration defaults in the mean time.
 
 ### Tuning
 
@@ -380,10 +391,12 @@ The list below contains what I found to be the most important points to address 
 ### Tips
 
 * Run the steppers in steppersfast.cfg configuration mode. This ensures that torque is not a bottleneck when it comes to overcoming issues such as binding.
-  * Note: The final IS values should be measured and set according to the settings used, respectively, steppers.cfg and steppersfast.cfg.
+  * Note: The final input shaping values should be measured and set according to the settings used, respectively, steppers.cfg and steppersfast.cfg. The input shaping parameters are set inside those files.
   *  Increasing stepper motor current (torque) also results in an increase of peak resonant frequency.
+  *  If you encounter overheating warnings you can slightly reduce the stepper driver current and keep the drivers disabled for cool down between tests. 
+  *   You can use the "FORCE SET POS" macro if you need to reset the printer and you want to test again from the same location without homing. This macro force sets the axis homed to the position from the adxl configuration. Just remember to disable steppers afterwards. 
 
-* If you have issues triggering resonances in the 1e5 scale range even after increasing accel_per_hz (180-220 range), try increasing the tension of the Y belt to 120HZ and re-sync steppers.
+* If you have issues triggering resonances in the 1e5 scale range even after increasing accel_per_hz (120+), try increasing the tension of the Y belt to 120HZ and re-sync steppers.
 
 * If further debugging is needed, then you can run the **VIBRATION TEST** macro at the problematic peak frequencies and start holding parts around the printer to find the sources of stray resonances. 
 Please see the [resonance_holder] section in printer.cfg. 
