@@ -295,9 +295,9 @@ If you experience a large amount of twist, please check the **Extreme Twist** in
 >
 > <br>
 > Putting some effort into this process can give good results. The CF plate assembly can be very forgiving to tramming, and maintains the same flatness during heat cycles due to the very low thermal expansion of the CFRP characteristics.   
-
-> :exclamation: Do not get carried away with this process right after setting up the printer. Parts need to settle down and you might have to do other adjustments that might require removing the bed plate. Aim for something satisfactory and come back and redo this process later on.  
-> Things can become frustrating trying to reach perfection. Take a break, do some prints, and come back to at some later date.  
+>  
+> :exclamation: **Do not get carried away with this process right after setting up the printer. Parts need to settle down and you might have to do other adjustments that might require removing the bed plate. Aim for something satisfactory and come back and redo this process later on.**  
+> **Things can become frustrating trying to reach perfection. Take a break, do some prints, and come back to at some later date.**  
 
 
 <br>
@@ -389,11 +389,11 @@ The list below contains what I found to be the most important points to address 
 
 ### Tips
 
-* Run the steppers in steppersfast.cfg configuration mode. This ensures that torque is not a bottleneck when it comes to overcoming issues such as binding.
-  * Note: The final input shaping values should be measured and set according to the settings used, respectively, steppers.cfg and steppersfast.cfg. The input shaping parameters are set inside those files.
+* Run the steppers in **steppersfast.cfg** configuration mode. This ensures that torque is not a bottleneck when it comes to overcoming issues such as binding.
+  * Note: The final input shaping values should be measured and set according to the settings used, respectively, **steppers.cfg** and **steppersfast.cfg**. The input shaping parameters are set inside those files.
   *  Increasing stepper motor current (torque) also results in an increase of peak resonant frequency.
   *  If you encounter overheating warnings you can slightly reduce the stepper driver current and keep the drivers disabled for cool down between tests. 
-  *   You can use the "FORCE SET POS" macro if you need to reset the printer and you want to test again from the same location without homing. This macro force sets the axis homed to the position from the adxl configuration. Just remember to disable steppers afterwards. 
+  *   You can use the "**FORCE SET POS**" macro if you need to reset the printer and you want to test again from the same location without homing. This macro force sets the axis homed to the position from the adxl configuration. Just remember to disable steppers afterwards. 
 
 * If you have issues triggering resonances in the 1e5 scale range even after increasing accel_per_hz (120+), try increasing the tension of the Y belt to 120HZ and re-sync steppers.
 
