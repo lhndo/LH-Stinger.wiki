@@ -1,32 +1,27 @@
 
-- [Assembly](#assembly)
+- [Y Belt Clamp](#y-belt-clamp)
 - [Y Belt Routing](#y-belt-routing)
 - [Y Belt Tool](#y-belt-tool)
+- [Y Belt Tensioner](#y-belt-tensioner)
 - [Y Tensioner Installation Procedure](#y-tensioner-installation-procedure)
 - [Belt Tension](#belt-tension)
 
 
 
-##  Assembly
+##  Y Belt Clamp
 
 <br>
 
-**Belt Clamp**
+**Hardware**
 
 | Type | Item  |  Quantity |
 |---|---|---|	
 Hex Nut |  M3 | 2
 Screw Button Head| M3 8mm | 2
 
-**Belt Tensioner**
+<br>
 
-| Type | Item  |  Quantity |
-|---|---|---|	
-Hex Nut |  M3 | 4
-Screw Button Head | M3 12mm | 2
-Screw Countersunk | M3 10mm | 2
-
- 
+**Assembly**
 
 <br>
 
@@ -37,9 +32,7 @@ Screw Countersunk | M3 10mm | 2
 ![](Images/Guide/tensioners.JPEG)
 
 
-- Attach a screw to the hex nut and push it inside the tensioner (right). Some force might be needed.
 
-![](Images/Guide/screw.png)
 
 <br>
 
@@ -59,7 +52,7 @@ Screw Countersunk | M3 10mm | 2
 
 <br>
 
-1. Route the belt though the back motor mount, under the extrusion, and then out of the front motor mount.
+2. Route the belt though the back motor mount, under the extrusion, and then out of the front motor mount.
 
 ![](Images/Guide/ybeltloop.png)
 
@@ -81,12 +74,13 @@ Orientated the opposite way, it helps tensioning the belt with the bed mounted o
 | Item                          | Quantity |
 |-------------------------------|----------|
 | Heat Insert M3 Short 5x4      | 2        |
-| Nut Hex M3                    | 7        |
+| Nut Hex M3                    | 5        |
 | Magnet 6x3mm                  | 2        |
 | Screw Button Head M3 20mm     | 2        |
 | Screw Socket Head M3 40mm     | 1        |
 
 <br>
+
 
 
 ![](Images/Guide/y_tensioner.jpg)
@@ -95,7 +89,34 @@ Orientated the opposite way, it helps tensioning the belt with the bed mounted o
 
 <br>
 
+
+## Y Belt Tensioner 
+
+**Hardware**
+
+| Type | Item  |  Quantity |
+|---|---|---|	
+Hex Nut |  M3 | 2 + 2 (placed into the Y Belt Tool)
+Screw Button Head | M3 12mm | 2
+Screw Countersunk | M3 10mm | 2 (for the Top Tensioner Plate)
+
+<br>
+
+**Assembly**
+
+1. Attach a screw to the hex nut and push it inside the tensioner (right). Some force might be needed and you can use a long screw to guide them in.
+
+![](Images/Guide/screw.png)
+ 
+
+2. Insert the two M3 12mm Button Head screws and make sure their ends are flush with hex nuts on the back side
+
+![](Images/Guide/ytensblock.png)
+
+<br>
+
 ## Y Tensioner Installation Procedure
+
 
 *In the following steps we will be attaching the front belt loop to the carriage, pre-tensioning the belt, and securing the tensioner mechanism.*
 
@@ -144,16 +165,22 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/a9d31df6-dd9f-4abd-b3e7-d25a
 <br>
 
 >[!TIP]
-> * A piece of Kapton tape can be added on top of the tensioner block to ease the movement and apply more pressure.  
-> * A strip of PVC tape can be added on the CF carriage where the back of the belt touches to increase pressure and friction.   
+> * If you have belt slipping issues, then a strip of Kapton tape can be added on top of the tensioner block to ease the movement and apply more pressure.  
+> * A strip of PVC tape can also be added on the CF carriage where the back of the belt touches to increase pressure and friction.   
 > 
 > ![](Images/Guide/tensionkapt.png)
 >
-> * Due to the heat proximity of the assembly, it is highly recommended to replace the printed top tensioner plate with a ~1.5mm drilled PCB (FR4) plate, or aluminum. Make sure the screws have enough clearance from the heater, not to damage it and cause a short.
+
+<br>
+
+<br>
+
+>[!TIP]
+> * Due to the heat proximity of the assembly, it is highly recommended to replace the printed top tensioner plate with a ~1.5mm drilled scrap PCB (FR4) plate, or aluminum. Make sure the screws have enough clearance from the heater, not to damage it and cause a short.
 >
 > ![](Images/Guide/bed_tens_plate.jpg)
 >
->A custom FR4 PCB Plate design can be found in [User_Mods: Y Tensioner PCB Retailer Plate](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Printer/Y%20Tensioner%20PCB%20Retainer%20Plate%20-%20%40LH) 
+> * A custom FR4 PCB Plate design can be found in [User_Mods: Y Tensioner PCB Retailer Plate](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Printer/Y%20Tensioner%20PCB%20Retainer%20Plate%20-%20%40LH) 
 >
 >![](https://raw.githubusercontent.com/lhndo/LH-Stinger/main/User_Mods/Printer/Y%20Tensioner%20PCB%20Retainer%20Plate%20-%20%40LH/Assets/1.png)
 
@@ -161,6 +188,7 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/a9d31df6-dd9f-4abd-b3e7-d25a
 
 ## Belt Tension
 
- * Please refer to the **[Tuning Guide](Tuning#Belt-Tension)** for setting the belt tension and stepper sync.
+ * The recommended belt tension is 118hz
+ * Please refer to the **[Tuning Guide](Tuning#Belt-Tension)** for recommendations on the belt tensioning procedure and syncing the Y stepper motors
 
 <br>
