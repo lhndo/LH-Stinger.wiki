@@ -148,8 +148,8 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 3. Loop the wires over the CAM pulley as shown in the CAD assembly
 4. Close both sides of the assembly which holds the bearings in place
 5. Install the printed CAM alignment guide that sets the 0 position
-6. Power on the stepper and set the angle to 0 (it is usually 0 when it receives power)
-7. Roll the first pulley while bringing it closer to the servo shaft.
+6. Power on the servo and set the angle to 0 (it is usually 0 when it receives power)
+7. Roll the wire on the first servo pulley while bringing it closer to the servo shaft.
 8. With the string tensioned, insert the pulley into the geared shaft
 9. Repeat the procedure with the second pulley
 10. Finish by tightening the screw that holds the pulley stack onto the servo shaft  
