@@ -27,9 +27,9 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU
 
 **CAD:** [**Online CAD Viewer**](http://tiny.cc/lhs-pico-mu)
 
+**Videos:** https://www.youtube.com/@LemurHaze/
+
 ![alt text](https://github.com/lhndo/LH-Stinger/blob/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20@LH/Assets/1.png?raw=true)
-
-
 
 
 
