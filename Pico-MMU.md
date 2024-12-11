@@ -132,7 +132,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 
 
-![](Images/MMU/parts.png)
+![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Accessories%20-%20%40LH/Assets/2.png)
 
 
 <br>
