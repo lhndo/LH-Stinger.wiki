@@ -94,12 +94,11 @@ Printed parts and CAD available on [GitHub](https://github.com/lhndo/LH-Stinger/
 
 ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Assets/3.png)
 
-### Filament Hub 
+### Filament Hub and Sensor 
 
 GitHub: 
-* *Orbiter 2* - https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH
+* *Orbiter V2.0, V2.5 (3-4 lanes)* - https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH
 
-* A four lane version is available on [LH Stinger Discord](https://discord.gg/EzssCfnEDS) for now
 
 ![](Images/MMU/o2_hub.png)
 
@@ -114,6 +113,19 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Spool%20Hold
 
 <br>
 
+### BTT EBB42 Board Mount  
+
+#### by [Nick1](https://www.printables.com/@Nick1)
+
+Printables: https://www.printables.com/model/1083174-mmu-multi-material-upgrade
+
+
+
+![](Images/MMU/ebb.png)
+
+
+<br>
+
 ### Accessories 
 
 GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%20-%20%40LH
@@ -124,6 +136,9 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 
 <br>
+
+
+
 
 # Assembly
 
@@ -189,29 +204,39 @@ max_extrude_only_accel: 2800
 
 <br>
 
+# Hardware
 
-# Setup and Calibration
+* Set up your pins corresponding to your hardware in **sp_mmu.cfg**
+
+The [provided configuration](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Klipper) and the wiring example below is for a [**BTT EBB42**](https://s.click.aliexpress.com/e/_DlhszCV) board connected to a Raspberry Pi though USB and being fed 24V from the PSU
+
+![](Images/MMU/ebb_wiring.png)
+
+*Diagram by Nick1*
+
+If you plan running the same board, it is then recommended to download the **EBB42 Board Mount**
+by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.printables.com/model/1083174-mmu-multi-material-upgrade
+
+<br>
+
+
+
+# Calibration
 
 
 
 <br>
 
-1. Set up your pins corresponding to your hardware in **sp_mmu.cfg**
-2. Use **SP_TEST_SERVO** and **SP_FORCE_MOVE_LANE** macros to verify that the motors are functional
-3. Calibrate the servo engagement angles then the rotation distance of the stepper motor
-4. Calibrate the distance variables according to your setup from **sp_mmu.cfg**   
+1. Use **SP_TEST_SERVO** and **SP_FORCE_MOVE_LANE** macros to verify that the motors are functional
+2. Calibrate the servo engagement angles then the rotation distance of the stepper motor
+3. Calibrate the distance variables according to your setup from **sp_mmu.cfg**   
    It is recommended to leave the speeds as set by default for now 
-5. Go though the macros and test their operation in the order listed in the **Macros** section below
+4. Go though the macros and test their operation in the order listed in the **Macros** section below
 
 More information is outlined in the comments included in the configuration file. 
 
 <br>
 
-**Servo Pinout**
-
-![](Images/MMU/servo.png)
-
-<br>
 
 
 
