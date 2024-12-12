@@ -1147,10 +1147,12 @@ Screw Socket Head| M3 12mm | 1
 Note: The printed microswitch mounts have sacrificial bridges on the backside M2 screw holes. Break those before installation.  
 
 1. Test if the microswitch fits into the mount. If stuck, there are backside holes built into the mounts to push the microswitch back out.
-2. Insert two cables though the mount channels (I did it though the cable exit towards the microswitch socket)
+2. Insert two cables though the mount channels (try threading them from either side, whichever is easier depending on the mount)
 3. Solder the outside pins of the microswitch to the cable. The polarity doesn't matter since the microswitch just closes or opens the circuit
 4. Insert the microswitch into the mount and attach the M2 screws (if the mount has holes and your microswitch holes are 2mm diameter)
 5. Zip tie the cable to the mount
+6. Test the continuity with a multimeter to verify that the microswitch is working properly
+7. Cut the wires to [length](https://github.com/lhndo/LH-Stinger/wiki/Breakout-Box#printer-cable-lengths) and crimp them
 
 
 <br>
