@@ -3,13 +3,16 @@
   - [BOM](#bom)
   - [Print](#print)
   - [Options](#options)
-    - [Filament Hub](#filament-hub)
+    - [4 Lane Version](#4-lane-version)
+    - [Filament Hub and Sensor](#filament-hub-and-sensor)
     - [Spool Holder](#spool-holder)
-    - [Other Parts](#other-parts)
+    - [BTT EBB42 Board Mount](#btt-ebb42-board-mount)
+    - [Accessories](#accessories)
 - [Assembly](#assembly)
 - [Software](#software)
   - [Klipper](#klipper)
-- [Setup and Calibration](#setup-and-calibration)
+- [Hardware](#hardware)
+- [Calibration](#calibration)
   - [Macros](#macros)
     - [TESTS](#tests)
     - [OPERATIONS](#operations)
@@ -97,7 +100,7 @@ Printed parts and CAD available on [GitHub](https://github.com/lhndo/LH-Stinger/
 ### Filament Hub and Sensor 
 
 GitHub: 
-* *Orbiter V2.0, V2.5 (3-4 lanes)* - https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH
+* *[Orbiter V2.0, V2.5](https://s.click.aliexpress.com/e/_oop9Ovv)* - 3, 4 Lanes Hub or Standalone Filament Sensor - https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH
 
 
 ![](Images/MMU/o2_hub.png)
@@ -270,10 +273,10 @@ More information is outlined in the comments included in the configuration file.
 ### TESTS 
 
 `SP_TEST_SERVO`
-Allows you to manually move the angle of the cam shaft to find the point where it engages with maximum force for each lane. Keep an eye it transitions smoothly between lanes and doesn't get stuck.  
+Allows you to manually move the angle of the cam shaft to find the point where it engages with maximum force for each lane. Keep an eye it transitions smoothly between lanes, doesn't get stuck or makes noises while trying to hold position. This might damage your servo.  
 
 `SP_TEST_MMU`
-Tests each lane is succession by moving the filament in an out for a tiny bit. Good for testing the mechanical operation of the unit stand alone
+Tests each lane in succession by moving the filament in an out for a tiny bit. Good for testing the mechanical operation of the unit stand alone
 
 `SP_TEST_LOAD_UNLOAD_EXTRUDER`
 Tests both operations in sequence between the HUB and the extruder
