@@ -103,7 +103,7 @@ GitHub:
 * *[Orbiter V2.0, V2.5](https://s.click.aliexpress.com/e/_oop9Ovv)* - 3, 4 Lanes Hub or Standalone Filament Sensor - https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH
 
 
-![](Images/MMU/o2_hub.png)
+![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH/Assets/3.png)
 
 <br>
 
