@@ -445,6 +445,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
        
   *  Cam applying too much pressure and jamming the servo
      *  Gently sand the tip of the cam until the desired force is achieved
+     *  In the slicer, move the arms -0.2mm on Z under the bed surface and reprint them. This will space them farther away from the cams
 
 *Note: New builds might require a bit of time for the parts and tolerances to settle in place*   
 
