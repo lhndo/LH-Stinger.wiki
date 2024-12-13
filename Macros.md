@@ -200,9 +200,9 @@ The _**MAX_FAN**_ dropdown contains a extensive links of controls that can overr
 
 #### QMODE
 
-Quiet mode which can be toggled during print, or by setting QUIETMODE=1 in the slicer print start parameters.   
+Quiet mode which can be toggled during print, by setting QUIETMODE=1 in the slicer print start parameters, or by choosing the print profile named "Quiet"   
 
-The default behaviour can be configured in **mymacros.cfg**
+The default behavior can be configured **mymacros.cfg**
 
 Sets:
 * Part fan capped at 50%
@@ -241,7 +241,7 @@ If not using the provided [**LH Stinger- Orca Profiles**](https://github.com/lhn
 Machine Start G-Code:  
 
 `
-PRINT_START_LHS BED=[bed_temperature_initial_layer_single] HOTEND=[nozzle_temperature_initial_layer] AUTOMESH=1 AUTOPURGE=1 QUIETMODE=0
+PRINT_START_LHS BED=[bed_temperature_initial_layer_single] HOTEND=[nozzle_temperature_initial_layer] AUTOMESH=1 AUTOPURGE=1 QUIETMODE={if print_preset =~ /.*Quiet.*/ }1{else}0{endif}
 `
 
 Machine End G-Code: 
