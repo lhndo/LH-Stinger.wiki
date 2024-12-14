@@ -9,6 +9,8 @@
     - [BTT EBB42 Board Mount](#btt-ebb42-board-mount)
     - [Accessories](#accessories)
 - [Assembly](#assembly)
+  - [MMU Unit](#mmu-unit)
+  - [Filament Sensor](#filament-sensor)
 - [Software](#software)
   - [Klipper](#klipper)
 - [Hardware](#hardware)
@@ -145,6 +147,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 # Assembly
 
+## MMU Unit
 
 **CAD:** [**Online CAD Viewer**](http://tiny.cc/lhs-pico-mu)
 
@@ -182,6 +185,29 @@ https://github.com/user-attachments/assets/9c9595f5-44c6-4c4d-97ec-6a70c5e83886
 
 
 For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
+
+<br>
+
+
+## Filament Sensor
+
+1. Solder the wires to the outer microswitch pins (polarity does not matter)
+   - It is recommended to have the top wire (further from the microswitch button) shorter
+   - Ensure that the exposed part of the cable is not longer than the surface of contact
+2. Set the 4mm bearing ball into the hole
+3. Push the microswitch with the protrusion inside the ball bearing hole. 
+   - Align the cables so they would exit though the top, and route the lower (black) wire behind the pins
+4. Position the cables to line up with the hole formed by the door
+5. With the microswitch sitting flush on the opposite side, slide the door between the microswitch and the hub body compressing everything inside
+6. Secure the door with a M2 8mm Button Head screw
+7. Insert a zip tie though the holes to act as a cable strain relief
+  
+
+
+![](Images/MMU/hub_sensor.png)
+
+8. Use a multimeter and a strand of filament to test the triggering function 
+9. Crimp the wires, attach a JST connector and plug it into an endstop port which has a hardware pull-up
 
 <br>
 
