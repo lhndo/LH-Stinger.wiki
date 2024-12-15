@@ -93,7 +93,7 @@ If you don't have access to TPU then you can substitute them with some rubber or
 ### 4 Lane Version
 
 An *untested* four lane version is now available.  
-Requires two [90mm+ D-Shafts](https://s.click.aliexpress.com/e/_onQyB9d), an extra BMG extruder gear, and two ECAS Collets.
+Requires two [5mmx90mm+ D-Shafts](https://s.click.aliexpress.com/e/_onQyB9d) (or source a single 180mm and cut it in half), an extra BMG extruder gear, and two ECAS Collets.
 
 Printed parts and CAD available on [GitHub](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU)
 
