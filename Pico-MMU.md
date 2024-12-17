@@ -15,14 +15,18 @@
   - [Klipper](#klipper)
 - [Hardware](#hardware)
 - [Calibration](#calibration)
-  - [Macros](#macros)
+  - [MMU Calibration](#mmu-calibration)
+  - [Distance Calibration](#distance-calibration)
+  - [Testing](#testing)
+- [Macros](#macros)
     - [TESTS](#tests)
     - [OPERATIONS](#operations)
     - [SET](#set)
-  - [Slicer](#slicer)
-    - [Orca Slicer](#orca-slicer)
+- [Slicer Setup](#slicer-setup)
+  - [Orca Slicer](#orca-slicer)
 - [Tips](#tips)
 - [Troubleshooting](#troubleshooting)
+- [FAQ](#faq)
 
 <br>
 
@@ -253,24 +257,33 @@ by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.print
 # Calibration
 
 
+## MMU Calibration
 
 <br>
 
-1. Use **SP_TEST_SERVO** and **SP_FORCE_MOVE_LANE** macros to verify that the motors are functional
-2. Calibrate the servo engagement angles then the rotation distance of the stepper motor
-3. Calibrate the distance variables according to your setup from **sp_mmu.cfg**   
-   It is recommended to leave the speeds as set by default for now 
-4. Go though the macros and test their operation in the order listed in the **Macros** section below
+1. Use **SP_TEST_SERVO** and **SP_TEST_MMU** macros to verify that the motors are functional
+2. Calibrate the servo engagement angles by using **SP_TEST_SERVO** 
+3. Calibrate the extruder rotation distance by using **SP_FORCE_MOVE_LANE**
 
-More information is outlined in the comments included in the configuration file. 
 
 <br>
 
 
+## Distance Calibration
 
 
+1. Pick a reference point such as the top the filament hub
+2. Cut a piece of filament long enough to cover the distance to the nozzle and remove the PTFE tubes
+3. Manually insert the filament strand and measure the following distances from your reference point
+   1. **Distance to the filament sensor trigger point**
+   2. **Distance to the extruder gears**
+4. Heat up to hotend and manually insert the piece of filament down to the nozzle until filament comes out of the nozzle (hold the extruder lever open)
+   1. Quickly pull the filament strand out and measure the **distance from the melted tip to your reference point**
+5. Use the previously measured distances to determine the distance variables set in **sp_mmu.cfg**   
 
-*Note: The filament tips breaks off at the transition point between the coldzone and the hotzone*
+<br>
+
+*Note: The filament tips usually breaks off at the transition point between the coldzone and the hotzone*
 
 ![](Images/MMU/toolhead.png)
 
@@ -278,7 +291,16 @@ More information is outlined in the comments included in the configuration file.
 <br>
 
 
-## Macros
+## Testing
+
+
+
+* Go though the **Macros** section below and test their operation in the order listed.
+* More information is outlined in the comments included in the configuration file. 
+
+<br>
+
+# Macros
 
 
 ![](Images/MMU/macros.png)
@@ -386,11 +408,11 @@ Initializes the MMU, clears the variables, homes and turns off the unit
 <br>
 <br>
 
-## Slicer
+# Slicer Setup
 
 <br>
 
-### Orca Slicer
+## Orca Slicer
 
 The **LH Stinger** profiles have the following settings built-in and a "**LH Stinger- Pico MMU**" printer profile is available for selection in the drop-down.  
 You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/main/Config/Orca_Slicer
@@ -477,3 +499,9 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 * **Klipper: Timer too close error**
   *  :exclamation:  Make sure to have your sensor wired to a pin that has a hardware pullup. On a Fysetc Spider these can be found on the Z Max, Z Min ports. The BTT Octopus Pro all of the endstops are pulled up.  
+
+<br>
+
+# FAQ
+
+* Soon
