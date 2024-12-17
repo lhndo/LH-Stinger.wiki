@@ -425,9 +425,11 @@ You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/
 
 2. Macros: Add: `_SP_PRINT_END` to your slicer's start G-code after the PRINT_END macro.
 
+3. Make sure there are no **M600** G-code commands emitted during filament change, such as **Change Filament G-code** or elsewhere
+
 ![](Images/MMU/orca_gcode.png)
 
-3. Set most fields of the `Multimaterial` tab to 0, and set the changing time to 20, or to your measured time later on.
+4. Set most fields of the `Multimaterial` tab to 0, and set the changing time to 20, or to your measured time later on.
  
 ![](Images/MMU/orca_printer.png)
 
@@ -444,7 +446,11 @@ In the Filament **Multimaterial** tab set all fields to 0
 
 <br>
 
-The Flushing Volumes for filament transitions can be adjusted here:
+#### Flushing Volumes
+
+* The Flushing Volumes for filament transitions can be adjusted here in the dialog before.   
+* These are dependent on the saturation and brightness of the color swatch you choose for the material, and the Multiplier you set. 
+* Adjust these here if you see color bleed on prints after color changes 
 
 ![](Images/MMU/orca_purge.png)
 
