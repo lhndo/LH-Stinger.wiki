@@ -6,7 +6,8 @@
 
 ## Cutting
 
-- Cut the extra pieces using a small handsaw, Dremel or Jigsaw.
+- Cut the extra pieces using a small handsaw, Dremel or Jigsaw
+- Save the extra pieces such as the round spacers and the cable strain relief arms
 
 ![](Images/Log/c_a.jpg)  
 
