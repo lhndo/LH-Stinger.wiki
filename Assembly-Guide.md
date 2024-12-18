@@ -1061,10 +1061,10 @@ _The M5 screws and the t-nuts depicted in the image below should be attached onl
    ![](Images/Guide/x_gantry.png)
 
    
-   >[!NOTE]
-   Please check the torque of the screws from time to time. It is possible that they will tighten themselves due to the gantry tilt motion.   
+>[!NOTE]
+Please check the torque of the screws from time to time. It is possible that they will tighten themselves due to the gantry tilt motion.   
 
-   <br>
+<br>
 
 
 10.  Insert the loose side of the belt into the [Tensioner Block](Toolhead#tensioner-block) and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw. <br>  
