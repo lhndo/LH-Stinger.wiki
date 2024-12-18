@@ -1060,24 +1060,32 @@ _The M5 screws and the t-nuts depicted in the image below should be attached onl
 
    ![](Images/Guide/x_gantry.png)
 
+   
+   >[!NOTE]
+   Please check the torque of the screws from time to time. It is possible that they will tighten themselves due to the gantry tilt motion.   
 
-10.  Insert the loose side of the belt into the [Tensioner Block](Toolhead#tensioner-block) and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw.  
-  The toothed insert piece has a very thin wall so make sure the heat insert doesn't bulge out sideways. Try reheating it and pushing against a flat surface. Eventually sand the surface until it's flat. 
-  *Note: This part uses  Heat Insert M3 Long - 4.6mm (D) x 5.7mm (L)*
+   <br>
 
+
+10.  Insert the loose side of the belt into the [Tensioner Block](Toolhead#tensioner-block) and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw. <br>  
+ The toothed insert piece has a very thin wall so make sure the heat insert doesn't bulge out sideways. Try reheating it and pushing against a flat surface. Eventually sand the surface until it's flat. 
+  *Note: This part uses  Heat Insert M3 Long - 4.6mm (D) x 5.7mm (L)* <br>
   ![](Images/Guide/x_belt.png)  
+
+
 
  
 
-      >[!TIP]
-      > * A part with larger tolerances ( *AC Toolhead Tensioner Inner - Tolerance ++.stl* ) is included in the default Printer Parts.3mf  project file
-      >  This can be identified by the dot feature on the side 
-      > 
-      > ![](Images/Guide/xtol.png)
+>[!TIP]
+> * A part with larger tolerances ( *AC Toolhead Tensioner Inner - Tolerance ++.stl* ) is included in the default Printer Parts.3mf  project file
+>  This can be identified by the dot feature on the side 
+> 
+> ![](Images/Guide/xtol.png)
 
-1.    Attach the Belt Module to the toolhead with the two long screws
+
+11. Attach the Belt Module to the toolhead with two washers and two M3 40mm Button Head screws
    
-
+![](Images/Guide/xblockmount.png)
 
 <br>
 
@@ -1095,10 +1103,6 @@ When you have the printer setup and running, please repeat the following procedu
 <br>
 
 
->[!NOTE]
-Please check the torque of the screws from time to time. It is possible that they will tighten themselves due to the gantry tilt motion.   
-
-<br>
 
 :arrow_right: **For more information please consult the [[Toolhead]] guide.**
 
