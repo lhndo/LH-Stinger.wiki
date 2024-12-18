@@ -108,6 +108,13 @@ Screw Countersunk | M3 10mm | 2 (for the Top Tensioner Plate)
 
 ![](Images/Guide/screw.png)
  
+>[!TIP]
+> * A part with larger tolerances ( *AC Y Belt Tensioner - Tolerance ++.stl* ) is included in the default Printer Parts.3mf  project file
+>  This can be identified by the dot feature on the side 
+> 
+> ![](Images/Guide/ytol.png)
+
+<br>
 
 2. Insert the two M3 12mm Button Head screws and make sure their ends are flush with hex nuts on the back side
 

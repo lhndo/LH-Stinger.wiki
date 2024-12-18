@@ -1044,24 +1044,45 @@ _The M5 screws and the t-nuts depicted in the image below should be attached onl
 
 :exclamation: It is recommended to have the [Toolhead](Toolhead) built and attached to the rail cart at this point and have it sitting on the dummy plastic rail holder
 
+<br>
+
 1. Preload the extrusion with two 2020 M5 square nuts on each side
 2. Slide in the toolhead cart with the toolhead onto the rail, but do not attach it to the belt module 
 3. Insert the X extrusion into the mounts
 4. Push the X belt into the bottom extrusion groove
-4. Check the left and right spacings to make sure they are even
-5. Press down the extrusion to ensure that it sits flat, then pull it towards the front so it's aligned against with mount's front wall
-6. Loosely attach the screws. We want the extrusion to be able to tilt freely.  
+5. Check the left and right spacings to make sure they are even
+6. Press down the extrusion to ensure that it sits flat, then pull it towards the front so it's aligned against with mount's front wall
+7. Loosely attach the screws. We want the extrusion to be able to tilt freely.  
    Tilting the printer towards the back might help the screws grab into the T-nuts.
-7. Attach the endstop mount. Leave a small gap on the left side to account for the extrusion tilt motion 
-8. Ensure that the screws sit on washers, and then tighten them in the following order: 1,4,2,3
+8. Attach the endstop mount. Leave a small gap on the left side to account for the extrusion tilt motion 
+9. Ensure that the screws sit on washers, and then tighten them in the following order: 1,4,2,3
    * ❗ The front 1,2 screws require a **medium-low torque**, while the rear ones, 3, 4, require a **low torque**. This is to ensure that the gantry can tilt freely without putting a lot of stress on the mounts
-9.  Insert the loose side of the belt into the [Tensioner Block](Toolhead#tensioner-block) and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw.  
+
+   ![](Images/Guide/x_gantry.png)
+
+
+10.  Insert the loose side of the belt into the [Tensioner Block](Toolhead#tensioner-block) and make sure the [recommended tension](Tuning#Belt-Tension) can be achieved using the tensioning screw.  
   The toothed insert piece has a very thin wall so make sure the heat insert doesn't bulge out sideways. Try reheating it and pushing against a flat surface. Eventually sand the surface until it's flat. 
-1.  Attach the Belt Module to the toolhead with the two long screws
+  *Note: This part uses  Heat Insert M3 Long - 4.6mm (D) x 5.7mm (L)*
+
+  ![](Images/Guide/x_belt.png)  
+
+ 
+
+      >[!TIP]
+      > * A part with larger tolerances ( *AC Toolhead Tensioner Inner - Tolerance ++.stl* ) is included in the default Printer Parts.3mf  project file
+      >  This can be identified by the dot feature on the side 
+      > 
+      > ![](Images/Guide/xtol.png)
+
+1.    Attach the Belt Module to the toolhead with the two long screws
+   
+
 
 <br>
 
-![](Images/Guide/x_gantry.png)
+
+
 
 <br>
 

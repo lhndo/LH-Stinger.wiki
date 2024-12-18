@@ -101,6 +101,12 @@ Screw Socket Head | M3 40mm | 1
   
 ![](Images/Guide/x_belt.png)  
 
+>[!TIP]
+> * A part with larger tolerances ( *AC Toolhead Tensioner Inner - Tolerance ++.stl* ) is included in the default Printer Parts.3mf  project file
+>  This can be identified by the dot feature on the side 
+> 
+> ![](Images/Guide/xtol.png)
+
 <br>
 
 - The two side screws are used to add extra stiffness to the assembly by clamping the linear rail cart.  
