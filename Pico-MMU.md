@@ -622,7 +622,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 <br>
 
-#### Q: Where are the STL files?
+#### Q: Where can I find the STL files?
 > A: 
 > * The STL files are packed in a **.3mf** project file which can be opened in any Slic3r derivative software (Prusa Slicer, SuperSlicer, BambuLab etc.)
 > * All the parts are prepared in the **Stinger Pico MMU.3mf** file which can be downloaded from [GitHub](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH)
