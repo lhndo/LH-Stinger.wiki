@@ -197,10 +197,22 @@ The _**MAX_FAN**_ dropdown contains a extensive links of controls that can overr
 * **AUX_RATIO** when linked, it sets the ratio between the Part fan and Aux fan. 0.5 equals 50% of the Part fan speed
 
 <br>
+To control the Aux fan independently and set its speed directly from the slicer's filament profile, add the following section to the filament start G-code:
+
+<br>
+
+`MAX_FAN LINK_AUX=0`
+
+
+<br>
+
+![alt text](Images/Guide/fan_gcode.png)
+
+<br>
 
 #### QMODE
 
-Quiet mode which can be toggled during print, by setting QUIETMODE=1 in the slicer print start parameters, or by choosing the print profile named "Quiet"   
+Quiet mode which can be toggled during print, by setting **QUIETMODE=1** in the slicer print start parameters, or by choosing the print profile named "**Quiet**"   
 
 The default behavior can be configured **mymacros.cfg**
 
