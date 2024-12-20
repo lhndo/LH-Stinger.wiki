@@ -161,6 +161,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 * The entire assembly can be done off the stepper motor, and mounting that in the end.
 * Lube the printed herringbone gears and the tip of the cams with Super Lube
+* It is expected for the assembly to settle in place after some days of operation, and you should go over to check and fine tune things after that period. The TPU/rubber tabs might relax, the slack/stretch in the winch might reach its final length, and partial creep/position of the plastic parts might reach their final position. 
 
 <br>
 
@@ -510,4 +511,101 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 # FAQ
 
-* Soon
+#### Q: What is LH Stinger?
+> A: 
+> * [LH STINGER](https://github.com/lhndo/LH-Stinger) is a new 3D printer design build as a long lasting open source platform with a no compromise approach at its core 
+> * It is the host of  this project, and while the MMU system is built specifically for it, it's also meant to give something back to the 3D printing modding scene in the RepRap spirit. Just like other projects part of this ecosystem
+
+ 
+#### Q: What does this project bring compared to other MMU systems?
+> A: 
+> * Around 20 second filament changes with no filament buffer required in the toolhead hub configuration
+> * Minimal BOM and printed parts (87g) which can be printed and assembled in a few hours
+> * A new minimalistic hardware design requiring a single stepper motor and one servo
+> * A simple software solution tightly coupled with the unit, written with native Klipper macros, with all the code available in a single file
+   
+#### Q: Can it have more lanes than 4?
+> A: For an expanded setup I believe that a more comprehensive solution such as the TradRack or ERCF are better suited for it.
+
+
+#### Q: I have printer X, can I use this?
+> A: There are a few prerequisites for this:
+>  * Your printer runs Klipper firmware
+>  * You have a free stepper driver slot and an endstop, or you can connect an additional board (BTT42) to your Klipper host (Raspberry Pi USB)
+>  * You can install a toolhead filament sensor on your direct drive extruder (preferably with an integrated toolhead hub)
+
+#### Q: I don't know anything about Klipper, do you have a solution for firmware X
+> A: Half of this project is dedicated to creating a minimalistic software integration, tightly coupled with the hardware and written in native Klipper Macro code
+> If you are thinking about this and want to upgrade your printer (if possible) consider moving to Klipper first and getting familiar with it before jumping into this project.
+
+#### Q: Is there a toolhead hub or a filament sensor for setup X?
+>A: The filament sensor+hub provided is made for the Orbiter V2-2.5 extruder. 
+>   You can check the with community (Discord, Printables, etc.) if there is a solution available for your hardware
+>   Alternately, the CAD files provided include the basic parts that you can easily adapt to your setup
+
+#### Q: Does the MMU work with a bowden extruder?
+> A: It could work, but it might not be reliable. 
+> This filament changing solution was create to operate with a toolhead sensor and hub on top of a fast direct drive extruder
+
+#### Q: Can my filament sensor be positioned after the extruder?
+> A: This setup configuration is not implemented at the moment
+
+#### Q: Do I need a filament cutter?
+> A: No. I've been having great success with tip forming. Conical shaped tips are less prone to snagging during in the filament path during the extruder uptake stage compared to sharply cut tips. 
+> For this to function properly you will need a fast extruder and a hotend resilient to heat creep.
+ Filament cutters are good at preventing issues occurring inside the hotend such as blobs and heat creep.
+ 
+#### Q: How can I test if my setup can produce good filament tips?
+> A:
+>  
+> You can try the following things before committing to a MMU system
+> 1. Heat up the hotend, and insert a filament strand by hand
+> 2. Keep the extruder lever open and push on the filament to purge some molten plastic
+> 3. Quickly pull out the filament from the extruder by hand and inspect the tip
+> 
+>
+> Then try replicating the same procedure in Klipper
+>
+>  1. Adjust the following parameters in your printer.cfg to allow for fast retractions, or test your own extruder speed limits - lower if the extruder skips
+>```
+>[extruder]
+>max_extrude_only_velocity: 120
+>max_extrude_only_accel: 3000
+> ```
+> 2. Load the filament normally, heat up your hotend and paste the following G-code in the console
+> ```
+> M83  
+> G0 E0.5 F300                                       
+> G0 E-5 F600                                    
+> G4 P2000    
+> G0 E4 F2000                                                                   
+> G4 P500
+> G0 E-25 F{120*60}  ## Fast retract, adjust the E distance for your hotend if needed
+> G0 E-150 F2000     ## Unloading the filament from the extruder
+>```
+> 3. Inspect the filament tip
+
+
+#### Q: Can I use a filament cutter?
+> A: Custom user macros can be defined in a couple of places during the filament process. Placeholders are available in the user configuration (sp_mmu.cfg). 
+> Set **variable_dist_filament_park** to the point where the filament is cut, and insert your cutting macro code in the _SP_TIP_FORM macro
+
+#### Q: Can I use servo X instead?
+> A: Only the recommended servo has been tested and has a mount available for it.
+> It has been wildly used and battle tested in the RC community for many years.
+> Please feel free to test other solutions and let us know on the results.
+>
+> A few things to keep in mind when choosing a servo
+> * Pick a mini size servo (~20g) with 3.5kg+ of force and 140+ degrees of travel (but not speed controlled 360deg)
+> * Digital or analog doesn't matter, the wiring and control is identical
+> * Don't buy hobby electronics servos or clones. Get a reputable RC brand that has been heavily tested on RC builds. Check with your local hobby store.
+> * Alternatively look at the TradRack BOM servo recommendations which use a similar format
+
+#### Q: Where are the STL files?
+> A: 
+> * The STL files are packed in a **.3mf** project file which can be opened in any Slic3r derivative software (Prusa Slicer, SuperSlicer, BambuLab etc.)
+> * All the parts are prepared in the **Stinger Pico MMU.3mf** file which can be downloaded from [GitHub](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH)
+> * The project file is originally made for Orca Slicer and includes a multitude of custom settings, such as custom seams, infill orientation, perimeter modes, etc. 
+>   It allows me to organize the printed plates, define critical settings, communicate information regarding optional parts, and quickly update the project.  
+> * If you need the individual STL files you can either load the .3mf in one of the slicers mentioned above, select the parts, right click and hit export. Alternately if you can export the files from the CAD source.
+> 
