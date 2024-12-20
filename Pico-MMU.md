@@ -566,8 +566,8 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 #### Q: Do I need a filament cutter?
 > A: No. I've been having great success with tip forming. Conical shaped tips are less prone to snagging during in the filament path during the extruder uptake stage compared to sharply cut tips.   
-> For this to function properly you will need a fast extruder and a hotend resilient to heat creep.
- Filament cutters are good at preventing issues occurring inside the hotend such as blobs and heat creep.
+> For this to function properly you will need a fast extruder and a hotend resilient to heat creep.  
+> Filament cutters are good at preventing issues occurring inside the hotend such as blobs and heat creep.
 
 <br>
 
