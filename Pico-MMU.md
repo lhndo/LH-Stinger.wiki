@@ -514,8 +514,9 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 #### Q: What is LH Stinger?
 > A: 
 > * [LH STINGER](https://github.com/lhndo/LH-Stinger) is a new 3D printer design build as a long lasting open source platform with a no compromise approach at its core 
-> * It is the host of  this project, and while the MMU system is built specifically for it, it's also meant to give something back to the 3D printing modding scene in the RepRap spirit. Just like other projects part of this ecosystem
+> * It is the host of  this project, and while the MMU system is built specifically for it, it's also meant to give something back to the 3D printing modding scene in the RepRap spirit, just like other projects part of this platform.
 
+<br>
  
 #### Q: What does this project bring compared to other MMU systems?
 > A: 
@@ -524,9 +525,12 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 > * A new minimalistic hardware design requiring a single stepper motor and one servo
 > * A simple software solution tightly coupled with the unit, written with native Klipper macros, with all the code available in a single file
    
+<br>
+
 #### Q: Can it have more lanes than 4?
 > A: For an expanded setup I believe that a more comprehensive solution such as the TradRack or ERCF are better suited for it.
 
+<br>
 
 #### Q: I have printer X, can I use this?
 > A: There are a few prerequisites for this:
@@ -534,27 +538,39 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 >  * You have a free stepper driver slot and an endstop, or you can connect an additional board (BTT42) to your Klipper host (Raspberry Pi USB)
 >  * You can install a toolhead filament sensor on your direct drive extruder (preferably with an integrated toolhead hub)
 
+<br>
+
 #### Q: I don't know anything about Klipper, do you have a solution for firmware X
 > A: Half of this project is dedicated to creating a minimalistic software integration, tightly coupled with the hardware and written in native Klipper Macro code  
 > If you are thinking about this and want to upgrade your printer (if possible) consider moving to Klipper first and getting familiar with it before jumping into this project.
+
+<br>
 
 #### Q: Is there a toolhead hub or a filament sensor for setup X?
 >A: The filament sensor+hub provided is made for the Orbiter V2-2.5 extruder. 
 >   You can check the with community (Discord, Printables, etc.) if there is a solution available for your hardware   
 >   Alternately, the CAD files provided include the basic parts that you can easily adapt to your setup
 
+<br>
+
 #### Q: Does the MMU work with a bowden extruder?
 > A: It could work, but it might not be reliable.   
 > This filament changing solution was create to operate with a toolhead sensor and hub on top of a fast direct drive extruder
 
+<br>
+
 #### Q: Can my filament sensor be positioned after the extruder?
 > A: This setup configuration is not implemented at the moment
+
+<br>
 
 #### Q: Do I need a filament cutter?
 > A: No. I've been having great success with tip forming. Conical shaped tips are less prone to snagging during in the filament path during the extruder uptake stage compared to sharply cut tips.   
 > For this to function properly you will need a fast extruder and a hotend resilient to heat creep.
  Filament cutters are good at preventing issues occurring inside the hotend such as blobs and heat creep.
- 
+
+<br>
+
 #### Q: How can I test if my setup can produce good filament tips?
 > A:
 >  
@@ -585,10 +601,13 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 >```
 > 3. Inspect the filament tip
 
+<br>
 
 #### Q: Can I use a filament cutter?
 > A: Custom user macros can be defined in a couple of places during the filament process. Placeholders are available in the user configuration (sp_mmu.cfg).  
 > Set **variable_dist_filament_park** to the point where the filament is cut, and insert your cutting macro code in the _SP_TIP_FORM macro
+
+<br>
 
 #### Q: Can I use servo X instead?
 > A: Only the recommended servo has been tested and has a mount available for it.  
@@ -600,6 +619,8 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 > * Digital or analog doesn't matter, the wiring and control is identical
 > * Don't buy hobby electronics servos or clones. Get a reputable RC brand that has been heavily tested on RC builds. Check with your local hobby store.
 > * Alternatively look at the TradRack BOM servo recommendations which use a similar format
+
+<br>
 
 #### Q: Where are the STL files?
 > A: 
