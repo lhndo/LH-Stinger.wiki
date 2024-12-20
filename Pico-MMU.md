@@ -535,30 +535,30 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 >  * You can install a toolhead filament sensor on your direct drive extruder (preferably with an integrated toolhead hub)
 
 #### Q: I don't know anything about Klipper, do you have a solution for firmware X
-> A: Half of this project is dedicated to creating a minimalistic software integration, tightly coupled with the hardware and written in native Klipper Macro code
+> A: Half of this project is dedicated to creating a minimalistic software integration, tightly coupled with the hardware and written in native Klipper Macro code  
 > If you are thinking about this and want to upgrade your printer (if possible) consider moving to Klipper first and getting familiar with it before jumping into this project.
 
 #### Q: Is there a toolhead hub or a filament sensor for setup X?
 >A: The filament sensor+hub provided is made for the Orbiter V2-2.5 extruder. 
->   You can check the with community (Discord, Printables, etc.) if there is a solution available for your hardware
+>   You can check the with community (Discord, Printables, etc.) if there is a solution available for your hardware   
 >   Alternately, the CAD files provided include the basic parts that you can easily adapt to your setup
 
 #### Q: Does the MMU work with a bowden extruder?
-> A: It could work, but it might not be reliable. 
+> A: It could work, but it might not be reliable.   
 > This filament changing solution was create to operate with a toolhead sensor and hub on top of a fast direct drive extruder
 
 #### Q: Can my filament sensor be positioned after the extruder?
 > A: This setup configuration is not implemented at the moment
 
 #### Q: Do I need a filament cutter?
-> A: No. I've been having great success with tip forming. Conical shaped tips are less prone to snagging during in the filament path during the extruder uptake stage compared to sharply cut tips. 
+> A: No. I've been having great success with tip forming. Conical shaped tips are less prone to snagging during in the filament path during the extruder uptake stage compared to sharply cut tips.   
 > For this to function properly you will need a fast extruder and a hotend resilient to heat creep.
  Filament cutters are good at preventing issues occurring inside the hotend such as blobs and heat creep.
  
 #### Q: How can I test if my setup can produce good filament tips?
 > A:
 >  
-> You can try the following things before committing to a MMU system
+> You can try the following things before committing to a MMU system  
 > 1. Heat up the hotend, and insert a filament strand by hand
 > 2. Keep the extruder lever open and push on the filament to purge some molten plastic
 > 3. Quickly pull out the filament from the extruder by hand and inspect the tip
@@ -587,15 +587,15 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 
 #### Q: Can I use a filament cutter?
-> A: Custom user macros can be defined in a couple of places during the filament process. Placeholders are available in the user configuration (sp_mmu.cfg). 
+> A: Custom user macros can be defined in a couple of places during the filament process. Placeholders are available in the user configuration (sp_mmu.cfg).  
 > Set **variable_dist_filament_park** to the point where the filament is cut, and insert your cutting macro code in the _SP_TIP_FORM macro
 
 #### Q: Can I use servo X instead?
-> A: Only the recommended servo has been tested and has a mount available for it.
-> It has been wildly used and battle tested in the RC community for many years.
-> Please feel free to test other solutions and let us know on the results.
+> A: Only the recommended servo has been tested and has a mount available for it.  
+> It has been wildly used and battle tested in the RC community for many years.  
+> Please feel free to test other solutions and let us know on the results.  
 >
-> A few things to keep in mind when choosing a servo
+> A few things to keep in mind when choosing a servo:  
 > * Pick a mini size servo (~20g) with 3.5kg+ of force and 140+ degrees of travel (but not speed controlled 360deg)
 > * Digital or analog doesn't matter, the wiring and control is identical
 > * Don't buy hobby electronics servos or clones. Get a reputable RC brand that has been heavily tested on RC builds. Check with your local hobby store.
@@ -609,3 +609,6 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 >   It allows me to organize the printed plates, define critical settings, communicate information regarding optional parts, and quickly update the project.  
 > * If you need the individual STL files you can either load the .3mf in one of the slicers mentioned above, select the parts, right click and hit export. Alternately if you can export the files from the CAD source.
 > 
+
+
+<br>
