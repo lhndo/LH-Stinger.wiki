@@ -615,7 +615,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 > Please feel free to test other solutions and let us know on the results.  
 >
 > A few things to keep in mind when choosing a servo:  
-> * Pick a mini size servo (~20g) with 3.5kg+ of force and 140+ degrees of travel (but not speed controlled 360deg)
+> * Pick a mini size metal geared servo (~20g) with 3.5kg+ of force and 140+ degrees of travel (but not speed controlled 360deg)
 > * Digital or analog doesn't matter, the wiring and control is identical
 > * Don't buy hobby electronics servos or clones. Get a reputable RC brand that has been heavily tested on RC builds. Check with your local hobby store.
 > * Alternatively look at the TradRack BOM servo recommendations which use a similar format
