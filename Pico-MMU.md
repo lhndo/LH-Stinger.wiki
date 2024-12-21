@@ -163,7 +163,9 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 * The entire assembly can be done off the stepper motor, and then mounting it on in the end
 * The following screw (1) should not be torque all the way, just enough so that it allows the idler arm to fall by itself  
  <br>
+
  ![](Images/MMU/atips.png)
+
 * Don't forget to insert a filament strand that goes though all the lanes at (2)
 * Lube the printed herringbone gears and the tip of the cams with Super Lube
 * It is expected for the assembly to settle in place after some days of operation, and you should go over to check and fine tune things after that period. The TPU/rubber tabs might relax, the slack/stretch in the winch might reach its final length, and partial creep/position of the plastic parts might reach their final position. 
