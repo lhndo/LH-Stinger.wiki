@@ -55,14 +55,15 @@ Item | Quantity
 [PTFE Tube 4mm OD, 3mm ID](https://s.click.aliexpress.com/e/_DCqpjY5)  | 1
 [ECAS 4 Collet](https://s.click.aliexpress.com/e/_DBXcy4h)  | 6
 [Kevlar or Low Stretch Braided Fishing Line](https://s.click.aliexpress.com/e/_DdfdWYt) ~0.4mm | 1
-[Heat Insert M3 5mm (D) x 4mm (L)](https://s.click.aliexpress.com/e/_Dci6SvT)  | 17
+[Heat Insert M3 5mm (D) x 4mm (L)](https://s.click.aliexpress.com/e/_Dci6SvT)  | 21
 Screw Cap Head M3 10mm  | 2
 Screw Cap Head M3 22mm  | 2
 Screw Cap Head M3 30mm  | 2
 Screw Cap Head M3 8mm  | 2
-Screw Countersunk M3 10mm  | 9
+Screw Countersunk M3 10mm  | 11
 Screw Countersunk M3 16mm  | 2
 Screw Countersunk M3 8mm  | 1
+Screw Grub M3 6mm (optional)  | 2
 
 
 
@@ -542,7 +543,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 #### Q: I have printer X, can I use this?
 > A: There are a few prerequisites for this:
 >  * Your printer runs Klipper firmware
->  * You have a free stepper driver slot and an endstop, or you can connect an additional board (BTT42) to your Klipper host (Raspberry Pi USB)
+>  * You have a free stepper driver slot and an endstop, or you can connect an additional board (EBB42) to your Klipper host (Raspberry Pi USB)
 >  * You can install a toolhead filament sensor on your direct drive extruder (preferably with an integrated toolhead hub)
 
 <br>
