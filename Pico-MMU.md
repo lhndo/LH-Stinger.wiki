@@ -3,7 +3,6 @@
   - [BOM](#bom)
   - [Print](#print)
   - [Options](#options)
-    - [4 Lane Version](#4-lane-version)
     - [Filament Hub and Sensor](#filament-hub-and-sensor)
     - [Spool Holder](#spool-holder)
     - [BTT EBB42 Board Mount](#btt-ebb42-board-mount)
@@ -39,9 +38,9 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU
 
 **Videos:** https://www.youtube.com/@LemurHaze/
 
-![alt text](https://github.com/lhndo/LH-Stinger/blob/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20@LH/Assets/1.png?raw=true)
+![alt text](https://github.com/lhndo/LH-Stinger/blob/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20@LH/Assets/lhs_pico_mmu.png?raw=true)
 
-
+*Note: The four lane version is untested at the moment. Printed parts are available in the provided 3mf.* 
 
 ## BOM
 
@@ -99,13 +98,6 @@ If you don't have access to TPU then you can substitute them with some rubber or
 
 ## Options
 
-### 4 Lane Version
-
-An *untested* four lane version is now available.  
-
-Printed parts and CAD available on [GitHub](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU)
-
-![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Assets/3.png)
 
 ### Filament Hub and Sensor 
 
