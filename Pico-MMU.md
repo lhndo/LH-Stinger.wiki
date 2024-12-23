@@ -66,7 +66,7 @@ Screw Countersunk M3 16mm  | 2 (3)
 Screw Countersunk M3 8mm  | 1
 Screw Grub M3 6mm (optional)  | 2
 
-
+(Four lane version quantities)
 
 **Notes:**  
 *You will also need a free stepper driver on your mainboard, or an [ERCF EASY BRD](https://s.click.aliexpress.com/e/_DB2wsgZ) or [EBB 42](https://s.click.aliexpress.com/e/_DlhszCV) board (connected though USB, Max31865 not required)*  
