@@ -62,7 +62,7 @@ Screw Cap Head M3 22mm  | 2
 Screw Cap Head M3 30mm  | 2
 Screw Cap Head M3 8mm  | 2
 Screw Countersunk M3 10mm  | 11
-Screw Countersunk M3 16mm  | 2 (3)
+Screw Countersunk M3 16mm  | 2 (4)
 Screw Countersunk M3 8mm  | 1
 Screw Grub M3 6mm (optional)  | 2
 
