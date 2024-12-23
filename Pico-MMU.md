@@ -177,20 +177,28 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 *The pulley stack is more tricky to set up. Look at the CAD and try to understand its functioning mechanism.*
 
-1. Tie two threads of wire to the CAM pulley 
-2. Tie the other ends to the two smaller stepper pulleys
+1. Cut two 25mm strings
+2. Tie each thread to the CAM pulley and to the servo pulleys.  
+    - On each pulley, thread the string though the holes, from inside to outside and then back inside
+    - Tie three or four normal knots and cut the excess string    
+
+![](Images/MMU/tie.png)
+
 3. Loop the wires over the CAM pulley as shown in the CAD assembly
-4. Close both sides of the assembly which holds the bearings in place
+4. Close both sides of the assembly (side arms with bearing holes) and make sure the strings are looped the right way  
 5. Install the printed CAM alignment guide that sets the 0 position
 6. Power on the servo and set the angle to 0 (it is usually 0 when it receives power)
 7. Roll the wire on the first servo pulley while bringing it closer to the servo shaft.
-8. With the string tensioned, insert the pulley into the geared shaft
+8.  With the string tensioned, insert the first pulley into the geared shaft
 9. Repeat the procedure with the second pulley
 10. Finish by tightening the screw that holds the pulley stack onto the servo shaft  
 
+<br>
 
+*Note: After the set-in period you will need to re-tension the mechanism by disconnecting the pulleys from the servo side and repeating steps 5 to 10.*
+
+<br>
 Video:
-
 
 https://github.com/user-attachments/assets/9c9595f5-44c6-4c4d-97ec-6a70c5e83886
 
