@@ -510,21 +510,60 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 <br>
 
-* **Not enough pressure on the lane selectors**
-  * Cam not applying enough pressure
-     *  Insert a TPU tab that has a higher hardness
-     *  Layer CA glue on the cam tips to increase their radius
-     *  Add a layer or two of tape (kapton) on the top smooth surface of the arm
-     *  Print the optional arms with increased dimensions (+0.2mm)  
+#### Servo motor buzzing when trying to reach position 
+
+* :exclamation: Never operate with the servo motor buzzing trying to reach its target angle. It will kill it!
+* There is too much pressure applied to the arms. Fine tune your pressure adjustment and lube the cam tips
+
+#### Not enough pressure on the lane selectors
+* Cam not applying enough pressure
+*  Adjust the pressure screws
+*  Insert a TPU tab that has a higher hardness
+*  Print the optional arms with increased dimensions (+0.2mm)  
+*  Or a layer or two of tape (kapton) on the top smooth surface of the arm
        
-  *  Cam applying too much pressure and jamming the servo
-     *  Gently sand the tip of the cam until the desired force is achieved
-     *  In the slicer, move the arms -0.2mm on Z under the bed surface and reprint them. This will space them farther away from the cams
+#### Cam applying too much pressure and jamming the servo
+
+*  Adjust the pressure screws
+*  Insert a TPU tab that has a higher hardness
+*  Gently sand the tip of the cam until the desired force is achieved
+*  In the slicer, move the arms -0.2mm on Z under the bed surface and reprint them. This will space them farther away from the cams
 
 *Note: New builds might require a bit of time for the parts and tolerances to settle in place*   
 
-* **Klipper: Timer too close error**
+#### "Timer too close" or "Unhandled exception during run" Klipper errors
   *  :exclamation:  Make sure to have your sensor wired to a pin that has a hardware pullup. On a Fysetc Spider these can be found on the Z Max, Z Min ports. The BTT Octopus Pro all of the endstops are pulled up.  
+
+#### Winch wires becoming loose 
+
+* This can happen due to the following 
+  * Your setup is new and things haven't stretched to their final length
+  * The string is too elastic
+  * The Servo pulleys slip from the servo shaft
+  * There is too much force applied onto the arms causing the servo to buzz and stretching the pulleys to extreme
+
+
+#### Some lanes don't work properly during print
+
+* Check to see if you have retry messages during the loading/unloading steps on that particular print
+* Check to see if the idler pressure and angle is correct for that lane
+* Make sure the filament path from the roll to the hub is smooth without much friction
+* Insert a filament tip by hand into the extruder and hotend and see if you find snagging points
+* Check the filament path entrance past the extruder and see if there are blobs blocking it. An non ideal unload or tip forming from the previous print can also cause issues with the next loaded lane
+
+#### My tip forming doesn't look good
+
+* Check to see if you upped your max_extrude_only speed and accel limits in klipper as instructed
+* Double check your distances by inserting a piece of filament by hand as instructed in the calibration section
+* Extend the pause dwell time (G4 command) 
+* Try fine tuning the initial pushing distances in the tip forming macro
+* Try decreasing the filament_park distance to allow for a longer fast retraction
+* Use dry filament
+* Make sure you don't have heat creep issues and your heartbreak performs well
+* Try printing larger sections between successive lane changes
+
+  
+
 
 <br>
 
