@@ -51,18 +51,18 @@ Item | Quantity
 [Nema 17](https://s.click.aliexpress.com/e/_DDhtjPj) (max 40mm length) | 1
 [Steel D-Shaft 5mm x 72mm](https://s.click.aliexpress.com/e/_DEqV7oV) or [90m for 4 lanes](https://s.click.aliexpress.com/e/_ooVBpL1) | 2
 [Bearing MR115](https://s.click.aliexpress.com/e/_DeqGPvP)  | 4
-[Bearing MR83](https://s.click.aliexpress.com/e/_DDpZxF7)  | 3
-[BMG Drive Gear](https://s.click.aliexpress.com/e/_DErKaQz)  | 3
+[Bearing MR83](https://s.click.aliexpress.com/e/_DDpZxF7)  | 3 (4)
+[BMG Drive Gear](https://s.click.aliexpress.com/e/_DErKaQz)  | 3 (4)
 [PTFE Tube 4mm OD, 3mm ID](https://s.click.aliexpress.com/e/_DCqpjY5)  | 1
-[ECAS 4 Collet](https://s.click.aliexpress.com/e/_DBXcy4h)  | 6
+[ECAS 4 Collet](https://s.click.aliexpress.com/e/_DBXcy4h)  | 6 (8)
 [Kevlar or Low Stretch Braided Fishing Line](https://s.click.aliexpress.com/e/_DdfdWYt) ~0.4mm | 1
-[Heat Insert M3 5mm (D) x 4mm (L)](https://s.click.aliexpress.com/e/_Dci6SvT)  | 21
+[Heat Insert M3 5mm (D) x 4mm (L)](https://s.click.aliexpress.com/e/_Dci6SvT)  | 21 (22)
 Screw Cap Head M3 10mm  | 2
 Screw Cap Head M3 22mm  | 2
 Screw Cap Head M3 30mm  | 2
 Screw Cap Head M3 8mm  | 2
 Screw Countersunk M3 10mm  | 11
-Screw Countersunk M3 16mm  | 2
+Screw Countersunk M3 16mm  | 2 (3)
 Screw Countersunk M3 8mm  | 1
 Screw Grub M3 6mm (optional)  | 2
 
