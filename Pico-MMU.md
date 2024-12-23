@@ -10,6 +10,7 @@
     - [Accessories](#accessories)
 - [Assembly](#assembly)
   - [MMU Unit](#mmu-unit)
+  - [Winch](#winch)
   - [Filament Sensor](#filament-sensor)
 - [Software](#software)
   - [Klipper](#klipper)
@@ -173,7 +174,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 <br>
 
-**Winch Assembly**
+## Winch
 
 *The pulley stack is more tricky to set up. Look at the [CAD](http://tiny.cc/lhs-pico-mu) and try to understand its functioning mechanism.*
 
