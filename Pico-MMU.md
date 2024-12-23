@@ -274,8 +274,24 @@ by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.print
 <br>
 
 1. Use **SP_TEST_SERVO** and **SP_TEST_MMU** macros to verify that the motors are functional
-2. Calibrate the servo engagement angles by using **SP_TEST_SERVO** 
-3. Calibrate the extruder rotation distance by using **SP_FORCE_MOVE_LANE**
+2. Load a strand of filament inside each lane. You will need to be able to move these by hand later on so make them approx. 20cm long
+3. Loosen up Pressure Adjustment screws and find your ideal servo engagement angles by using the **SP_TEST_SERVO** macro
+   - Usually the ideal angle for each lane ends up in the position illustrated below, with a bit of gap showing between the cam tip and the idler arm cutout
+   - :exclamation: If the servo motor buzzes and struggles to reach the angle due to high pressure, please check the Troubleshooting section. Overdriving the servo motor will kill it!
+
+![](Images/MMU/pressure.png)
+
+2. Double check if the string tension is still tight. Usually during the initial setups these will loosen up up due to slack and forces at play.
+3. Set the found angle values in **sp_mmu.cfg** and restart Klipper
+4. Use the **SP_TEST_SERVO** macro to manually select a lane, and then move the filament strand by hand. 
+     - If you can overdrive the stepper motor without the filament skipping then your pressure is very good.
+     - If needed, adjust the Pressure Adjustment screws, but be careful not to overdrive the servo. Switch the servo angle back and forth and listen to the motor. Back off the pressure if it struggles and buzzes
+     - Proceed with the next lane
+     - Don't overdo it. Too much pressure and extrusion force can wear out the unit, move the issues elsewhere, or hide certain symptoms, such as obstructions inside the toolhead's filament path. It is better to be a touch on the looser side
+     - Verify lanes once more at the end, then press SP HOME to home the unit and turn the servo off when done
+
+5. Calibrate the extruder rotation distance by using **SP_FORCE_MOVE_LANE** and measuring if the filament movement matches the commanded distance
+6. Align a few pieces of filament and use **SP_TEST_MMU**. Verify that the test finishes with the filaments in the same place between the lanes
 
 
 <br>
