@@ -679,7 +679,15 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 > * The project file is originally made for Orca Slicer and includes a multitude of custom settings, such as custom seams, infill orientation, perimeter modes, etc. 
 >   It allows me to organize the printed plates, define critical settings, communicate information regarding optional parts, and quickly update the project.  
 > * If you need the individual STL files you can either load the .3mf in one of the slicers mentioned above, select the parts, right click and hit export. Alternately if you can export the files from the CAD source.
-> 
 
+<br>
+
+#### Q: How I use the included Orca Slicer settings with my own printer profiles?
+> A: 
+> 1. Load the 3mf file in Orca Slicer
+> 2. Choose your Printer profile 
+> 3. Hit "Transfer" on the subsequent dialogs
+> 4. Select your filament profile
+> 5. Go to the "Speed" tab part of the Process profile and adjust the speed, acceleration and jerk settings to according to your machine limits 
 
 <br>
