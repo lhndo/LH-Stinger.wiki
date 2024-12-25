@@ -281,7 +281,7 @@ by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.print
 
 ![](Images/MMU/pressure.png)
 
-2. Double check if the string tension is still tight. Usually during the initial setups these will loosen up up due to slack and forces at play.
+2. Double check if the string tension is still tight at 0 angle. Usually during the initial setups these will loosen up up due to slack and forces at play.
 3. Set the found angle values in **sp_mmu.cfg** and restart Klipper
 4. Use the **SP_TEST_SERVO** macro to manually select a lane, and then move the filament strand by hand. 
      - If you can backdrive  the stepper motor without the filament skipping then your pressure is very good.
@@ -566,14 +566,17 @@ On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Oc
 
 #### Tip forming doesn't look good
 
-* Check to see if you upped your max_extrude_only speed and accel limits in klipper as instructed
-* Double check your distances by inserting a piece of filament by hand as instructed in the calibration section
-* Extend the pause dwell time (G4 command) 
-* Try fine tuning the initial pushing distances in the tip forming macro
-* Try decreasing the filament_park distance to allow for a longer fast retraction
 * Use dry filament
 * Make sure you don't have heat creep issues and your heartbreak performs well
-* Try printing larger sections between successive lane changes
+* Lower filament temperature
+* Try printing multiple objects or larger sections between successive lane changes
+* Check to see if you upped your max_extrude_only speed and accel limits in klipper as instructed
+* Double check your distances by inserting a piece of filament by hand as instructed in the calibration section
+* Make sure that dist_filament_park is short so that the final fast retract move has enough distance
+* Slightly increase dist_extruder_to_meltzone and compensate with end_of_load_filament_move
+* Extend the pause dwell time (G4 command) 
+* Try fine tuning the initial pushing distances in the tip forming macro
+
 
   
 
