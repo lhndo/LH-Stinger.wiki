@@ -284,7 +284,7 @@ by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.print
 2. Double check if the string tension is still tight. Usually during the initial setups these will loosen up up due to slack and forces at play.
 3. Set the found angle values in **sp_mmu.cfg** and restart Klipper
 4. Use the **SP_TEST_SERVO** macro to manually select a lane, and then move the filament strand by hand. 
-     - If you can overdrive the stepper motor without the filament skipping then your pressure is very good.
+     - If you can backdrive  the stepper motor without the filament skipping then your pressure is very good.
      - If needed, adjust the Pressure Adjustment screws, but be careful not to overdrive the servo. Switch the servo angle back and forth and listen to the motor. Back off the pressure if it struggles and buzzes
      - Proceed with the next lane
      - Don't overdo it. Too much pressure and extrusion force can wear out the unit, move the issues elsewhere, or hide certain symptoms, such as obstructions inside the toolhead's filament path. It is better to be a touch on the looser side
