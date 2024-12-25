@@ -291,6 +291,7 @@ by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.print
      - Verify lanes once more at the end, then press SP HOME to home the unit and turn the servo off when done
 
 5. Calibrate the extruder rotation distance by using **SP_FORCE_MOVE_LANE** and measuring if the filament movement matches the commanded distance
+   - **Rotation Distance = (set_distance - distance_left)/set_distance * previous_rotation_distance**
 6. Align a few pieces of filament and use **SP_TEST_MMU**. Verify that the test finishes with the filaments in the same place between the lanes
 
 
