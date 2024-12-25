@@ -538,8 +538,13 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 *Note: New builds might require a bit of time for the parts and tolerances to settle in place*   
 
 #### "Timer too close" or "Unhandled exception during run" Klipper errors
-  *  :exclamation:  Make sure to have your sensor wired to a pin that has a hardware pullup.  
-  On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Octopus Pro all of the endstops are pulled up.  
+*  :exclamation:  Make sure to have your sensor wired to a pin that has a hardware pullup.  
+On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Octopus Pro all of the endstops are pulled up.  
+
+#### "Timer too close" triggered during "Unloading Extruder" stage
+
+* Increase variable_dist_sensor_to_synced_move and variable_overshoot_factor
+* This error happens due to a klipper bug  on short homing moves  
 
 #### Winch wires becoming loose 
 
