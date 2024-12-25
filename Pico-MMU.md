@@ -525,7 +525,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 *  Adjust the pressure screws
 *  Insert a TPU tab that has a higher hardness
 *  Or a layer or two of tape (kapton) on the top smooth surface of the arm
-*  Print the optional arms with increased dimensions (+0.2mm)  
+*  Print the optional idler arms with increased dimensions  
        
 #### Cam applying too much pressure / Servo motor buzzing when trying to reach position 
 
@@ -544,7 +544,7 @@ On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Oc
 #### "Timer too close" triggered during "Unloading Extruder" stage
 
 * Increase variable_dist_sensor_to_synced_move and variable_overshoot_factor
-* This error happens due to a klipper bug  on short homing moves  
+* This error happens due to a klipper bug  on short homing moves along with a possible overloaded system
 
 #### Winch wires becoming loose 
 
