@@ -338,7 +338,7 @@ max_extrude_only_velocity: 130
 max_extrude_only_accel: 3000
 ```
 
-<br>
+
 
 #### Process
 
@@ -352,7 +352,7 @@ max_extrude_only_accel: 3000
 
 ![](Images/MMU/tipcalibration.png)
 
-<br>
+
 
 #### Variables
 
@@ -385,7 +385,15 @@ max_extrude_only_accel: 3000
 `variable_park_speed: 130`  - mm/s  
 *final long retract - should be as fast as you can to break the strings*
 
-<br>
+#### Goals
+
+* The tip is conical with no bulging that would snag inside the filament path
+* The stringing part is short or non existent
+* There is no blob or major string left behind the extruder blocking the filament path (**this is the no.1 failure cause**)
+* The results are consistent with every change
+
+
+![](Images/MMU/tips.png)
 
 #### Tips
 
@@ -403,27 +411,8 @@ max_extrude_only_accel: 3000
   
 <br>
 
-#### Goals
-
-* The tip is conical with no bulging that would snag inside the filament path
-* The stringing part is short or non existent
-* There is no blob or major string left behind the extruder blocking the filament path (**this is the no.1 failure cause**)
-* The results are consistent with every change
 
 
-
-
-
-
-
-![](Images/MMU/tips.png)
-
-
-<br>
-
-
-
-<br>
 
 # Macros
 
