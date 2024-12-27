@@ -542,7 +542,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 *  :exclamation:  Make sure to have your sensor wired to a pin that has a hardware pullup.  
 On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Octopus Pro all of the endstops are pulled up.  
 
-#### "Timer too close" triggered during "Unloading Extruder" stage
+#### "Timer too close" or "Homing failed due to printer shutdown" triggered during "Unloading Extruder" stage
 
 * Increase variable_dist_sensor_to_synced_move and variable_overshoot_factor
 * This error happens due to a klipper bug  on short homing moves along with a possible overloaded system
@@ -659,7 +659,7 @@ On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Oc
 >  1. Adjust the following parameters in your printer.cfg to allow for fast retractions, or test your own extruder speed limits - lower if the extruder skips
 >```
 >[extruder]
->max_extrude_only_velocity: 120
+>max_extrude_only_velocity: 130
 >max_extrude_only_accel: 3000
 > ```
 > 2. Load the filament normally, heat up your hotend and paste the following G-code in the console
@@ -670,7 +670,7 @@ On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Oc
 > G4 P2000    
 > G0 E4 F2000                                                                   
 > G4 P500
-> G0 E-25 F{120*60}  ## Fast retract, adjust the E distance for your hotend if needed
+> G0 E-25 F{130*60}  ## Fast retract, adjust the E distance for your hotend if needed
 > G0 E-150 F2000     ## Unloading the filament from the extruder
 >```
 > 3. Inspect the filament tip
