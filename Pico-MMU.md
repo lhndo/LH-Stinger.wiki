@@ -350,42 +350,44 @@ max_extrude_only_accel: 3000
 
 <br>
 
-<div style="display: flex; gap: 20px;">
-  <div style="flex: 0 0 371px;">
-    <img src="Images/MMU/tipcalibration.png" alt="Filament movement diagram" style="width: 100%; height: auto;" />
-  </div>
-  <div>
-    <ul style="margin: 0; padding-left: 20px;">
-      <li><strong>variable_pause_push_dist: 0.5 </strong>- mm<br>
-        <em>small push of filament to compensate for variable_pause_retract</em>
-      </li>
-      <li><strong>variable_pause_push_speed: 10 </strong>- mm/s<br>
-        <em>push speed</em>
-      </li>
-      <li><strong>variable_cooldown_dist: 5 </strong> - mm<br>
-        <em>retract distance for the first cooldown move - short values (~5mm) act as a dip move instead - cooldown performs a pull, push, pull move - progressively slower and shorter</em>
-      </li>
-      <li><strong>variable_cooldown_pull_speed: 70 </strong>- mm/s<br>
-        <em>fast pulling speed to break the filament from the meltzone</em>
-      </li>
-      <li><strong>variable_cooldown_pause: 0 </strong>- seconds<br>
-        <em>pause after the first cooldown move</em>
-      </li>
-      <li><strong>variable_dip_melt_gap: 2 </strong>- mm<br>
-        <em>distance from the meltzone where the filament dip move will stop before reaching it (how close to get to the fire) - this variable can make a big difference</em>
-      </li>
-      <li><strong>variable_dip_speed: 30 </strong>- mm/s<br>
-        <em>how fast to approach the dip point</em>
-      </li>
-      <li><strong>variable_dip_pause: 2 </strong>- seconds<br>
-        <em>not actually a pause but a slow crawl towards the heat to burn the strings from the filament tip (how long to stay close to the fire) - this variable can make a big difference</em>
-      </li>
-      <li><strong>variable_park_speed: 130 </strong>- mm/s<br>
-        <em>final long retract - should be as fast as you can to break the strings</em>
-      </li>
-    </ul>
-  </div>
-</div>
+<table border="0" cellspacing="0" cellpadding="0" style="border: none;">
+<tr style="border: none;">
+<td width="371" style="border: none; vertical-align: top;">
+<img src="Images/MMU/tipcalibration.png" alt="Filament movement diagram" width="371"/>
+</td>
+<td style="border: none; vertical-align: top;">
+<ul style="margin: 0; padding-left: 20px;">
+  <li><strong>variable_pause_push_dist: 0.5 </strong>- mm<br>
+    <em>small push of filament to compensate for variable_pause_retract</em>
+  </li>
+  <li><strong>variable_pause_push_speed: 10 </strong>- mm/s<br>
+    <em>push speed</em>
+  </li>
+  <li><strong>variable_cooldown_dist: 5 </strong> - mm<br>
+    <em>retract distance for the first cooldown move - short values (~5mm) act as a dip move instead - cooldown performs a pull, push, pull move - progressively slower and shorter</em>
+  </li>
+  <li><strong>variable_cooldown_pull_speed: 70 </strong>- mm/s<br>
+    <em>fast pulling speed to break the filament from the meltzone</em>
+  </li>
+  <li><strong>variable_cooldown_pause: 0 </strong>- seconds<br>
+    <em>pause after the first cooldown move</em>
+  </li>
+  <li><strong>variable_dip_melt_gap: 2 </strong>- mm<br>
+    <em>distance from the meltzone where the filament dip move will stop before reaching it (how close to get to the fire) - this variable can make a big difference</em>
+  </li>
+  <li><strong>variable_dip_speed: 30 </strong>- mm/s<br>
+    <em>how fast to approach the dip point</em>
+  </li>
+  <li><strong>variable_dip_pause: 2 </strong>- seconds<br>
+    <em>not actually a pause but a slow crawl towards the heat to burn the strings from the filament tip (how long to stay close to the fire) - this variable can make a big difference</em>
+  </li>
+  <li><strong>variable_park_speed: 130 </strong>- mm/s<br>
+    <em>final long retract - should be as fast as you can to break the strings</em>
+  </li>
+</ul>
+</td>
+</tr>
+</table>
 
 #### Goals
 
