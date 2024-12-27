@@ -324,10 +324,8 @@ by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.print
 
 
 * This step should be performed after calibrating the sections above and ensuring the distance variables are set correctly.
-
 * The Tip Forming Calibration is done with the `SP_TEST_MANUAL_TIP_FORMING` macro which simulates the filament change process while not using the MMU unit itself
-
-* I recommend starting or staying as close to the default variables if possible if your setup is similar to the one used to tune this 
+* Start with the default settings and try staying as close as possible if your setup is similar to the one used for tune this 
   * Dragon HF + MZE Plus extender and Orbiter 2 extruder
   * PLA @ 220C
 
