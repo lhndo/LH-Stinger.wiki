@@ -17,14 +17,14 @@
 - [Calibration](#calibration)
   - [MMU Calibration](#mmu-calibration)
   - [Distance Calibration](#distance-calibration)
-  - [Testing](#testing)
+  - [Tip Forming Calibration](#tip-forming-calibration)
 - [Macros](#macros)
     - [TESTS](#tests)
     - [OPERATIONS](#operations)
     - [SET](#set)
 - [Slicer Setup](#slicer-setup)
   - [Orca Slicer](#orca-slicer)
-- [Tips](#tips)
+- [Tips](#tips-1)
 - [Troubleshooting](#troubleshooting)
 - [FAQ](#faq)
 
@@ -320,12 +320,108 @@ by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.print
 <br>
 
 
-## Testing
+## Tip Forming Calibration
+
+
+* This step should be performed after calibrating the sections above and ensuring the distance variables are set correctly.
+
+* The Tip Forming Calibration is done with the `SP_TEST_MANUAL_TIP_FORMING` macro which simulates the filament change process while not using the MMU unit itself
+
+* I recommend starting or staying as close to the default variables if possible if your setup is similar to the one used to tune this 
+  * Dragon HF + MZE Plus extender and Orbiter 2 extruder
+  * PLA @ 220C
+
+* Adjust the following parameters in your printer.cfg to allow for fast retractions, or test your own extruder speed limits - lower if the extruder skips
+```
+[extruder]
+max_extrude_only_velocity: 130
+max_extrude_only_accel: 3000
+```
+
+<br>
+
+#### Process
+
+1. Remove the PTFE tubes from the filament hub
+2. Have a separate filament strand readily available
+3. Heat up the hotend to your printing temperature
+4. Insert the filament by hand down to the extruder gears and run the macro
+   * You can use the drop down arrow to define your own parameters
+5. Wait for the process to finish and then gently remove the filament from the extruder and inspect the tip
+6. Once done transfer your settings to the relevant section in **sp_mmu.cfg**
+
+![](Images/MMU/tipcalibration.png)
+
+<br>
+
+#### Variables
+
+<br>
+
+`variable_pause_push_dist: 0.5` - mm  
+*small push of filament to compensate for variable_pause_retract*
+
+`variable_pause_push_speed: 10` - mm/s  
+*push speed*
+
+`variable_cooldown_dist: 5` - mm  
+*retract distance for the first cooldown move - short values (~5mm) act as a dip move instead  - cooldown performs a pull, push, pull move - progressively slower and shorter*
+
+`variable_cooldown_pull_speed: 70` - mm/s  
+*fast pulling speed to break the filament from the meltzone *
+
+`variable_cooldown_pause: 0` - seconds  
+*pause after the first cooldown move*
+
+`variable_dip_melt_gap: 2` - mm  
+*distance from the meltzone where the filament dip move will stop before reaching it (how close to get to the fire) - this variable can make a big difference*
+
+`variable_dip_speed: 30` - mm/s  
+*how fast to approach the dip point*
+
+`variable_dip_pause: 2`- seconds  
+*not actually a pause but a slow crawl towards the heat to burn the strings from the filament tip (how long to stay close to the fire) - this variable can make a big difference*
+
+`variable_park_speed: 130`  - mm/s  
+*final long retract - should be as fast as you can to break the strings*
+
+<br>
+
+#### Tips
+
+* Use dry filament
+* Optimize for reliability instead of speed
+* Make sure your hotend doesn't suffer from heat creep. Seeing different results with same settings might be a symptom of this
+  *  Try reducing the amount of time the filament moves inside the cold zone (cooldown_dist or cooldown_pause)
+  *  Lower the filament temperature and take pauses between tests
+* Change one variable at a time and observe the changes
+* The two extreme states usually observed are:
+    * Filament with extreme stringing and blobs hanging from it (increase pull speeds, decrease dip_melt_gap or increase dip_pause)
+    * Filament with a bulging tip  (increase dip_melt_gap )
+* Once satisfied, try running the same settings multiple times to ensure that the end result is consistent
+* Test with other filaments of the same type
+  
+<br>
+
+#### Goals
+
+* The tip is conical with no bulging that would snag inside the filament path
+* The stringing part is short or non existent
+* There is no blob or major string left behind the extruder blocking the filament path (**this is the no.1 failure cause**)
+* The results are consistent with every change
 
 
 
-* Go though the **Macros** section below and test their operation in the order listed.
-* More information is outlined in the comments included in the configuration file. 
+
+
+
+
+![](Images/MMU/tips.png)
+
+
+<br>
+
+
 
 <br>
 
@@ -340,7 +436,7 @@ by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.print
 
 >[!IMPORTANT] 
 > - The following macros are meant to be used for testing, setting and error recovery in case of issues during print time.
-> - They are listed in order of complexity and operation and I recommend starting testing them from the top and progressing towards the bottom
+> - They are listed in order of complexity and operation and **I recommend starting testing them from the top and progressing towards the bottom**
 > - All the printing operations should be automatically handled by the slicer **T** commands and automatically pause when an error is encountered. 
 > - The MMU system cannot detect an error past the extruder gears so I recommend monitoring the print and hitting PAUSE to fix the issue if something happens 
 
@@ -357,6 +453,11 @@ Tests each lane in succession by moving the filament in an out for a tiny bit. G
 
 `SP_TEST_LOAD_UNLOAD_EXTRUDER`
 Tests both operations in sequence between the HUB and the extruder
+
+`SP_TEST_MANUAL_TIP_FORMING`
+Helper macro for testing or calibrating the TIP FORMING variables. Please see the Tip Forming Calibration section above
+
+
 
 <br>
 
