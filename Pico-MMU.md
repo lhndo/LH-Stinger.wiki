@@ -172,7 +172,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 *The pulley stack is more tricky to set up. Look at the [CAD](http://tiny.cc/lhs-pico-mu) and try to understand its functioning mechanism.*
 
-1. Cut two 25mm strings
+1. Cut two 25cm strings
 2. Tie each thread to the CAM pulley and to the servo pulleys.  
     - On each pulley, thread the string though the holes, from inside to outside and then back inside
     - Tie three or four normal knots and cut the excess string    
