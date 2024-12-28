@@ -448,7 +448,8 @@ Tests each lane in succession by moving the filament in an out for a tiny bit. G
 Tests both operations in sequence between the HUB and the extruder
 
 `SP_TEST_MANUAL_TIP_FORMING`
-Helper macro for testing or calibrating the TIP FORMING variables. Please see the [Tip Forming Calibration](https://github.com/lhndo/LH-Stinger/wiki/Pico-MMU#tip-forming-calibration) section above
+Helper macro for testing or calibrating the TIP FORMING variables (test later in the process)   
+Please see the [Tip Forming Calibration](https://github.com/lhndo/LH-Stinger/wiki/Pico-MMU#tip-forming-calibration) section above
 
 
 
