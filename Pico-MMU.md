@@ -243,8 +243,10 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 
 ```
 [extruder] 
-max_extrude_only_velocity: 120
-max_extrude_only_accel: 2800
+max_extrude_only_velocity: 130
+max_extrude_only_accel: 3000
+max_extrude_only_distance: 1000.0
+max_extrude_cross_section: 5
 ```
 
 <br>
