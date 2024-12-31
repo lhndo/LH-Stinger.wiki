@@ -733,6 +733,10 @@ Screw Button Head | M3 35mm | 1
 
 #### Adjustment
 
+Check for if moving the carriage without the belts installed is smooth. If adjustments are needed  proceed with the steps below::
+
+#### Biding from rail cards or carriage
+
 1. Loosen the three right side screws of the carriage to the cart mount just enough so things can self adjust (not totally loose or free). Move the carriage back and forth gently a few times.
 2. Tighten the right side again, as recommended in the first step
 3. Loosen the right side screws between the cart mount and the cart (linear rail bearing) just enough to self adjust. Move the carriage back and forth
@@ -748,7 +752,20 @@ If the binding is still very noticeable, then you can try the following procedur
 2. Tighten it back using the same amount of torque/turns for every screw and do not over tighten it.
 3. Move the cart and notice if there are individual binding spots. Adjust the torque of the screw in that location and see if the binding improves.
 
-<br>
+
+
+#### Binding originating from the belt path
+
+If the binding started happening after installing the belt, try checking the following areas
+
+* Make sure that the belt path under the Y extrusion is not blocked by cable clamps, cables routed though it or any other objects
+* Look under the carriage and see if the belt clamp screws are not biting into the extrusion. If the longer screws are used they will do so. Look for scratch marks on the top of the Y extrusion
+* Make sure the Y stepper motor pulleys are not rubbing onto the stepper face or the bearings 
+  * Try pushing the bearings away from the pulley with a screwdriver from the inside of the mount
+  * Try disconnecting both grub screws from the pulley and check the motion or nudge them a bit sideways
+  * If you need to remove the Y stepper motor for inspection, then loosen the belt and disconnect the four motor screws (The short screw is accessed with a hex key inserted though the side access hole, so you don't need to take apart the Y mounts). You might have to disconnect the pulley as well to make the removal easier  
+
+ <br>
 
 ### Y Belt Installation
 
