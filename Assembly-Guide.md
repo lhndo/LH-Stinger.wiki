@@ -733,7 +733,7 @@ Screw Button Head | M3 35mm | 1
 
 #### Adjustment
 
-Check for if moving the carriage without the belts installed is smooth. If adjustments are needed  proceed with the steps below::
+Verify that the bed carriage moves smoothly by hand before installing the belt. If adjustments are needed  proceed with the steps below:
 
 #### Biding from rail cards or carriage
 
@@ -756,7 +756,8 @@ If the binding is still very noticeable, then you can try the following procedur
 
 #### Binding originating from the belt path
 
-If the binding started happening after installing the belt, try checking the following areas
+If severe binding started happening after installing the belt, try checking the following areas:
+*Note that some resistance from the stepper motors is expected, but nothing extreme*
 
 * Make sure that the belt path under the Y extrusion is not blocked by cable clamps, cables routed though it or any other objects
 * Look under the carriage and see if the belt clamp screws are not biting into the extrusion. If the longer screws are used they will do so. Look for scratch marks on the top of the Y extrusion
