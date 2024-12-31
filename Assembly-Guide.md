@@ -746,7 +746,7 @@ Verify that the bed carriage moves smoothly by hand before installing the belt. 
 <br>
 
 
-If the binding is still very noticeable, then you can try the following procedure:
+**If the binding is still very noticeable, then you can try the following procedure:**
 
 1. With the carriage and cart mounts tightened, loosen up all the right rail screws just enough so it can self adjust. Move the carriage front and back to align the linear rail to the opposite one. 
 2. Tighten it back using the same amount of torque/turns for every screw and do not over tighten it.
@@ -756,7 +756,7 @@ If the binding is still very noticeable, then you can try the following procedur
 
 #### Binding originating from the belt path
 
-If severe binding started happening after installing the belt, try checking the following areas:
+If severe binding started happening after installing the belt, try checking the following areas:  
 *Note that some resistance from the stepper motors is expected, but nothing extreme*
 
 * Make sure that the belt path under the Y extrusion is not blocked by cable clamps, cables routed though it or any other objects
