@@ -547,7 +547,7 @@ _Animation by MakerMylo_
 
 <br>
 
-**Y Drive Part List** (x2)
+#### Y Drive Part List** (x2)
 
 | Type | Item  |  Quantity |
 |---|---|---|	 
@@ -578,7 +578,7 @@ Screw Socket Head | M3 45mm | 1
 
 
 
-**Y Motor Mount Assembly Video**
+#### Y Motor Mount Assembly Video
 
 *Note: mounts have been updated to use built-in spacers and don't require shims anymore.*
 
@@ -596,7 +596,7 @@ https://github.com/lhndo/LH-Stinger/assets/42773937/de9015c6-8e80-4405-b488-a564
 
 <br>
 
-**Motor Pulley Setup**  
+#### Motor Pulley Setup  
 
 1. Insert the bearing into the mount  
 2. Attach the pulley to the shaft and _**leave a very small gap not to rub with the stepper motor's face**_  
