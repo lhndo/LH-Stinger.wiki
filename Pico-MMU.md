@@ -51,7 +51,7 @@ Item | Quantity
 [Steel D-Shaft 5mm x 72mm](https://s.click.aliexpress.com/e/_DEqV7oV) or [90m for 4 lanes](https://s.click.aliexpress.com/e/_ooVBpL1) | 2
 [Bearing MR115](https://s.click.aliexpress.com/e/_DeqGPvP)  | 4
 [Bearing MR83](https://s.click.aliexpress.com/e/_DDpZxF7)  | 3 (4)
-[BMG Drive Gear](https://s.click.aliexpress.com/e/_DErKaQz)  | 3 (4)
+[BMG Drive Gear](https://s.click.aliexpress.com/e/_DErKaQz) (with grub screw) | 3 (4)
 [PTFE Tube 4mm OD, 3mm ID](https://s.click.aliexpress.com/e/_DCqpjY5)  | 1
 [ECAS 4 Collet](https://s.click.aliexpress.com/e/_DBXcy4h)  | 6 (8)
 [Kevlar or Low Stretch Braided Fishing Line](https://s.click.aliexpress.com/e/_DdfdWYt) ~0.4mm | 1
@@ -500,7 +500,9 @@ Loads the filament from the HUB to the nozzle, chaining LOAD EXTRUDER and LOAD H
 
 `SP_FILAMENT_CHANGE` 
 
-Replicates the entire unloading and loading procedure that is usually encountered during print time
+Replicates the entire unloading and loading procedure that is usually encountered during print time.  
+*Note that by default this macro will purge filament during the unload and load process dictated by variable_print_start_change_purge.*  
+*You can disable purging in the macro dropdown menu.*
  
 <br>
 
