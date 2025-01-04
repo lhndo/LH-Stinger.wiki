@@ -303,8 +303,8 @@ by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.print
 ## Distance Calibration
 
 
-1. Pick a reference point such as the top the filament hub
-2. Cut a piece of filament long enough to cover the distance to the nozzle and remove the PTFE tubes
+1. Cut a piece of filament long enough to cover the distance to the nozzle and remove the PTFE tubes
+2. Pick a reference point such as the top the filament hub
 3. Manually insert the filament strand and measure the following distances from your reference point
    1. **Distance to the filament sensor trigger point**
    2. **Distance to the extruder gears**
