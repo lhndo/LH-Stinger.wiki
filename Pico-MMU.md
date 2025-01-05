@@ -336,6 +336,8 @@ by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.print
 [extruder]
 max_extrude_only_velocity: 130
 max_extrude_only_accel: 3000
+max_extrude_only_distance: 1000.0
+max_extrude_cross_section: 5
 ```
 
 
@@ -390,6 +392,10 @@ max_extrude_only_accel: 3000
 </td>
 </tr>
 </table>
+
+<br>
+
+![](Imaages/MMU/../../Images/MMU/TipForming.png)
 
 #### Goals
 
@@ -761,6 +767,8 @@ On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Oc
 >[extruder]
 >max_extrude_only_velocity: 130
 >max_extrude_only_accel: 3000
+>max_extrude_only_distance: 1000.0
+>max_extrude_cross_section: 5
 > ```
 > 2. Load the filament normally, heat up your hotend and paste the following G-code in the console
 > ```
