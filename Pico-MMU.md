@@ -27,6 +27,7 @@
 - [Tips](#tips-1)
 - [Troubleshooting](#troubleshooting)
 - [FAQ](#faq)
+- [License](#license)
 
 <br>
 
@@ -821,5 +822,14 @@ On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Oc
 > 3. Hit "Transfer" on the subsequent dialogs
 > 4. Select your filament profile
 > 5. Go to the "Speed" tab part of the Process profile and adjust the speed, acceleration and jerk settings to according to your machine limits 
+
+<br>
+
+# License
+
+This work is licensed under a [Creative Commons (4.0 International License)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+[Attribution—Noncommercial—Share Alike](https://github.com/lhndo/LH-Stinger/blob/main/LICENSE.md)
+
+<img src="https://github.com/lhndo/LH-Stinger/raw/main/Images/CC.jpg" width="100">
 
 <br>
