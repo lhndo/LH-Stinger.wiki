@@ -88,7 +88,7 @@ Filament: PLA, PETG ,ASA etc.
 * Make sure your extrusion multiplier is spot on. The tolerances are very small so print some parts and check for fitting. 
 * Some slight post processing might be needed.
 * The Idler arms have to be printed top face down on a smooth sheet (not textured PEI) 
-    - You can improvise by taping a temporary piece of glass, fr4, etc over your printbed 
+    - You can improvise by flipping over your PEI sheet over and taping some Kapton on the smooth side, or taping down a temporary piece of glass, fr4, etc. over your printbed. 
 
 The assembly uses two small 2mm **TPU** tabs for pushing force.   
 If you don't have access to TPU then you can substitute them with some 2mm thick rubber or silicone patches.  
