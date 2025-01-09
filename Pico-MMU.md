@@ -9,7 +9,7 @@
     - [Accessories](#accessories)
 - [Assembly](#assembly)
   - [MMU Unit](#mmu-unit)
-  - [Winch](#winch)
+  - [Winch Drive](#winch-drive)
   - [Filament Sensor](#filament-sensor)
 - [Software](#software)
   - [Klipper](#klipper)
