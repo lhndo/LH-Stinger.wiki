@@ -556,13 +556,17 @@ You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/
 
 #### Printer
 
- 1. Slicer: Add: `_SP_PRINT_START LANE=[initial_tool] TEMP=[nozzle_temperature_initial_layer]` to your slicer's start G-code before the PRINT_START macro 
+ 1. Add: `_SP_PRINT_START LANE=[initial_tool] TEMP=[nozzle_temperature_initial_layer]` to your slicer's **Machine Start G-code** before the **PRINT_START** macro 
 
-2. Macros: Add: `_SP_PRINT_END` to your slicer's start G-code after the PRINT_END macro.
+2. Add: `_SP_PRINT_END` to your slicer's **Machine end G-code** after the **PRINT_END** macro
 
-3. Make sure there are no **M600** G-code commands emitted during filament change, such as **Change Filament G-code** or elsewhere
+3. Add:  `_SP_SET_PURGE PURGE=[first_flush_volume]` to the **Change Filament G-code** and make sure there are no other **M600** G-code commands set or emitted anywhere
+
+<br>
 
 ![](Images/MMU/orca_gcode.png)
+
+![](Images/MMU/purge.png)
 
 4. Set most fields of the `Multimaterial` tab to 0, and set the changing time to 20, or to your measured time later on.
  
