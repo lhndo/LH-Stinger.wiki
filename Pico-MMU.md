@@ -195,7 +195,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
   
       ![](Images/MMU/belt2.png)
 
-5. Command the servo to 128 degrees using the `SP_TEST_SERVO` macro  
+5. Command the servo to 132 degrees using the `SP_TEST_SERVO` macro  
     While holding the cam shaft in position with the last lane selected, insert the servo pulley back into the shaft matching the position in the image below (1)
 
    ![](Images/MMU/belt1.png) 
