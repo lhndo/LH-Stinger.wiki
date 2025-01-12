@@ -200,7 +200,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
    ![](Images/MMU/belt1.png) 
 
-6. Add the pulley cover and secure it with the M10 countersunk screw onto the servo shaft (1)
+6. Add the pulley cover and secure it with the M3 10mm countersunk screw onto the servo shaft (1)
 
 7. Slide the servo mount to the left so that the belt is tensioned (not too tight) and tighten the screw (2)
 
