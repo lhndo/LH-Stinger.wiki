@@ -214,7 +214,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 ## Winch Drive
 
-*The pulley stack is more tricky to set up. Look at the CAD and try to understand its functioning mechanism.*
+*First, please look at the [CAD model](http://tiny.cc/lhs-pico-mu) and try to understand its functioning mechanism.*
 
 1. Cut two 25cm strings
 2. Tie each thread to the CAM pulley and to the servo pulleys.  
