@@ -9,6 +9,7 @@
     - [Accessories](#accessories)
 - [Assembly](#assembly)
   - [MMU Unit](#mmu-unit)
+  - [Belt Drive](#belt-drive)
   - [Winch Drive](#winch-drive)
   - [Filament Sensor](#filament-sensor)
 - [Software](#software)
@@ -57,7 +58,7 @@ Item | Quantity
 [ECAS 4 Collet](https://s.click.aliexpress.com/e/_DBXcy4h)  | 6 (8)*
 [Kevlar or Low Stretch Braided Fishing Line](https://s.click.aliexpress.com/e/_DdfdWYt) ~0.4mm | 1 (Winch Drive)
 [Belt GT2  ](https://s.click.aliexpress.com/e/_okGVowl) ~20cm | 1 (Belt Drive)**
-[Heat Insert M3 5mm (D) x 4mm (L)](https://s.click.aliexpress.com/e/_Dci6SvT)  | 22
+[Heat Insert M3 5mm (D) x 4mm (L)](https://s.click.aliexpress.com/e/_Dci6SvT)  | 20 (23)*
 Screw Cap Head M3 10mm  | 3
 Screw Cap Head M3 22mm  | 2
 Screw Cap Head M3 30mm  | 2
@@ -174,6 +175,42 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 * It is expected for the assembly to settle in place after some days of operation, and you should go over to check and fine tune things after that period. The TPU/rubber tabs might relax, the slack/stretch in the winch might reach its final length, and partial creep/position of the plastic parts might reach their final position. 
 
 <br>
+
+
+## Belt Drive
+
+1. Cut a 25cm section of belt and trim it down to 4mm with a pair of scissors, or by using the [Belt Cutting Jig](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni) 
+
+    ![](Images/MMU/beltcut.png)
+
+    ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni/Assets/1.png)
+
+
+ 2. Move the adjustable sliding servo mount to the right, as close to the unit as possible
+ 3. Install the belt loop and trim it to the correct length  
+   
+     ![](Images/MMU/belt0.png)
+
+4. Disconnect the servo pulley from the shaft and rotate the cam shaft so that the last right lane is selected. Insert a filament strand before to create some pressure
+  
+      ![](Images/MMU/belt2.png)
+
+5. Command the servo to 128 degrees using the `SP_TEST_SERVO` macro 
+    While holding the cam shaft in position with the last lane selected, insert the servo pulley back into the shaft matching the position in the image below (1)
+
+   ![](Images/MMU/belt1.png) 
+
+6. Add the pulley cover and secure it with the M10 countersunk screw onto the servo shaft (1)
+
+7. Slide the servo mount to the left so that the belt is tensioned (not too tight) and tighten the screw (2)
+
+    ![](Images/MMU/belt3.png) 
+
+8. Home the servo by running the `SP_HOME` macro and proceed adjusting the cam shaft pressure and calibrating the servo selection angles
+
+<br>
+
+
 
 ## Winch Drive
 
