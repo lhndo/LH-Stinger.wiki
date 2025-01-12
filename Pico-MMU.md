@@ -19,6 +19,9 @@
   - [MMU Calibration](#mmu-calibration)
   - [Distance Calibration](#distance-calibration)
   - [Tip Forming Calibration](#tip-forming-calibration)
+- [Features](#features)
+  - [Guest Lane](#guest-lane)
+  - [Park Purge](#park-purge)
 - [Macros](#macros)
     - [TESTS](#tests)
     - [OPERATIONS](#operations)
@@ -103,6 +106,7 @@ If you don't have access to TPU then you can substitute them with some 2mm thick
 
 
 <br>
+<br>
 
 ## Options
 
@@ -148,6 +152,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Accessories%20-%20%40LH/Assets/2.png)
 
 
+<br>
 <br>
 
 
@@ -294,6 +299,7 @@ max_extrude_cross_section: 5
 ```
 
 <br>
+<br>
 
 # Hardware
 
@@ -308,6 +314,7 @@ The [provided configuration](https://github.com/lhndo/LH-Stinger/tree/main/User_
 If you plan running the same board, it is then recommended to download the **EBB42 Board Mount**
 by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.printables.com/model/1083174-mmu-multi-material-upgrade
 
+<br>
 <br>
 
 
@@ -412,16 +419,18 @@ max_extrude_cross_section: 5
     <em>push speed</em>
   </li>
   <li><strong>variable_cooldown_dist: 5 </strong> - mm<br>
-    <em>retract distance for the first cooldown move - short values (~5mm) act as a dip move instead - cooldown performs a pull, push, pull move - progressively slower and shorter</em>
+    <em>retract distance for the first cooldown move - short values (~5mm) act as a dip move - cooldown performs a pull, push, pull move - progressively slower and shorter</em>
   </li>
   <li><strong>variable_cooldown_pull_speed: 70 </strong>- mm/s<br>
     <em>fast pulling speed to break the filament from the meltzone</em>
   </li>
   <li><strong>variable_cooldown_pause: 0 </strong>- seconds<br>
     <em>pause after the first cooldown move</em>
+  <li><strong>variable_cooldown_secondary_moves: 1 </strong>- seconds<br>
+    <em>enable secondary push retract cooldown moves </em>
   </li>
   <li><strong>variable_dip_melt_gap: 2 </strong>- mm<br>
-    <em>distance from the meltzone where the filament dip move will stop before reaching it (how close to get to the fire) - this variable can make a big difference</em>
+    <em>0 disables dip move - distance from the meltzone where the filament dip move will stop before reaching it (how close to get to the fire) - this variable can make a big difference</em>
   </li>
   <li><strong>variable_dip_speed: 30 </strong>- mm/s<br>
     <em>how fast to approach the dip point</em>
@@ -466,9 +475,69 @@ max_extrude_cross_section: 5
 * Test with other filaments of the same type
   
 <br>
+<br>
 
 
+# Features
 
+## Guest Lane
+
+The ***Guest Lane*** feature provides an optional lane for introducing an additional guest filament, particularly useful for feeding TPU, or temporary filaments, without routing them through the **PICO MMU**.  
+
+This feature is particularly useful in 3 lane units with a 4 lane hub configuration, but can also be used in 4 lane Pico units, ideally with a 5 lane hub design.   
+
+The implementation makes it behave the same as having an extra lane, the only difference being that you will be prompted to insert or remove the filament by hand into the hub. The guest lane becomes **T3** in 3 lane units, and **T4** in four lane ones.   
+
+Once the filament is detected, the code will proceed with the lane change functions.
+
+![](Images/MMU/guest1.png)
+
+The guest lane feature is enabled by default in the configuration:
+`variable_has_guest_lane: 1`      *# enable guest lane support (eg. 3+1 setups) - the guest lane uses the last filament set in the slicer*
+
+<br>
+The Guest Lane will automatically correspond to the last filament listed in the slicer.  
+
+<br>
+
+![](Images/MMU/guest2.png)
+
+<br>
+
+## Park Purge
+
+The ***Park Purge*** feature enables printing without the need for purge towers on the print bed by purging into a bucket. It ensures the correct amount of filament is flushed, as specified by the slicer, to prevent color bleeding.
+
+<br>
+
+1. To set up this feature add `_SP_SET_PURGE PURGE=[first_flush_volume]` in the Change filament G-code section of the slicer
+
+    ![](Images/MMU/purge1.png)
+
+2. Disable the Prime Tower option in Process > Multimaterial
+
+    ![](Images/MMU/purge2.png)
+
+3. In **sp_mmu.cfg** set:
+
+```
+variable_use_park: 1
+variable_park_purge: 1 
+```
+<br>
+
+#### External Purge Macros
+
+To use this feature with external purge macros such as **Blobifier** do the following:
+
+1. Set `variable_park_purge` to **0**
+2. Use the **next_purge** variable for the purge length (mm): `printer['gcode_macro _SP_VARS_RUNTIME'].next_purge`  
+   
+      example:  `BLOBIFIER PURGE_LENGTH={printer['gcode_macro _SP_VARS_RUNTIME'].next_purge}`
+
+
+<br>
+<br>
 
 # Macros
 
@@ -487,6 +556,7 @@ max_extrude_cross_section: 5
 
 
 <br>
+
  
 ### TESTS 
 
