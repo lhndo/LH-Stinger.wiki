@@ -192,7 +192,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 
  2. Move the adjustable sliding servo mount to the right, as close to the unit as possible
- 3. Install the belt loop and trim it to the correct length  
+ 3. Install the belt loop and trim it to the correct length (~18.5cm) 
    
      ![](Images/MMU/belt0.png)
 
