@@ -688,6 +688,12 @@ You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/
 
 <br>
 
+5. Set `Retraction when switching material` to 0 
+
+![](Images/MMU/orca_extruder.png)
+
+<br>
+
 #### Filament
 
 In the Filament **Multimaterial** tab set all fields to 0
