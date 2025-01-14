@@ -184,7 +184,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 * Cut two pieces of gt2 belt measuring 5mm wide and 5 teeth (10mm) long and insert them as shown below
   * Alternatively you can do the same with 2mm thick rubber, silicone or TPU
 
-*TIP: You can secure them temporarily with some tape so they don't fall during installation, or insert them in the end before securing the cross support beam.*
+*TIP: You can secure them temporarily with tape so they don't fall during installation, or insert them in the end before securing the top tie beam.*
 
 ![](Images/MMU/tabs.png)
 
