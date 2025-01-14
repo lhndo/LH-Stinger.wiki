@@ -684,15 +684,17 @@ You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/
 
 2. Add: `_SP_PRINT_END` to your slicer's **Machine end G-code** after the **PRINT_END** macro
 
+![](Images/MMU/orca_gcode.png)
+
 3. Add:  `_SP_SET_PURGE PURGE=[first_flush_volume]` to the **Change Filament G-code** and make sure there are no other **M600** G-code commands set or emitted anywhere
+
 
 <br>
 
-![](Images/MMU/orca_gcode.png)
 
-![](Images/MMU/purge.png)
+![](Images/MMU/purge1.png)
 
-4. Set most fields of the `Multimaterial` tab to 0, and set the changing time to 20, or to your measured time later on.
+1. Set most fields of the `Multimaterial` tab to 0, and set the changing time to 20, or to your measured time later on.
  
 ![](Images/MMU/orca_printer.png)
 
