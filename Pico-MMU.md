@@ -579,7 +579,10 @@ In **sp_mmu.cfg** set:
 # Advance
 variable_infinite_spool: 1  
 ```
-*Note: For testing the feature during idle, enable the runout sensor from the dashboard, have a short piece of filament loaded and extrude extrude it until the end passes the sensor.*
+Notes: 
+
+* Make sure your park positions are defined since parking is enforced during this procedure
+* For testing the feature during idle, enable the runout sensor from the dashboard, have a short piece of filament loaded and extrude extrude it until the end passes the sensor.
 
 <br>
 <br>
