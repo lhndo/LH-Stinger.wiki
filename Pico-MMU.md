@@ -33,6 +33,7 @@
 - [Troubleshooting](#troubleshooting)
 - [FAQ](#faq)
 - [License](#license)
+  - [Support](#support)
 
 <br>
 
@@ -1007,7 +1008,7 @@ This work is licensed under a [Creative Commons (4.0 International License)](htt
 
 <br>
 
-## Support
+# Support
 
 If you have found any use of this, and you would like to support the development of this project you can follow the link below :wink: 
 
