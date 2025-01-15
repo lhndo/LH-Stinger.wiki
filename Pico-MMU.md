@@ -564,7 +564,7 @@ This feature is experimental since at the moment there is no post check routine 
 
 1. Filament ends and the filament sensor is triggered, generating a runout event
 2. Printer pauses print, parks and purges as much as possible of the old filament
-3. The new lane is loaded and slowly pushes the old filament inside though the hotend
+3. The new lane is loaded and slowly pushes the old filament though the hotend
 4. The rest of the old filament is purged out to avoid air gaps 
 5. Print resumes 
 
