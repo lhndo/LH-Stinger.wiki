@@ -22,6 +22,7 @@
 - [Features](#features)
   - [Guest Lane](#guest-lane)
   - [Park Purge](#park-purge)
+  - [Infinite Spool](#infinite-spool)
 - [Macros](#macros)
     - [TESTS](#tests)
     - [OPERATIONS](#operations)
