@@ -491,6 +491,7 @@ max_extrude_cross_section: 5
 # Features
 
 ## Guest Lane
+(In Dev Branch - Coming Soon)
 
 The ***Guest Lane*** feature provides an optional lane for introducing an additional guest filament, particularly useful for feeding TPU, or temporary filaments, without routing them through the **PICO MMU**.  
 
@@ -515,6 +516,7 @@ The Guest Lane will automatically correspond to the last filament listed in the 
 <br>
 
 ## Park Purge
+(In Dev Branch - Coming Soon)
 
 The ***Park Purge*** feature enables printing without the need for purge towers on the print bed by purging into a bucket. It ensures the correct amount of filament is flushed, as specified by the slicer, to prevent color bleeding.
 
@@ -546,6 +548,37 @@ To use this feature with external purge macros such as **Blobifier** do the foll
       Example:  `BLOBIFIER PURGE_LENGTH={printer['gcode_macro _SP_VARS_RUNTIME'].next_purge}`  
       This will probably go in the **[gcode_macro _SP_AFTER_CHANGE]** user macro section
 
+
+<br>
+
+## Infinite Spool
+(In Dev Branch - Coming Soon)
+
+The Infinite Spool feature allows for automatic loading of a new lane when a runout sensor event is triggered.
+The next available lane will be loaded (n+1), going back around to the first lane when reaching the end.
+
+This feature is experimental since at the moment there is no post check routine implemented to verify the success of the procedure. 
+
+#### Flow
+
+1. Filament ends and the filament sensor is triggered, generating a runout event
+2. Printer pauses print, parks and purges as much as possible of the old filament
+3. The new lane is loaded and slowly pushes the old filament inside though the hotend
+4. The rest of the old filament is purged out to avoid air gaps 
+5. Print resumes 
+
+As this process uses the new filament to push out the old one, it greatly depends on internal extruder geometry.   
+Based on my testing during development with the Orbiter 2 extruder I had a 100% success rate loading a new lane while pushing out the old one, but results my vary depending on the setup.  
+
+
+#### Setup
+
+In **sp_mmu.cfg** set:
+```
+# Advance
+variable_infinite_spool: 1  
+```
+*Note: For testing the feature during idle, enable the runout sensor from the dashboard, have a short piece of filament loaded and extrude extrude it until the end passes the sensor.*
 
 <br>
 <br>
