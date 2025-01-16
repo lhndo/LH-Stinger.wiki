@@ -204,15 +204,15 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 
  2. Move the adjustable sliding servo mount to the right, as close to the unit as possible
- 3. Install the belt loop and trim it to the correct length (~18.5cm) 
+ 3. Install the servo pulley for a test fit and trim the belt to the correct length (~18.5cm) 
    
      ![](Images/MMU/belt0.png)
 
-4. Disconnect the servo pulley from the shaft and rotate the cam shaft so that the last right lane is selected. Insert a filament strand before to create some pressure
+4. Remove the servo pulley from the shaft. Insert a filament strand in the last right lane and rotate the cam shaft so that the last right lane is selected as in the image below.
   
       ![](Images/MMU/belt2.png)
 
-5. Command the servo to 132 degrees using the `SP_TEST_SERVO` macro  
+5. Command the servo to 135 degrees using the `SP_TEST_SERVO` macro  
     While holding the cam shaft in position with the last lane selected, insert the servo pulley back into the shaft matching the position in the image below (1)
 
    ![](Images/MMU/belt1.png) 
@@ -724,21 +724,23 @@ You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/
 
 ![](Images/MMU/orca_gcode.png)
 
-3. Add:  `_SP_SET_PURGE PURGE=[first_flush_volume]` to the **Change Filament G-code** and make sure there are no other **M600** G-code commands set or emitted anywhere
+<!--
 
+3. Add:  `_SP_SET_PURGE PURGE=[first_flush_volume]` to the **Change Filament G-code** and make sure there are no other **M600** G-code commands set or emitted anywhere
 
 <br>
 
-
 ![](Images/MMU/purge1.png)
 
-1. Set most fields of the `Multimaterial` tab to 0, and set the changing time to 20, or to your measured time later on.
+--->
+
+3. Set most fields of the `Multimaterial` tab to 0, and set the changing time to 20, or to your measured time later on.
  
 ![](Images/MMU/orca_printer.png)
 
 <br>
 
-5. Set `Retraction when switching material` to 0 
+4. Set `Retraction when switching material` to 0 
 
 ![](Images/MMU/orca_extruder.png)
 
