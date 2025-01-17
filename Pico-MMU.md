@@ -496,7 +496,7 @@ max_extrude_cross_section: 5
 # Features
 
 ## Guest Lane
-(In Dev Branch - Coming Soon)
+
 
 The ***Guest Lane*** feature provides an optional lane for introducing an additional guest filament, particularly useful for feeding TPU, or temporary filaments, without routing them through the **PICO MMU**.  
 
@@ -521,7 +521,7 @@ The Guest Lane will automatically correspond to the last filament listed in the 
 <br>
 
 ## Park Purge
-(In Dev Branch - Coming Soon)
+
 
 The ***Park Purge*** feature enables printing without the need for purge towers on the print bed by purging into a bucket. It ensures the correct amount of filament is flushed, as specified by the slicer, to prevent color bleeding.
 
@@ -557,7 +557,6 @@ To use this feature with external purge macros such as **Blobifier** do the foll
 <br>
 
 ## Infinite Spool
-(In Dev Branch - Coming Soon)
 
 The Infinite Spool feature allows for automatic loading of a new lane when a runout sensor event is triggered.
 The next available lane will be loaded (n+1), going back around to the first lane when reaching the end.
