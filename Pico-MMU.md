@@ -186,6 +186,10 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 * Cut two pieces of gt2 belt measuring 5mm wide and 5 teeth (10mm) long and insert them as shown below
   * Alternatively you can do the same with 2mm thick rubber, silicone or TPU
 
+Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut from random household items
+
+
+
 *TIP: You can secure them temporarily with tape so they don't fall during installation, or insert them in the end before securing the top tie beam.*
 
 ![](Images/MMU/tabs.png)
@@ -196,12 +200,11 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 ## Belt Drive
 
-1. Cut a 25cm section of belt and trim it down to 4mm with a pair of scissors, or by using the [Belt Cutting Jig](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni) 
+1. Cut a 25cm section of belt and trim it down to 4mm with a pair of scissors (takes 10 seconds), or by using the [Belt Cutting Jig](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni) 
 
     ![](Images/MMU/beltcut.png)
 
     ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni/Assets/1.png)
-
 
  2. Move the adjustable sliding servo mount to the right, as close to the unit as possible
  3. Install the servo pulley for a test fit and trim the belt to the correct length (~18.5cm) 
@@ -724,7 +727,7 @@ You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/
 
 ![](Images/MMU/orca_gcode.png)
 
-<!--
+
 
 3. Add:  `_SP_SET_PURGE PURGE=[first_flush_volume]` to the **Change Filament G-code** and make sure there are no other **M600** G-code commands set or emitted anywhere
 
@@ -732,7 +735,7 @@ You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/
 
 ![](Images/MMU/purge1.png)
 
---->
+
 
 3. Set most fields of the `Multimaterial` tab to 0, and set the changing time to 20, or to your measured time later on.
  
@@ -861,8 +864,48 @@ On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Oc
 * Try fine tuning the initial pushing distances in the tip forming macro
 
 
-  
+#### Klipper Error: "Pin PB6 used multiple times in config"
 
+* Make sure you have a only one [duplicate_pin_override] section in your config, and consolidate all the pins in that one.
+
+
+#### Klipper Error: "Section 'servo sp_servo' is not a valid config section"
+
+* This error was encountered in proprietary versions of klipper such as Creality. 
+* Make sure servo.py is present in \klipper\klippy\extras, and if not, copy that file from the official klipper repro
+
+
+
+#### MCU Protocol Error: Firmware mismatch on BTT EBB42
+
+Your MCU needs to be flashed with the same version of klipper running on your host.
+
+
+**BTT EBB 42 V1.2 - Klipper Firmware Flashing**
+
+1. SSH to your Raspberry Pi
+2. On the EBB 42 press and hold the **BOOT** button followed by the **RST** button to enter the DFU mode
+3. Run `cd ~/klipper/` and then `make menuconfig`
+4. Match the settings to the attached image
+5. Press **Q** and **Y** to exit and save
+6. Run `make clean` and `make`
+7. Run `lsusb` and verify that the board is connected and booted in DFU mode 
+8. Look for **STM Device in DFU Mode** and copy the address ID (eg. **0483:df11**)
+9. Run `sudo dfu-util -d 0483:df11 -R -a 0 -s 0x8000000:leave -D out/klipper.bin` to flash the board (replace the **ID** after **-d** if required)
+10. Press **RST **button then run `ls /dev/serial/by-id/*` to find the serial port of the board 
+11. Replace the [mcu PICO_MMU] serial in **sp_mmu.cfg** if needed eg. **serial: /dev/serial/by-id/usb-Klipper_stm32g0b1xx_4E0026001250425539383920-if00**
+12. Run  `sudo systemctl restart klipper`
+
+Note: If at the end of the dfu-util flashing process you see the following error messages, just ignore them. The flash procedure was probably successful.
+
+```
+Download done.
+File downloaded successfully
+dfu-util: Error during download get_status
+Failed to flash 
+```
+
+![](Images/MMU/ebb_firmware.png)
 
 <br>
 
