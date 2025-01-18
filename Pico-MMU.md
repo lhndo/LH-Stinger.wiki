@@ -1020,6 +1020,7 @@ Failed to flash
 > * Digital or analog doesn't matter, the wiring and control is identical
 > * Don't buy hobby electronics servos or clones. Get a reputable RC brand that has been heavily tested on RC builds. Check with your local hobby store.
 > * Alternatively look at the TradRack BOM servo recommendations which use a similar format
+> * Don't run servos with higher specs/sizes than the recommended EMAX on an EBB42. Its 5V rail is specced for 1A, while larger servos high 1.5A+ when stalled.
 
 <br>
 
