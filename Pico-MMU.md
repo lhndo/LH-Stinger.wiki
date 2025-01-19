@@ -1028,7 +1028,7 @@ Failed to flash
 > A: 
 > * The STL files are packed in a **.3mf** project file which can be opened in any Slic3r derivative software (Prusa Slicer, SuperSlicer, BambuLab etc.)
 > * All the parts are prepared in the **Stinger Pico MMU.3mf** file which can be downloaded from [GitHub](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH)
-> * The project file is originally made for Orca Slicer and includes a multitude of custom settings, such as custom seams, infill orientation, perimeter modes, etc. 
+> * The project file is originally made for Orca Slicer and includes a multitude of custom settings, such as individual layer heights, custom seams, custom supports, infill orientation, perimeter modes, etc. 
 >   It allows me to organize the printed plates, define critical settings, communicate information regarding optional parts, and quickly update the project.  
 > * If you need the individual STL files you can either load the .3mf in one of the slicers mentioned above, select the parts, right click and hit export. Alternately if you can export the files from the CAD source.
 
