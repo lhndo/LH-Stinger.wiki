@@ -47,9 +47,14 @@ Washer | M3 7x0.5mm | 2
 
 <br>
 
-:exclamation: It is recommended to fully build the toolhead off the printer and mounted onto the X rail cart detached from the linear rail, sitting on a dummy plastic rail holder (part of Other Parts.3mf).    
+:exclamation: Recommendations: 
+* Start by setting up the [Toolhead Probe Dock](#toolhead-probe-dock). If the magnet installation fails you might need to re-print the toolhead.
+  
+* Fully build and assemble the toolhead off the printer. Mount it onto the X MGN12H rail cart (detached from the linear rail) and have it sit on a dummy plastic rail holder (part of Other Parts.3mf).    
 
 The same procedure can be used for servicing the toolhead off the printer by disconnecting it from the Tensioning Block and sliding it off the rail onto a dummy plastic rail holder.
+
+
 
 
 <br>
