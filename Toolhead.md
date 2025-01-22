@@ -139,6 +139,9 @@ Screw Socket Head | M3 40mm | 1
 ##### Installation Steps
 
 1. Get familiar with the orientation of the switch and the screws by checking the taper of the side slots
+
+![](Images/Guide/qd.png)
+
 2. Measure the magnets (6x3mm) and the inner diameter of the magnet sockets
 3. Use a 6mm drill bit to clear up the holes, or reprint the part using shrink compensation if needed
 4. Cut the middle pin of the microswitch and insert it into the printed body
