@@ -1,6 +1,10 @@
 # Contents
 
 - [Contents](#contents)
+- [Post Build Checks](#post-build-checks)
+  - [Endstops](#endstops)
+  - [Stepper Motors](#stepper-motors)
+    - [Troubleshooting](#troubleshooting)
 - [Belt Tension](#belt-tension)
 - [AWD Y Stepper Motor Sync](#awd-y-stepper-motor-sync)
     - [When to Sync](#when-to-sync)
@@ -11,13 +15,74 @@
 - [Extruder Rotation Distance](#extruder-rotation-distance)
 - [Z Offset](#z-offset)
 - [Bed Tramming](#bed-tramming)
-    - [Troubleshooting](#troubleshooting)
+    - [Troubleshooting](#troubleshooting-1)
 - [Bed Mesh](#bed-mesh)
 - [Resonance Testing](#resonance-testing)
     - [Tuning](#tuning)
     - [Tips](#tips)
 - [Printing](#printing)
 - [Slicing](#slicing)
+  - [Quick Note on Layer Stacking](#quick-note-on-layer-stacking)
+
+<br>
+<br>
+
+# Post Build Checks
+
+## Endstops
+1. Move the axis away from the endstops and have the QuickDraw probe docked on the printer
+2. Navigate to Mainsail>Machine tab and refresh the endstop status. 
+   The result should be the following:
+![](Images/Guide/end1.png)
+3. Attach the QuickDraw probe on the toolhead and refresh the endstop status:
+![](Images/Guide/end2.png)
+4. Move the toolhead/bed so they would trigger the endstops and check if their status changes to TRIGGERED (you will need to hit the refresh button). 
+5. Perform the same checks by activating the microswitches from the toolhead and from the bottom of the Z rail.
+
+<br>
+
+## Stepper Motors
+
+To verify that the motors move in the correct direction perform the following checks:
+
+1. Move the bed, toolhead and Z axis to the middle 
+2. Make sure all steppers are disabled, run M84
+3. Check that the axis move in the correct direction after running the corresponding command 
+   
+#### X
+*Toolhead moves to the right* 
+`M84`
+`FORCE_MOVE STEPPER=stepper_x DISTANCE=5 VELOCITY=10 `
+
+#### Y
+*Bed moves towards the front of the printer* 
+`M84`
+`FORCE_MOVE STEPPER=stepper_y DISTANCE=5 VELOCITY=10`
+
+`M84`
+`FORCE_MOVE STEPPER=stepper_y1 DISTANCE=5 VELOCITY=10`
+
+
+#### Z
+*Left side of the Z axis moves up* 
+`M84`
+`FORCE_MOVE STEPPER=stepper_z DISTANCE=1 VELOCITY=5`
+
+*Right side of the Z axis moves up* 
+`M84`
+`FORCE_MOVE STEPPER=stepper_z1 DISTANCE=1 VELOCITY=5`
+
+<br>
+
+
+### Troubleshooting
+
+**Wrong direction**
+* To reverse the direction of a motor you have to flip the `dir_pin:` from **printer.cfg** by either adding or removing a `!` character in front of the pin name. E.g: **dir_pin: !PE10**
+
+
+**Motors sides reversed**
+* If the motors don't match the intended side, then you have to swap their plugs from the mainboard or breakout board side. E.g.  Z swapped with Z1
 
 <br>
 <br>
@@ -31,6 +96,7 @@
 **Z - 90hz**   (Pluck the rear belt segment)  
 
 <br>
+
 
 #### Y Axis Belt Tensioning
 
