@@ -188,7 +188,7 @@ Screw Socket Head | M3 40mm | 1
 1. Strip a slightly longer section of wire and twist the strands together.  
 2. Insert the cable in the dock and out of the magnet holes.  
    The wiring order doesn't matter since the microswitch just closes or opens the circuit
-3. Push the magnets in the holes of the dock while keeping the cable on the side.
+3. Push the magnets (two on each side, four in total) in the holes of the dock while keeping the cable compressed on the side.
    * Make sure the the polarity of the magnets matches the probe if you assembled that one first. If not, then it is usually recommended to have them opposite between each side, but it doesn't matter much
    * The magnets should be absolutely level and protrude less than 1mm from the dock
 4. Trim the excess cable
