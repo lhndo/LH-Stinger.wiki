@@ -36,7 +36,7 @@
 ![](Images/Guide/end1.png)
 3. Attach the QuickDraw probe on the toolhead and refresh the endstop status:
 ![](Images/Guide/end2.png)
-4. Move the toolhead/bed so they would trigger the endstops and check if their status changes to TRIGGERED (you will need to hit the refresh button). 
+4. Move the toolhead and the bed so they would trigger the endstops and check if their status changes to TRIGGERED (you will need to hit the refresh button). 
 5. Perform the same checks by activating the microswitches from the toolhead and from the bottom of the Z rail.
 
 <br>
@@ -50,27 +50,27 @@ To verify that the motors move in the correct direction perform the following ch
 3. Check that the axis move in the correct direction after running the corresponding command 
    
 #### X
-*Toolhead moves to the right* 
-`M84`
+*Toolhead moves to the right*  
+`M84`  
 `FORCE_MOVE STEPPER=stepper_x DISTANCE=5 VELOCITY=10 `
 
 #### Y
-*Bed moves towards the front of the printer* 
-`M84`
-`FORCE_MOVE STEPPER=stepper_y DISTANCE=5 VELOCITY=10`
+*Bed moves towards the front of the printer*  
+`M84`  
+`FORCE_MOVE STEPPER=stepper_y DISTANCE=5 VELOCITY=10`  
+  
+`M84`  
+`FORCE_MOVE STEPPER=stepper_y1 DISTANCE=5 VELOCITY=10`  
 
-`M84`
-`FORCE_MOVE STEPPER=stepper_y1 DISTANCE=5 VELOCITY=10`
 
-
-#### Z
-*Left side of the Z axis moves up* 
-`M84`
+#### Z  
+*Left side of the Z axis moves up*  
+`M84`  
 `FORCE_MOVE STEPPER=stepper_z DISTANCE=1 VELOCITY=5`
-
-*Right side of the Z axis moves up* 
-`M84`
-`FORCE_MOVE STEPPER=stepper_z1 DISTANCE=1 VELOCITY=5`
+ 
+*Right side of the Z axis moves up*  
+`M84`  
+`FORCE_MOVE STEPPER=stepper_z1 DISTANCE=1 VELOCITY=5`  
 
 <br>
 
