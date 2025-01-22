@@ -1266,7 +1266,7 @@ If you reached this stage in your build congratulations and many thanks for your
 I hope the Stinger serves you well, and you'll enjoy using it for your projects. 
 Before obsessing over fine details I recommend going though some daily prints, having fun with it, and maybe not jumping straight away into exploring the absolute limits of the machine until gaining more experience with it :) 
 
-As a next step, I recommend performing the following checks: [Tuning - Post Build Checks](Tuning.md#post-build-check)
+As a next step, I recommend performing the following checks: [Tuning - Post Build Checks](Tuning#post-build-check)
 
 and also getting familiar with the following guides:
 
