@@ -54,7 +54,7 @@ If you prefer to download the individual parts, then the following ones are requ
 
 <br>
 
-* :arrow_forward: For a complete set-up please follow the [**LH Stinger - Software Installation Guide**](https://github.com/lhndo/LH-Stinger/tree/main/Config/Klipper_Config)
+:arrow_forward: For a complete set-up please follow the [**LH Stinger - Software Installation Guide**](https://github.com/lhndo/LH-Stinger/tree/main/Config/Klipper_Config)
 
 
 <br>
@@ -87,7 +87,7 @@ Firmware flashing instructions:  **[[FYSETC S3 H7 Firmware Guide]]**
 <br>
 
 #### Nozzle ADXL Probe
-To flash the ADXL probe please follow the these instructions: https://github.com/FYSETC/Nozzle-Input-Shaper/issues/9
+For flashing the ADXL probe please follow the these instructions: https://github.com/FYSETC/Nozzle-Input-Shaper/issues/9
 
 <br>
 
