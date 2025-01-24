@@ -52,11 +52,22 @@ If you prefer to download the individual parts, then the following ones are requ
 
 # Configuration
 
-## Firmware
+<br>
+
+* :arrow_forward: For a complete set-up please follow the [**LH Stinger - Software Installation Guide**](https://github.com/lhndo/LH-Stinger/tree/main/Config/Klipper_Config)
+
+
+<br>
+
+### Firmware
 
 #### Fysetc Spider 3.0 H723 - STM32H723VGT6
 
-**Flash with the following settings:**
+Firmware flashing instructions:  **[[FYSETC S3 H7 Firmware Guide]]**
+
+<br>
+
+**Reference Firmware Settings:**
 
 ```
 [*] Enable extra low-level configuration options
@@ -71,15 +82,16 @@ If you prefer to download the individual parts, then the following ones are requ
 
 *\* or Serial Communication interface (USART1 PA10/PA9) for direct UART to Pi connection (USB recommended)*
 
-For firmware flashing instruction please visit the **[[FYSETC S3 H7 Firmware Guide]]**
 
+
+<br>
 
 #### Nozzle ADXL Probe
 To flash the ADXL probe please follow the these instructions: https://github.com/FYSETC/Nozzle-Input-Shaper/issues/9
 
+<br>
 
-
-## Klipper
+### Klipper
 
 
  :children_crossing: It is recommended to use the **FYSETC Kit** configuration files from the LH Stinger Repository linked below.  
@@ -256,6 +268,8 @@ The Kit includes extra fasteners but you might need to supplement with a few of 
 <br>
 
 # Issues
+
+:large_orange_diamond: Please go though your FYSETC KIT content and verify the state of the following reported issues:
 
 <br>
 
