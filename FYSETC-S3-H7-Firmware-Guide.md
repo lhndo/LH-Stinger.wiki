@@ -60,8 +60,7 @@ To flash the firmware the board has to be booted into USB DFU mode.
 
 1. Start KIAUH
 ```
-cd kiauh
-./kiauh
+~/kiauh/kiauh.sh
 ```
    - Select **[Advanced] (4)** from the menu 
 
