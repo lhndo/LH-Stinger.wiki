@@ -73,7 +73,7 @@ And then **[Build + FLash] (4)**
 
 <br>
 
-2. Set the firmware to the following settings, then press **Q** to finish and save the settings.
+2. Set the firmware to the following settings, then press **Q** to finish and save the settings with **Y** when prompted.
    - If you connect the board to the PI though the Serial UART interface then switch the communication to:  **Serial Communication interface (USART1 PA10/PA9)**
 
 ```

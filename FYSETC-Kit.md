@@ -54,7 +54,7 @@ If you prefer to download the individual parts, then the following ones are requ
 
 ## Firmware
 
-Fysetc Spider 3.0 H723 - STM32H723VGT6
+#### Fysetc Spider 3.0 H723 - STM32H723VGT6
 
 **Flash with the following settings:**
 
@@ -72,6 +72,11 @@ Fysetc Spider 3.0 H723 - STM32H723VGT6
 *\* or Serial Communication interface (USART1 PA10/PA9) for direct UART to Pi connection (USB recommended)*
 
 For firmware flashing instruction please visit the **[[FYSETC S3 H7 Firmware Guide]]**
+
+
+#### Nozzle ADXL Probe
+To flash the ADXL probe please follow the these instructions: https://github.com/FYSETC/Nozzle-Input-Shaper/issues/9
+
 
 
 ## Klipper
