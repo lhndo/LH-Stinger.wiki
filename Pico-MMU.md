@@ -10,7 +10,6 @@
 - [Assembly](#assembly)
   - [MMU Unit](#mmu-unit)
   - [Belt Drive](#belt-drive)
-  - [Winch Drive](#winch-drive)
   - [Filament Sensor](#filament-sensor)
 - [Software](#software)
   - [Klipper](#klipper)
@@ -61,7 +60,6 @@ Item | Quantity
 [BMG Drive Gear](https://s.click.aliexpress.com/e/_DErKaQz) (with grub screw) | 3 (4)*
 [PTFE Tube 4mm OD, 3mm ID](https://s.click.aliexpress.com/e/_DCqpjY5)  | 1
 [ECAS 4 Collet](https://s.click.aliexpress.com/e/_DBXcy4h)  | 6 (8)*
-[Kevlar or Low Stretch Braided Fishing Line](https://s.click.aliexpress.com/e/_DdfdWYt) ~0.4mm | 1 (Winch Drive)
 [Belt GT2  ](https://s.click.aliexpress.com/e/_okGVowl) ~20cm | 1 (Belt Drive)**
 [Heat Insert M3 5mm (D) x 4mm (L)](https://s.click.aliexpress.com/e/_Dci6SvT)  | 20 (23)*
 Screw Cap Head M3 10mm  | 3
@@ -177,7 +175,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 * Don't forget to insert a filament strand that goes though all the lanes at (2)
 * Lube the printed herringbone gears and the tip of the cams with Super Lube
-* It is expected for the assembly to settle in place after some days of operation, and you should go over to check and fine tune things after that period. The TPU/rubber tabs might relax, the slack/stretch in the winch might reach its final length, and partial creep/position of the plastic parts might reach their final position. 
+* It is expected for the assembly to settle in place after some days of operation, and you should go over to check and fine tune things after that period. The TPU/rubber tabs might relax and the partial creep/position of the plastic parts might reach their final state. 
 
 <br>
 
@@ -232,34 +230,6 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
 
 
-## Winch Drive
-
-*First, please look at the [CAD model](http://tiny.cc/lhs-pico-mu) and try to understand its functioning mechanism.*
-
-1. Cut two 25cm strings
-2. Tie each thread to the CAM pulley and to the servo pulleys.  
-    - On each pulley, thread the string though the holes, from inside to outside and then back inside
-    - Tie three or four normal knots and cut the excess string    
-
-![](Images/MMU/tie.png)
-
-3. Loop the wires over the CAM pulley as shown in the CAD assembly
-4. Close both sides of the assembly (side arms with bearing holes) and make sure the strings are looped the right way  
-5. Install the printed CAM alignment guide that sets the 0 position
-6. Power on the servo (printer) and set the angle to 0 (it is usually 0 when it receives power)
-7. Roll the wire on the first servo pulley while bringing it closer to the servo shaft.
-8.  With the string tensioned, insert the first pulley into the geared shaft
-9. Repeat the procedure with the second pulley
-10. Finish by tightening the screw that holds the pulley stack onto the servo shaft  
-
-<br>
-
-*Note: After the set-in period you will need to re-tension the mechanism by disconnecting the pulleys from the servo side and repeating steps 5 to 10.*
-
-<br>
-Video:
-
-https://github.com/user-attachments/assets/9c9595f5-44c6-4c4d-97ec-6a70c5e83886
 
 
 
@@ -832,14 +802,6 @@ On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Oc
 * Increase variable_dist_sensor_to_synced_move and variable_overshoot_factor
 * This error happens due to a klipper bug  on short homing moves along with a possible overloaded system
 
-#### Winch wires becoming loose 
-
-* This can happen due to the following 
-  * Your setup is new and things haven't stretched to their final length
-  * The string is too elastic
-  * The Servo pulleys slip from the servo shaft
-  * There is too much force applied onto the arms causing the servo to buzz and stretching the pulleys to extreme
-
 
 #### Some lanes don't work properly during print
 
@@ -1041,6 +1003,15 @@ Failed to flash
 > 3. Hit "Transfer" on the subsequent dialogs
 > 4. Select your filament profile
 > 5. Go to the "Speed" tab part of the Process profile and adjust the speed, acceleration and jerk settings to according to your machine limits 
+
+<br>
+
+#### Q: What happened to the winch drive version?
+> A: 
+> The winch drive was retired to simplify the choice process and get rid of the confusion for new users
+> The previous assembly guide can be found here:  [Pico-MMU-Winch](Pico-MMU-Winch)
+> And the files here: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Legacy
+
 
 <br>
 
