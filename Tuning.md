@@ -227,9 +227,14 @@ Bed:
 
 # Z Offset
 
+:exclamation: Note: Before setting up the Z-Offset, it is recommended to hot tighten your nozzle and nozzle extender by heating up your hotend above your maximum printing temperature (~290C) and tightening them at around 1.8Nm of torque (light-medium torque). When tightening the nozzle into the extender, make sure to hold the extender so that you won't screw both at the same time into the heater block.
+
+<br>
+
+
 ![Z Offset](Images/Guide/offset.png)
 
-I prefer to using the following workflow for setting up the Z Offset:
+For setting up the Z-Offset I prefer to using the following workflow:
 
 #### Babystepping
 
@@ -244,6 +249,8 @@ I prefer to using the following workflow for setting up the Z Offset:
 <br>
 
 #### Live Adjust
+
+This procedure assumes your Extruder rotation distance was previously calibrated.  
 
 * Start printing a single large flat layer
 * Babystep the Z-Offset while printing to fine adjust your Z-Offset
