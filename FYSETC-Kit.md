@@ -87,7 +87,7 @@ Firmware flashing instructions:  **[[FYSETC S3 H7 Firmware Guide]]**
 <br>
 
 #### Nozzle ADXL Probe
-For flashing the ADXL probe please follow the these instructions: https://github.com/FYSETC/Nozzle-Input-Shaper/issues/9
+For flashing the ADXL probe please follow these instructions: https://github.com/FYSETC/Nozzle-Input-Shaper/issues/9
 
 <br>
 
@@ -221,7 +221,7 @@ _Image by Aavikkokettu_
 
 ### UHF Aux Fan Aero Diverter
 
-* For UHF hotend variatnts it is recommended to use the Aux Aero diverter from User Mods
+* For UHF hotend variants it is recommended to use the Aux Aero diverter from User Mods
 This will provide better hotend shielding and part cooling 
 https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/UHF_AUX_Aero_Diverter
 
@@ -232,10 +232,21 @@ https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/UHF_AUX_Aero_Di
 
 ### ADXL
 
-The Fysetc Nozzle ADXL doesn't get permanently mounted on the Toolhead Tensioner Block like the base Stinger variant.  
-It is meant to be nozzle mounted only during the X axis resonance testing procedure.   
+The Fysetc Nozzle ADXL is meant to be temporarily nozzle mounted only during the X axis resonance testing procedure.   
 
-When testing the Y axis, it is mounted on the [**FYSETC Nozzle ADXL Bed Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Fysetc%20Nozzle%20ADXL%20Bed%20Mount%20-%20%40LH), which is also included in the **Other Parts.3mf**  plate
+When testing the Y axis, it is mounted on the bed with the following mount: [**FYSETC Nozzle ADXL Bed Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Fysetc%20Nozzle%20ADXL%20Bed%20Mount%20-%20%40LH), which is also included in the **Other Parts.3mf** plate.   
+
+The bed mount is then secured with a thin double sided mounting tape thinner than 0.1mm and the adxl PCB is secured with a spare V6 nozzle screwed into the mount.  
+
+More details can be found here: https://github.com/lhndo/LH-Stinger/wiki/Tuning#resonance-testing
+
+#### Software setup:
+
+* The ADXL probe firmware needs to be updated by follow these instructions: https://github.com/FYSETC/Nozzle-Input-Shaper/issues/9
+
+* The **adxl.cfg** include needs to be un-commented from the printer.cfg configuration.
+
+* The serial address from **adxl.cfg** needs to be updated to match your device
 
 <br>
 
