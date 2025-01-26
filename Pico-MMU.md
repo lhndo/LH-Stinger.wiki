@@ -679,7 +679,7 @@ Replicates the entire unloading and loading procedure that is usually encountere
 
 ### SET 
 
-`SP_FORCE_SET_LOADED_LANE` and `SP_FORCE_SET_HOTEND_LOADED`
+`SP_FORCE_SET_LOADED_LANE`
 
 The loaded lane and state of the hotend are always tracked and saved on the SD to be recalled between host resets
 
