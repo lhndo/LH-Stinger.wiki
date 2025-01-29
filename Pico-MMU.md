@@ -565,7 +565,7 @@ Notes:
 If you are using a filament cutter, set the following:
 
 * `variable_dist_filament_park` - mm - distance from the extruder gears to the cutting point 
-* `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting point (below dist_filament_park)
+* `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting point (below dist_filament_park) - set it to 5mm or longer 
  
 <br>
 
