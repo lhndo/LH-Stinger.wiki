@@ -516,9 +516,9 @@ variable_park_purge: 1
 
 #### External Purge Macros
 
-To use this feature with external purge macros such as **Blobifier** do the following:
+To use this feature with your own purge macros such as **Blobifier** do the following:
 
-1. Set `variable_park_purge` to **0**
+1. Set `variable_park_purge` to **0** to disable the built-in purge
 2. Use the **next_purge** variable for the purge length (mm): `printer['gcode_macro _SP_VARS_RUNTIME'].next_purge`  
    
       Example:  `BLOBIFIER PURGE_LENGTH={printer['gcode_macro _SP_VARS_RUNTIME'].next_purge}`  
