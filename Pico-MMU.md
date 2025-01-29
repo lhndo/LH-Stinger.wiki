@@ -558,6 +558,51 @@ Notes:
 * For testing the feature during idle, enable the runout sensor from the dashboard, have a short piece of filament loaded and extrude extrude it until the end passes the sensor.
 
 <br>
+
+## Filament Cutter
+
+If you are using a filament cutter, set the following:
+
+* `variable_dist_filament_park` - mm - distance from the extruder gears to the cutting point 
+* `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting point (below dist_filament_park)
+ 
+<br>
+
+* Change the `_SP_TIP_FORM` to the example below, and modify it for your setup if needed:
+
+<br>
+
+```py
+[gcode_macro _SP_TIP_FORM]   ## Tip forming user macro called during the tip forming procedure  - Filament Cut Macros go here
+variable_cut_position: 254
+variable_clear_position: 220
+variable_cut_speed: 200
+variable_approach_speed: 400
+variable_filament_retract_speed: 130
+variable_z_hop: 0.4
+
+gcode:  
+  {% set sp = printer['gcode_macro _SP_VARS'] %}
+  {% set fil_cut_position = sp.dist_extruder_to_meltzone - sp.dist_filament_park - sp.tip_length_below_cut %}
+  {% set hop = [printer.toolhead.axis_maximum.z, printer.gcode_move.gcode_position.z+z_hop] | min  %} 
+  {% if not "x" in printer.toolhead.homed_axes %}
+    G28 X
+  {% endif %}
+  G90
+  M83
+
+  {% if "z" in printer.toolhead.homed_axes and z_hop > 0 %}
+    G0 Z{hop}                                            ## Z Hop
+  {% endif %}
+  
+  G0 X{clear_position} F{60*approach_speed}              ## Fast approach cutting zone
+  G0 E-{fil_cut_position} F{60*filament_retract_speed}   ## Retract filament to the cut position 
+  G0 X{cut_position} F{60*cut_speed}                     ## Cut
+  G0 X{clear_position} F{60*cut_speed}                   ## Clear
+  ```
+
+
+<br>
 <br>
 
 # Macros
