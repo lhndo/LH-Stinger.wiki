@@ -22,6 +22,7 @@
   - [Guest Lane](#guest-lane)
   - [Park Purge](#park-purge)
   - [Infinite Spool](#infinite-spool)
+  - [Filament Cutter](#filament-cutter)
 - [Macros](#macros)
     - [TESTS](#tests)
     - [OPERATIONS](#operations)
@@ -32,7 +33,7 @@
 - [Troubleshooting](#troubleshooting)
 - [FAQ](#faq)
 - [License](#license)
-  - [Support](#support)
+- [Support](#support)
 
 <br>
 
