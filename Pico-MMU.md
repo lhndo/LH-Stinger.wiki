@@ -91,7 +91,7 @@ Screw Grub M3 6mm (optional)  | 2
 
 ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Assets/2.png)
 
-Filament: PLA, PETG ,ASA etc.
+Filament: PLA, PETG, etc.
 
 
 * 0.4mm nozzle, 0.4mm line width, 0.2mm layer height (idler arms at 0.12mm if you can print that well)
@@ -120,6 +120,17 @@ GitHub:
 
 <br>
 
+### Filament Cutters 
+
+For Orbiter 2 and Sherpa Mini: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/Filament%20Cutter%20-%20Orbiter%20-%20Sherpa%20-%20%20%40RPi
+
+
+
+![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/Toolhead/Filament%20Cutter%20-%20Orbiter%20-%20Sherpa%20-%20%20%40RPi/Assets/1.png)
+
+
+<br>
+
 ### Spool Holder 
 
 GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Spool%20Holder%20-%20%40LH
@@ -131,9 +142,12 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Spool%20Hold
 
 ### BTT EBB42 Board Mount  
 
-#### by [Nick1](https://www.printables.com/@Nick1)
-
+* 3 Lane Version by [Nick1](https://www.printables.com/@Nick1)
 Printables: https://www.printables.com/model/1083174-mmu-multi-material-upgrade
+
+* 4 Lane Version by [Janusz Wojciechowski](https://www.printables.com/@JanuszWojciec_551666)
+Printables: https://www.printables.com/model/1167843-a-pillar-ebb42-for-4-line-pico-mmu
+
 
 
 
@@ -169,7 +183,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 * Please reference the CAD model for assembly and part reference
 * The entire assembly can be done off the stepper motor, and then mounting it on in the end
-* The following screw (1) should not be torque all the way, just enough so that it allows the idler arm to fall by itself  
+* The following screw (1), along with the rest of the in-line screws acting as shafts, should not be torqued all the way. Just enough so that it allows the idler arm to fall by itself  
  <br>
 
  ![](Images/MMU/atips.png)
