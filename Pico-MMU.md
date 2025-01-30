@@ -587,7 +587,7 @@ If you are using a filament cutter, set the following:
 [gcode_macro _SP_TIP_FORM]   ## Tip forming user macro called during the tip forming procedure  - Filament Cut Macros go here
 variable_cut_position: 254
 variable_clear_position: 220
-variable_cut_speed: 200
+variable_cut_speed: 140
 variable_approach_speed: 400
 variable_filament_retract_speed: 130
 variable_z_hop: 0.4
