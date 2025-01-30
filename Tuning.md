@@ -238,12 +238,10 @@ For setting up the Z-Offset I prefer to using the following workflow:
 
 #### Babystepping
 
-* Home the printer and dock the probe
-* Run the "**PARKCENTER**" macro to position the nozzle in the center of the bed
-* Increase the Z-Offset a few times( use +0.05 ) with the dashboard controls above
+* Run the "**PARKCENTER**" macro to home and position the nozzle in the center of the bed
 * Lower the toolhead to Z: 2mm using the main Toolhead controls
-* Place a paper under the nozzle and lower Z further to 0. If it touches at 0, increase the Z-Offset more.
-* Start lowering the Z-Offset until you feel the nozzle scraping the paper
+* Place a paper under the nozzle and lower Z further to 0. If it touches at 0, increase the Z-Offset using the controls depicted above.
+* Start lowering the Z-Offset until you just feel the nozzle scraping the paper
 * Click the Save button
 
 <br>
