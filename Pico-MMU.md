@@ -62,7 +62,7 @@ Item | Quantity
 [BMG Drive Gear](https://s.click.aliexpress.com/e/_DErKaQz) (with grub screw) | 3 (4)*
 [PTFE Tube 4mm OD, 3mm ID](https://s.click.aliexpress.com/e/_DCqpjY5)  | 1
 [ECAS 4 Collet](https://s.click.aliexpress.com/e/_DBXcy4h)  | 6 (8)*
-[Belt GT2  ](https://s.click.aliexpress.com/e/_okGVowl) ~20cm | 1 (Belt Drive)**
+[Belt GT2 ** ](https://s.click.aliexpress.com/e/_okGVowl)  | 25cm 
 [Heat Insert M3 5mm (D) x 4mm (L)](https://s.click.aliexpress.com/e/_Dci6SvT)  | 20 (23)*
 Screw Cap Head M3 10mm  | 3
 Screw Cap Head M3 22mm  | 2
@@ -74,7 +74,7 @@ Screw Countersunk M3 8mm  | 1
 Screw Grub M3 6mm (optional)  | 2
 
 *Four lane version quantities  
-**The belt width used is ~4mm, but that can be easily cut with scissors from a 6mm one
+**The belt width used is non-standard ~4mm, which can be easily cut with scissors from a 6mm one
 
 
 **Notes:**  
