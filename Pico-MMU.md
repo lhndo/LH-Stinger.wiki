@@ -47,7 +47,8 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pi
 
 ![LH Stinger - LHS - Pico MMU](https://github.com/lhndo/LH-Stinger/blob/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20@LH/Assets/lhs_pico_mmu.png?raw=true)
 
-*Note: The four lane version is untested at the moment. Printed parts are available in the provided 3mf.* 
+
+<br>
 
 ## BOM
 
