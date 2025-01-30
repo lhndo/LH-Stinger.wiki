@@ -282,7 +282,7 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 **Download:**
  https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Klipper
 
-1. Place the files above in your config directory and add `[include sp_mmu.cfg]` to your **printer.cfg** below any other macro includes  
+1. Place the files above in your config directory and add `[include sp_mmu.cfg]` to your **printer.cfg** :exclamation: `below` any other macro includes  
 (This renames the base RESUME macro)
 
 2. Adjust the following parameters in your **printer.cfg** to allow for fast retractions during the tip forming procedure
@@ -309,8 +309,6 @@ The [provided configuration](https://github.com/lhndo/LH-Stinger/tree/main/User_
 
 *Diagram by Nick1*
 
-If you plan running the same board, it is then recommended to download the **EBB42 Board Mount**
-by [Nick1](https://www.printables.com/@Nick1) from Printables: https://www.printables.com/model/1083174-mmu-multi-material-upgrade
 
 <br>
 <br>
