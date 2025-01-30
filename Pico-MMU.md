@@ -131,14 +131,6 @@ For Orbiter 2 and Sherpa Mini: https://github.com/lhndo/LH-Stinger/tree/main/Use
 
 <br>
 
-### Spool Holder 
-
-GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Spool%20Holder%20-%20%40LH
-
-
-![](Images/MMU/spool.png)
-
-<br>
 
 ### BTT EBB42 Board Mount  
 
@@ -148,11 +140,16 @@ Printables: https://www.printables.com/model/1083174-mmu-multi-material-upgrade
 * 4 Lane Version by [Janusz Wojciechowski](https://www.printables.com/@JanuszWojciec_551666)
 Printables: https://www.printables.com/model/1167843-a-pillar-ebb42-for-4-line-pico-mmu
 
-
-
-
 ![](Images/MMU/ebb.png)
 
+<br>
+
+### Spool Holder 
+
+GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Spool%20Holder%20-%20%40LH
+
+
+![](Images/MMU/spool.png)
 
 <br>
 
