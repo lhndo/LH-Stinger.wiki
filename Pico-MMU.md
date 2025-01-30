@@ -138,8 +138,8 @@ For Orbiter 2 and Sherpa Mini: https://github.com/lhndo/LH-Stinger/tree/main/Use
 * 3 Lane Version by [Nick1](https://www.printables.com/@Nick1)
 Printables: https://www.printables.com/model/1083174-mmu-multi-material-upgrade
 
-* 4 Lane Version by [Janusz Wojciechowski](https://www.printables.com/@JanuszWojciec_551666)
-Printables: https://www.printables.com/model/1167843-a-pillar-ebb42-for-4-line-pico-mmu
+* 4 Lane Version by [JesseCrash](https://www.printables.com/@JesseCrash)
+Printables: https://www.printables.com/model/1122273-4-lane-pico-mmu-cover-remix/
 
 ![](Images/MMU/ebb.png)
 
