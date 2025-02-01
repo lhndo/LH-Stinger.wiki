@@ -1,6 +1,9 @@
 # Winch Drive
 
-*First, please look at the [CAD model](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Legacy) and try to understand its functioning mechanism.*
+**CAD:** [**Online CAD Viewer**](http://tiny.cc/lhs-pico-mu-winch)
+
+
+*First, please look at the CAD model and try to understand its functioning mechanism.*
 
 1. Cut two 25cm strings
 2. Tie each thread to the CAM pulley and to the servo pulleys.  
