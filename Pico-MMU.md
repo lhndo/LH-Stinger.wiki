@@ -1082,6 +1082,10 @@ This work is licensed under a [Creative Commons (4.0 International License)](htt
 
 # Support
 
+For support please join us on the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
+
+<br>
+
 If you have found any use of this, and you would like to support the development of this project you can follow the link below :wink: 
 
 <a href='https://ko-fi.com/P5P7PF0ED' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi6.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
