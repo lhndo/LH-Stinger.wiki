@@ -892,6 +892,11 @@ On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Oc
 * Make sure servo.py is present in \klipper\klippy\extras, and if not, copy that file from the official klipper repro
 
 
+#### Klipper Error: "No such file ... sp_mmu_data.cfg' on Creality Klipper printers"
+
+* change the [save_variables] path to `filename: /usr/data/sp_mmu_data.cfg`
+
+
 
 #### MCU Protocol Error: Firmware mismatch on BTT EBB42
 
