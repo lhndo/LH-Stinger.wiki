@@ -30,7 +30,7 @@
 
 ***Note: this procedure uses the Setup Wizard only for its firmware flashing mode, and not for changing your main configuration***
 
-1.	Switch in **Mainsail/Fluidd** to the configurator and open the **Setup Wizard**.
+1.	In **Mainsail/Fluidd** switch to the configurator and open the **Setup Wizard**.
     
 2.	If you already configured your printer completely, just skip the following page:
     "**Configure Wi-Fi Setup**".
