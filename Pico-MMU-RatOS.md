@@ -17,7 +17,7 @@
 ---	
 	
 1. 	You need to flash your additional EBB42 for the Pico MMU manually.
-    Follow the instructions on https://github.com/lhndo/LH-Stinger/wiki/Pico-MMU#mcu-protocol-error-firmware-mismatch-on-btt-ebb42
+    Follow the instructions from: https://github.com/lhndo/LH-Stinger/wiki/Pico-MMU#mcu-protocol-error-firmware-mismatch-on-btt-ebb42
     
 2. 	Follow the instructions below for setting up your **printer.cfg** and **sp_mmu.cfg**.
 	
