@@ -35,12 +35,12 @@
 2.	If you already configured your printer completely, just skip the following page:
     "**Configure Wi-Fi Setup**".
 
-3.	On the next page: "**Select your printer**" choose "**Rat Rig V-Core 4 IDEX**". Size is not important.
-    --> A pop up will occur to ask : "**How do you want to proceed?**". 
-    --> Choose: "**Reuse Configuration**". Nothing will get changed, we need this step to get the second EBB42 available in the configurator.
+3.	On the next page: "**Select your printer**" choose "**Rat Rig V-Core 4 IDEX**". Size is not important.  
+    --> A pop up will occur to ask : "**How do you want to proceed?**".   
+    --> Choose: "**Reuse Configuration**". Nothing will get changed, we need this step to get the second EBB42 available in the configurator.  
 
-4. 	Skip the page "**Pick Control board**" and the following one "**Pick T0 Toolboard**".
-    Attention: There is an error in the configurator, because the next page after "Pick T0 Toolboard" has the same name!!!
+4. 	Skip the page "**Pick Control board**" and the following one "**Pick T0 Toolboard**".  
+    **Attention!**: There is an error in the configurator, because the next page after "Pick T0 Toolboard" has the same name!!!
     
 5.	On the second page "**Pick T0 Toolboard**", you will see the new **EBB42** which needs to get flashed.
     Follow the steps shown in the configurator to put the **EBB42 in DFU mode**. Then your new EBB42 can be flashed automatically.
