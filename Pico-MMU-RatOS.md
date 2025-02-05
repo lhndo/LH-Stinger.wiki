@@ -36,7 +36,7 @@
     "**Configure Wi-Fi Setup**".
 
 3.	On the next page: "**Select your printer**" choose "**Rat Rig V-Core 4 IDEX**". Size is not important.
-    --> A pop up will occure to ask : "**How do you want to proceed?**". 
+    --> A pop up will occur to ask : "**How do you want to proceed?**". 
     --> Choose: "**Reuse Configuration**". Nothing will get changed, we need this step to get the second EBB42 available in the configurator.
 
 4. 	Skip the page "**Pick Control board**" and the following one "**Pick T0 Toolboard**".
@@ -64,13 +64,13 @@
 ### sp_mmu.cfg
 
 	
-As a **V-Core** user you already have an **EBB42** mounted to your toolhead (**toolboard T0**). So it makes sense to connect your filament sensor to this toolboard.
+As a **V-Core** user you already have an **EBB42** mounted to your toolhead (**toolboard T0**). So it makes sense to connect your filament sensor to this toolboard.  
 This needs to get taken into account. So let´s have a look at the needed changes:
 
 <br>
 
-1.	Update the newly flashed **Pico EBB 42** serial in the line below:
-You can find your serial by running: `ls /dev/serial/by-id/*`
+1.	Update the newly flashed **Pico EBB 42** serial in the line below:  
+    You can find your serial by running: `ls /dev/serial/by-id/*`
     ```
     [mcu PICO_MMU]
     serial: /dev/serial/by-id/usb-Klipper_stm32*****************************
