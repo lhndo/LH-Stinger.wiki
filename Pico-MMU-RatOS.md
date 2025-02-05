@@ -1,19 +1,17 @@
 # SW setup for Pico MMU on RatOS 2.1x
 *by Rigattoni*
 
-### Preparation:
+<!-- ### Preparation:
 
 1.	SSH to your Raspberry Pi
 2.	Run `ls /dev/serial/by-id/*`
 3.	Note down the current available serials
+ -->
 
- (Screenshot)
 	
 <br>
 
 ## Firmware Flashing - BTT EBB 42 (Pico MMU) 
-
-
 
 ###	A: Pico on IDEX printer
 ---	
@@ -21,7 +19,7 @@
 1. 	You need to flash your additional EBB42 for the Pico MMU manually.
     Follow the instructions on https://github.com/lhndo/LH-Stinger/wiki/Pico-MMU#mcu-protocol-error-firmware-mismatch-on-btt-ebb42
     
-2. 	Follow the instructions for changings in your printer.cfg and in your sp_mmu.cfg.
+2. 	Follow the instructions below for changings in your **printer.cfg** and in your **sp_mmu.cfg**.
 	
 <br>
 
@@ -30,10 +28,12 @@
 
 ---
 
+***Note: this procedure uses the Setup Wizard only for its firmware flashing mode, and not for changing your main configuration***
+
 1.	Switch in **Mainsail/Fluidd** to the configurator and open the **Setup Wizard**.
     
 2.	If you already configured your printer completely, just skip the following page:
-    "**Configure Wifi Setup**".
+    "**Configure Wi-Fi Setup**".
 
 3.	On the next page: "**Select your printer**" choose "**Rat Rig V-Core 4 IDEX**". Size is not important.
     --> A pop up will occure to ask : "**How do you want to proceed?**". 
@@ -52,7 +52,12 @@
 
 8.	Run `ls /dev/serial/by-id/*` to find the serial port of the board and copy the new found USB device.
 
+![](Images/MMU/ros_serial.png)
+
 <br>
+
+
+
 	
 ## Configuration 
 
@@ -64,10 +69,11 @@ This needs to get taken into account. So let´s have a look at the needed change
 
 <br>
 
-1.	Update the newly flashed **Pico EBB 42** serial in this line:
+1.	Update the newly flashed **Pico EBB 42** serial in the line below:
+You can find your serial by running: `ls /dev/serial/by-id/*`
     ```
     [mcu PICO_MMU]
-        serial: /dev/serial/by-id/usb-Klipper_stm32*****************************
+    serial: /dev/serial/by-id/usb-Klipper_stm32*****************************
     ```
 
 
@@ -75,24 +81,24 @@ This needs to get taken into account. So let´s have a look at the needed change
 
     ```
     [duplicate_pin_override]
-        pins: toolboard_t0: PB3 	### Remark: look up the diagrams of your toolboard and choose the right port.
+    pins: toolboard_t0: PB3 	### Remark: look up the diagrams of your toolboard and choose the right port.
     ```
         
 3.	Because the filament sensor has been connected to the toolhead **toolboard T0**, you need to change that accordingly in the following places:
 
     ```
     [manual_stepper sp_motor]  
-        ....
-        endstop_pin: ^toolboard_t0: PB3             # Filament Sensor pin - keep ^ pullup symbol
-        ....
+    ....
+    endstop_pin: ^toolboard_t0: PB3             # Filament Sensor pin - keep ^ pullup symbol
+    ....
 
     [gcode_button sp_sensor]
-        pin: ^toolboard_t0: PB3    # Filament Sensor pin - keep ^ pullup symbol
-        ....
+    pin: ^toolboard_t0: PB3    # Filament Sensor pin - keep ^ pullup symbol
+    ....
             
     [filament_switch_sensor sp_sensor_runout]
-        switch_pin: ^toolboard_t0: PB3    # Filament Sensor pin - keep ^ pullup symbol
-        ....
+    switch_pin: ^toolboard_t0: PB3    # Filament Sensor pin - keep ^ pullup symbol
+    ....
     ```
 
 4. Final steps:

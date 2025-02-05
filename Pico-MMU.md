@@ -297,6 +297,9 @@ max_extrude_cross_section: 5
 ```
 
 <br>
+
+*  For Rat Rig printers running **RatOS** please consult this guide: [**Pico-MMU-RatOS**](Pico-MMU-RatOS)
+
 <br>
 
 # Hardware
