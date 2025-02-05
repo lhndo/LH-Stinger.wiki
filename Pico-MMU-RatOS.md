@@ -1,4 +1,5 @@
 # SW setup for Pico MMU on RatOS 2.1x
+*by Rigattoni*
 
 ### Preparation:
 
