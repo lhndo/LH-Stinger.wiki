@@ -312,8 +312,10 @@ The [provided configuration](https://github.com/lhndo/LH-Stinger/tree/main/User_
 
 *Diagram by Nick1*
 
+[Firmware Flashing Instructions](#mcu-protocol-error-firmware-mismatch-on-btt-ebb42)
 
 <br>
+
 <br>
 
 
@@ -910,12 +912,12 @@ Your MCU needs to be flashed with the same version of klipper running on your ho
 **BTT EBB 42 V1.2 - Klipper Firmware Flashing**
 
 1. SSH to your Raspberry Pi
-2. On the EBB 42 press and hold the **BOOT** button followed by the **RST** button to enter the DFU mode
+2. On the EBB 42 press and hold the **BOOT** button followed by the **RST** button to enter the** DFU mode**
 3. Run `cd ~/klipper/` and then `make menuconfig`
 4. Match the settings to the attached image
 5. Press **Q** and **Y** to exit and save
 6. Run `make clean` and `make`
-7. Run `lsusb` and verify that the board is connected and booted in DFU mode 
+7. Run `lsusb` and verify that the board is connected and booted in **DFU mode **
    - If the **EBB42** is connected through a **USB hub** but not detected, try connecting it directly to the controller host
 8. Look for **STM Device in DFU Mode** and copy the address ID (eg. **0483:df11**)
 9.  Run `sudo dfu-util -d 0483:df11 -R -a 0 -s 0x8000000:leave -D out/klipper.bin` to flash the board (replace the **ID** after **-d** if required)
