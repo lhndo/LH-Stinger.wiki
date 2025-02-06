@@ -916,9 +916,10 @@ Your MCU needs to be flashed with the same version of klipper running on your ho
 5. Press **Q** and **Y** to exit and save
 6. Run `make clean` and `make`
 7. Run `lsusb` and verify that the board is connected and booted in DFU mode 
+   - If the **EBB42** is connected through a **USB hub** but not detected, try connecting it directly to the controller host
 8. Look for **STM Device in DFU Mode** and copy the address ID (eg. **0483:df11**)
-9. Run `sudo dfu-util -d 0483:df11 -R -a 0 -s 0x8000000:leave -D out/klipper.bin` to flash the board (replace the **ID** after **-d** if required)
-10. Press **RST **button then run `ls /dev/serial/by-id/*` to find the serial port of the board 
+9.  Run `sudo dfu-util -d 0483:df11 -R -a 0 -s 0x8000000:leave -D out/klipper.bin` to flash the board (replace the **ID** after **-d** if required)
+10. Press **RST** button then run `ls /dev/serial/by-id/*` to find the **serial** port of the board 
 11. Replace the [mcu PICO_MMU] serial in **sp_mmu.cfg** if needed eg. **serial: /dev/serial/by-id/usb-Klipper_stm32g0b1xx_4E0026001250425539383920-if00**
 12. Run  `sudo systemctl restart klipper`
 
