@@ -187,8 +187,8 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
  ![](Images/MMU/atips.png)
 
 * Don't forget to insert a filament strand that goes though all the lanes at (2)
-* Lube the printed herringbone gears and the tip of the cams with Super Lube
-* It is expected for the assembly to settle in place after some days of operation, and you should go over to check and fine tune things after that period. The TPU/rubber tabs might relax and the partial creep/position of the plastic parts might reach their final state. 
+* Lube the printed herringbone gears and the tip of the cams with Super Lube, or a plastic save grease such as silicone
+* It is expected for the assembly to settle in place after some days of operation, and you should go over to check and fine tune things after that period. The rubber tabs might relax and the partial creep/position of the plastic parts might reach their final state. 
 
 <br>
 
