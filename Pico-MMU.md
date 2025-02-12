@@ -219,7 +219,7 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
 2. Move the adjustable sliding servo mount to the right, as close to the unit as possible
 3. Install the servo pulley for a test fit and trim the belt to the correct length (~18.5cm)   
-:exclamation: **At this point it is good to remind you to never backdrive or stall the servo. This will damage it and strip its internal gears!**
+:exclamation: **At this point, it's good to remind you never to backdrive or stall the servo, as doing so can cause damage and strip its internal gears.!**
    
      ![](Images/MMU/belt0.png)
 
