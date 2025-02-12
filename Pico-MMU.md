@@ -218,7 +218,7 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
     ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni/Assets/1.png)
 
 2. Move the adjustable sliding servo mount to the right, as close to the unit as possible
-3. Install the servo pulley for a test fit and trim the belt to the correct length (~18.5cm) 
+3. Install the servo pulley for a test fit and trim the belt to the correct length (~18.5cm)   
 :exclamation: **At this point it is good to remind you to never backdrive or stall the servo. This will damage it and strip its internal gears!**
    
      ![](Images/MMU/belt0.png)
