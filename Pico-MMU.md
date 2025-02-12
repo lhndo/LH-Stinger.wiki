@@ -219,26 +219,29 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
 2. Move the adjustable sliding servo mount to the right, as close to the unit as possible
 3. Install the servo pulley for a test fit and trim the belt to the correct length (~18.5cm)   
-:exclamation: **At this point, it's good to remind you never to backdrive or stall the servo, as doing so can cause damage and strip its internal gears!**
+ 
+  > :exclamation: **At this point, it's good to remind you never to backdrive or stall the servo, as doing so can cause damage and strip its internal gears!**  
+  > **If you hear the servo buzz during operation then it means it's stalling while trying to reach or maintain an angle.  
+  > Check that the belt is not at its movement limit, make adjustments to the camshaft by backing off the pressure, lube the cams and the idler arms.**  
    
-     ![](Images/MMU/belt0.png)
+![](Images/MMU/belt0.png)
 
-2. Remove the servo pulley from the shaft. Insert a filament strand in the last right lane and rotate the cam shaft so that the last right lane is selected as in the image below.
+1. Remove the servo pulley from the shaft. Insert a filament strand in the last right lane and rotate the cam shaft so that the last right lane is selected as in the image below.
   
       ![](Images/MMU/belt2.png)
 
-3. Command the servo to 135 degrees using the `SP_TEST_SERVO` macro  
+2. Command the servo to 135 degrees using the `SP_TEST_SERVO` macro  
     While holding the cam shaft in position with the last lane selected, reposition the belt and insert the servo pulley back into the shaft matching the position in the image below (1)
 
    ![](Images/MMU/belt1.png) 
 
-4. Add the pulley cover and secure it with the M3 10mm countersunk screw onto the servo shaft (1)
+3. Add the pulley cover and secure it with the M3 10mm countersunk screw onto the servo shaft (1)
 
-5. Slide the servo mount to the left so that the belt is tensioned (not too tight) and tighten the screw (2)
+4. Slide the servo mount to the left so that the belt is tensioned (not too tight) and tighten the screw (2)
 
     ![](Images/MMU/belt3.png) 
 
-6. Home the servo by running the `SP_HOME` macro and proceed adjusting the cam shaft pressure and calibrating the servo selection angles which are then set in **sp_mmu.cfg**
+5. Home the servo by running the `SP_HOME` macro and proceed adjusting the cam shaft pressure and calibrating the servo selection angles which are then set in **sp_mmu.cfg**
 
 <br>
 
@@ -338,7 +341,7 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
 3. Set the found angle values in **sp_mmu.cfg** and restart Klipper
 4. Use the **SP_TEST_SERVO** macro to manually select a lane, and then move the filament strand by hand. 
      - If you can backdrive  the stepper motor without the filament skipping then your pressure is very good.
-     - If needed, adjust the Pressure Adjustment screws, but be careful not to overdrive the servo. Switch the servo angle back and forth and listen to the motor. Back off the pressure if it struggles and buzzes
+     - If needed, adjust the Pressure Adjustment screws, but be careful not to overdrive the servo. Switch the servo angle back and forth and listen to the motor. Back off the pressure if it struggles and you can hear it buzz.
      - Proceed with the next lane
      - Don't overdo it. Too much pressure and extrusion force can wear out the unit, move the issues elsewhere, or hide certain symptoms, such as obstructions inside the toolhead's filament path. It is better to be a touch on the looser side
      - Verify lanes once more at the end, then press SP HOME to home the unit and turn the servo off when done
