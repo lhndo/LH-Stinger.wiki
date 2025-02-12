@@ -237,7 +237,7 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
     ![](Images/MMU/belt3.png) 
 
-8. Home the servo by running the `SP_HOME` macro and proceed adjusting the cam shaft pressure and calibrating the servo selection angles
+8. Home the servo by running the `SP_HOME` macro and proceed adjusting the cam shaft pressure and calibrating the servo selection angles which are then set in **sp_mmu.cfg**
 
 <br>
 
@@ -279,11 +279,11 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 
 ## Klipper
 
-**Download:**
- https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Klipper
+**[Download the Configuration Files](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Klipper)**
+ 
 
 1. Place the files above in your config directory and add `[include sp_mmu.cfg]` to your **printer.cfg** :exclamation: `below` any other macro includes  
-(This renames the base RESUME macro)
+(This replaces the base RESUME macro)
 
 2. Adjust the following parameters in your **printer.cfg** to allow for fast retractions during the tip forming procedure
    If your extruder is not capable of these speeds, then set them to the maximum it can reach
@@ -306,13 +306,15 @@ max_extrude_cross_section: 5
 
 * Set up your pins corresponding to your hardware in **sp_mmu.cfg**
 
-The [provided configuration](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Klipper) and the wiring example below is for a [**BTT EBB42**](https://s.click.aliexpress.com/e/_DlhszCV) board connected to a Raspberry Pi though USB and being fed 24V from the PSU
+The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Klipper) and the wiring example below is for a [**BTT EBB42**](https://s.click.aliexpress.com/e/_DlhszCV) board connected to a Raspberry Pi though USB and being fed 24V from the PSU
+
+[**EBB 42 Firmware Flashing Instructions**](#mcu-protocol-error-firmware-mismatch-on-btt-ebb42)
 
 ![](Images/MMU/ebb_wiring.png)
 
 *Diagram by Nick1*
 
-[Firmware Flashing Instructions](#mcu-protocol-error-firmware-mismatch-on-btt-ebb42)
+
 
 <br>
 
@@ -378,7 +380,8 @@ The [provided configuration](https://github.com/lhndo/LH-Stinger/tree/main/User_
 
 
 * This step should be performed after calibrating the sections above and ensuring the distance variables are set correctly.
-* The Tip Forming Calibration is done with the `SP_TEST_MANUAL_TIP_FORMING` macro which simulates the filament change process while not using the MMU unit itself
+* This process doesn't use the Pico unit itself. You will be doing the operations by hand
+* The Tip Forming Calibration is done with the `SP_TEST_MANUAL_TIP_FORMING` macro which simulates the filament changes.
 * Start with the default settings and try staying as close as possible if your setup is similar to the one used for tune this 
   * Dragon HF + MZE Plus extender and Orbiter 2 extruder
   * PLA @ 220C
@@ -580,7 +583,7 @@ Notes:
 If you are using a filament cutter, set the following:
 
 * `variable_dist_filament_park` - mm - distance from the extruder gears to the cutting point 
-* `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting point (below dist_filament_park) - set it to 5mm or longer 
+* `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting point (below dist_filament_park) - set it to 5mm if unsure. 
  
 <br>
 
@@ -626,7 +629,9 @@ gcode:
 
 ![](Images/MMU/macros.png)
 
-**Remember to use the dropdown arrow on the macro buttons for parameters** :arrow_down:
+**Note:**
+**Remember to use the dropdown arrow on the macro buttons for parameters** :arrow_down:.
+**Lanes are counted from 0, so in a four lane setup you will have Lane 0,1,2,3.**
 
 <br>
 
@@ -827,7 +832,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 * Be smart when slicing or picking up the models to print. Try to minimize the color changes as much as possible to reduce filament waste, time, or chances of failure due to heat creep and other issues. It is usually best to print multiple objects and the same time and trying to have enough volume of filament moving though the hotend between changes.  
 * If printing the same material type then equalize your material temperature presets between filaments. Otherwise the hotend will have to heat up and cool down between changes. 
 * When printing flat designs increase the layer height to minimize the number of changes
-
+* Using **park_purge** and **purge_unload** might help with tip forming with setups prone to heat creep by feeding cold filament to the heatbreak zone.  
 
 <br>
 
