@@ -217,35 +217,32 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
     ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni/Assets/1.png)
 
- 2. Move the adjustable sliding servo mount to the right, as close to the unit as possible
- 3. Install the servo pulley for a test fit and trim the belt to the correct length (~18.5cm) 
+2. Move the adjustable sliding servo mount to the right, as close to the unit as possible
+3. Install the servo pulley for a test fit and trim the belt to the correct length (~18.5cm) 
+:exclamation: **At this point it is good to remind you to never backdrive or stall the servo. This will damage it and strip its internal gears!**
    
      ![](Images/MMU/belt0.png)
 
-4. Remove the servo pulley from the shaft. Insert a filament strand in the last right lane and rotate the cam shaft so that the last right lane is selected as in the image below.
+2. Remove the servo pulley from the shaft. Insert a filament strand in the last right lane and rotate the cam shaft so that the last right lane is selected as in the image below.
   
       ![](Images/MMU/belt2.png)
 
-5. Command the servo to 135 degrees using the `SP_TEST_SERVO` macro  
+3. Command the servo to 135 degrees using the `SP_TEST_SERVO` macro  
     While holding the cam shaft in position with the last lane selected, reposition the belt and insert the servo pulley back into the shaft matching the position in the image below (1)
 
    ![](Images/MMU/belt1.png) 
 
-6. Add the pulley cover and secure it with the M3 10mm countersunk screw onto the servo shaft (1)
+4. Add the pulley cover and secure it with the M3 10mm countersunk screw onto the servo shaft (1)
 
-7. Slide the servo mount to the left so that the belt is tensioned (not too tight) and tighten the screw (2)
+5. Slide the servo mount to the left so that the belt is tensioned (not too tight) and tighten the screw (2)
 
     ![](Images/MMU/belt3.png) 
 
-8. Home the servo by running the `SP_HOME` macro and proceed adjusting the cam shaft pressure and calibrating the servo selection angles which are then set in **sp_mmu.cfg**
+6. Home the servo by running the `SP_HOME` macro and proceed adjusting the cam shaft pressure and calibrating the servo selection angles which are then set in **sp_mmu.cfg**
 
 <br>
 
-
-
-
-
-
+**You're done! The cam shaft is now timed correctly and it will be able to achieve the full range of motion !**  
 
 For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 
