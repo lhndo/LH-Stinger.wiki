@@ -729,11 +729,6 @@ Clear the internal error variable used by the chained commands to track the succ
 
 <br>
 
-`SP_SET_ANGLE_OFFSET`
-
-Temporary solution to set an angle offset to the cam selector in case things go wrong or drift during a print  
-
-<br>
 
 `SP_INIT`
 
