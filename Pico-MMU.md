@@ -39,7 +39,7 @@
 
 # LH Stinger - Pico MMU
 
-GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH
+**Files**: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH
 
 **CAD:** [**Online CAD Viewer**](http://tiny.cc/lhs-pico-mu)
 
