@@ -92,7 +92,7 @@ Screw Grub M3 6mm (optional)  | 2
 
 ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Assets/2.png)
 
-Filament: PLA, PETG, etc.
+Filament: PLA, PETG, etc.  
 *The 4 lane version uses 113g of filament in total*
 
 * 0.4mm nozzle, 0.4mm line width, 0.2mm layer height (idler arms at 0.12mm if you can print that well)
