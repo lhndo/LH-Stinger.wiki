@@ -78,8 +78,11 @@ Screw Grub M3 6mm (optional)  | 2
 
 
 **Notes:**  
-*You will also need a free stepper driver on your mainboard, or an [ERCF EASY BRD](https://s.click.aliexpress.com/e/_DB2wsgZ) or [EBB 42](https://s.click.aliexpress.com/e/_DlhszCV) board (connected though USB, Max31865 not required)*  
+*You will also need a free stepper driver on your mainboard, or an [ERCF EASY BRD](https://s.click.aliexpress.com/e/_DB2wsgZ) or [EBB 42](https://s.click.aliexpress.com/e/_DlhszCV) board (connected though USB, Max31865 not required)*    
+*Any board that can be flashed with klipper should also work, such as a spare Ender 3 board.*
+
 *[A filament hub and a toolhead filament sensor is also required](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH)*
+*Please ask in the community if there's an existing hub solution for your extruder of choice.*
 
 
 ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Assets/4.png)
@@ -115,6 +118,8 @@ Filament: PLA, PETG, etc.
 
 GitHub: 
 * *[Orbiter V2.0, V2.5](https://s.click.aliexpress.com/e/_oop9Ovv)* - 3, 4 Lanes Hub or Standalone Filament Sensor - https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH
+
+*Please ask in the community if there's an existing hub solution for your extruder of choice.*
 
 
 ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH/Assets/3.png)
@@ -1051,6 +1056,7 @@ Failed to flash
 > * Don't buy hobby electronics servos or clones. Get a reputable RC brand that has been heavily tested on RC builds. Check with your local hobby store.
 > * Alternatively look at the TradRack BOM servo recommendations which use a similar format
 > * Don't run servos with higher specs/sizes than the recommended EMAX on an EBB42. Its 5V rail is specced for 1A, while larger servos high 1.5A+ when stalled.
+> * Once you source your servo you will have to find its min and max pulse_width values to get the full motion range. You can do so with `SET_SERVO SERVO=config_name  WIDTH=<seconds>` 
 
 <br>
 
