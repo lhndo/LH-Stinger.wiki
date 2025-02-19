@@ -598,32 +598,48 @@ If you are using a filament cutter, set the following:
 <br>
 
 ```py
-[gcode_macro _SP_TIP_FORM]   ## Tip forming user macro called during the tip forming procedure  - Filament Cut Macros go here
-variable_cut_position: 254
-variable_clear_position: 220
-variable_cut_speed: 140
+[gcode_macro _SP_TIP_FORM]   ## Filament Cut Macro 
+variable_cut_position_x: 254
+variable_cut_position_y: -99  ## -99 means no movement
+variable_clear_position_x: 216 
+variable_clear_position_y: -99 ## -99 means no movement
 variable_approach_speed: 400
+variable_cut_speed: 140
 variable_filament_retract_speed: 130
 variable_z_hop: 0.4
 
 gcode:  
   {% set sp = printer['gcode_macro _SP_VARS'] %}
-  {% set fil_cut_position = sp.dist_extruder_to_meltzone - sp.dist_filament_park - sp.tip_length_below_cut %}
   {% set hop = [printer.toolhead.axis_maximum.z, printer.gcode_move.gcode_position.z+z_hop] | min  %} 
-  {% if not "x" in printer.toolhead.homed_axes %}
-    G28 X
+  {% set fil_cut_position = sp.dist_extruder_to_meltzone - sp.dist_filament_park - sp.tip_length_below_cut %}
+  
+  RESPOND MSG="SP: Filament Cut"
+
+  {% if not "xy" in printer.toolhead.homed_axes %}
+    G28 X Y
   {% endif %}
   G90
   M83
 
   {% if "z" in printer.toolhead.homed_axes and z_hop > 0 %}
-    G0 Z{hop}                                            ## Z Hop
+    G0 Z{hop}    ## Z Hop
   {% endif %}
   
-  G0 X{clear_position} F{60*approach_speed}              ## Fast approach cutting zone
-  G0 E-{fil_cut_position} F{60*filament_retract_speed}   ## Retract filament to the cut position 
-  G0 X{cut_position} F{60*cut_speed}                     ## Cut
-  G0 X{clear_position} F{60*cut_speed}                   ## Clear
+
+  {% set clear_move = "" %}
+  {% if clear_position_x != -99 %} {% set clear_move = clear_move + 'X' ~ clear_position_x ~ ' ' %} {% endif %}
+  {% if clear_position_y != -99 %} {% set clear_move = clear_move + 'Y' ~ clear_position_y ~ ' ' %} {% endif %}
+
+  {% set cut_move = "" %}
+  {% if cut_position_x != -99 %} {% set cut_move = cut_move + 'X' ~ cut_position_x ~ ' ' %} {% endif %}
+  {% if cut_position_y != -99 %} {% set cut_move = cut_move + 'Y' ~ cut_position_y ~ ' ' %} {% endif %}
+
+  G0 {clear_move} F{60*approach_speed}                      ## Approach clear position
+  G0 E-{fil_cut_position} F{60*filament_retract_speed}      ## Retract filament close to the cutter blade
+  G0 {cut_move} F{60*cut_speed}                             ## Move to cut
+  G0 {clear_move} F{60*cut_speed}                           ## Move back to clear position
+  M400
+
   ```
 
 
