@@ -884,7 +884,35 @@ On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Oc
 
 * Increase variable_dist_sensor_to_synced_move and variable_overshoot_factor
 * This error happens due to a klipper bug  on short homing moves along with a possible overloaded system
+* In **moonraker.cfg** set the following values and restart moonraker:
 
+```
+[file_manager]
+enable_object_processing: True
+default_metadata_parser_timeout: 30
+```
+#### ***Advanced:***
+* **Klipper Firmware:**  
+  - edit **klipper/klippy/mcu.py** on your Pi and change the following variables:
+  ```
+    TRSYNC_TIMEOUT = 0.05
+    TRSYNC_SINGLE_MCU_TIMEOUT = 0.50
+  ```
+<br>
+
+* **Kalico firmware**
+    - in **printer.cfg** add:
+    ```
+    [danger_options]
+    multi_mcu_trsync_timeout: 0.05
+    ```
+  - edit **klipper/klippy/mcu.py** on your Pi and change the following variables:
+  
+  ```
+    TRSYNC_SINGLE_MCU_TIMEOUT = 0.50
+  ```
+
+<br>
 
 #### Some lanes don't work properly during print
 
