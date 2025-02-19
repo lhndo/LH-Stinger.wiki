@@ -882,8 +882,8 @@ On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Oc
 
 #### "Timer too close" or "Homing failed due to printer shutdown" triggered during "Unloading Extruder" stage
 
-* Increase variable_dist_sensor_to_synced_move and variable_overshoot_factor
 * This error happens due to a klipper bug  on short homing moves along with a possible overloaded system
+* Increase variable_dist_sensor_to_synced_move and variable_overshoot_factor
 * In **moonraker.cfg** set the following values and restart moonraker:
 
 ```
