@@ -1056,11 +1056,6 @@ Failed to flash
 
 <br>
 
-#### Q: Can I use a filament cutter?
-> A: Custom user macros can be defined in a couple of places during the filament process. Placeholders are available in the user configuration (sp_mmu.cfg).  
-> Set **variable_dist_filament_park** to the point where the filament is cut, and insert your cutting macro code in the _SP_TIP_FORM macro
-
-<br>
 
 #### Q: Can I use servo X instead?
 > A: Only the recommended servo has been tested and has a mount available for it.  
