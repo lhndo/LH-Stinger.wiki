@@ -896,7 +896,7 @@ default_metadata_parser_timeout: 30
   - edit **klipper/klippy/mcu.py** on your Pi and change the following variables:
   ```
     TRSYNC_TIMEOUT = 0.05
-    TRSYNC_SINGLE_MCU_TIMEOUT = 0.50
+    TRSYNC_SINGLE_MCU_TIMEOUT = 0.45
   ```
 <br>
 
@@ -909,7 +909,7 @@ default_metadata_parser_timeout: 30
   - edit **klipper/klippy/mcu.py** on your Pi and change the following variables:
   
   ```
-    TRSYNC_SINGLE_MCU_TIMEOUT = 0.50
+    TRSYNC_SINGLE_MCU_TIMEOUT = 0.45
   ```
 
 <br>
