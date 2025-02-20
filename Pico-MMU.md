@@ -1077,7 +1077,7 @@ Failed to flash
 > G4 P2000    
 > G0 E4 F2000                                                                   
 > G4 P500
-> G0 E-25 F{130*60}  ## Fast retract, adjust the E distance for your hotend if needed
+> G0 E-28 F7800  ## Fast retract, adjust the E distance for your hotend if needed
 > G0 E-150 F2000     ## Unloading the filament from the extruder
 >```
 > 3. Inspect the filament tip
