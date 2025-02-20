@@ -4,8 +4,9 @@
   - [Print](#print)
   - [Options](#options)
     - [Filament Hub and Sensor](#filament-hub-and-sensor)
-    - [Spool Holder](#spool-holder)
+    - [Filament Cutters](#filament-cutters)
     - [BTT EBB42 Board Mount](#btt-ebb42-board-mount)
+    - [Spool Holder](#spool-holder)
     - [Accessories](#accessories)
 - [Assembly](#assembly)
   - [MMU Unit](#mmu-unit)
@@ -21,6 +22,7 @@
 - [Features](#features)
   - [Guest Lane](#guest-lane)
   - [Park Purge](#park-purge)
+  - [External Purge Macros](#external-purge-macros)
   - [Infinite Spool](#infinite-spool)
   - [Filament Cutter](#filament-cutter)
 - [Macros](#macros)
@@ -537,11 +539,12 @@ variable_park_purge: 1
 ```
 <br>
 
-#### External Purge Macros
+## External Purge Macros
 
 To use this feature with your own purge macros such as **Blobifier** do the following:
 
-1. Set `variable_park_purge` to **0** to disable the built-in purge
+1. In your slicer set: `_SP_PRINT_START LANE=[initial_tool] TEMP=[nozzle_temperature_initial_layer] NO_START_PURGE=1`
+1. In sp_mmu.cfg set `variable_park_purge` to **0** to disable the built-in purge
 2. Use the **next_purge** variable for the purge length (mm): `printer['gcode_macro _SP_VARS_RUNTIME'].next_purge`  
    
       Example:  `BLOBIFIER PURGE_LENGTH={printer['gcode_macro _SP_VARS_RUNTIME'].next_purge}`  
