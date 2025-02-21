@@ -561,12 +561,12 @@ gcode:
       G28
     {% endif %}
     G0 X10 Y10 F{60*200}
-    G0 E{printer['gcode_macro _SP_VARS_RUNTIME'].next_purge} F(12*10)
+    G0 E{printer['gcode_macro _SP_VARS_RUNTIME'].next_purge} F(60*12)
 
   {% else %}
     RESPOND MSG="SP: Purging"
     G0 X10 Y10 F{60*200}
-    G0 E{printer['gcode_macro _SP_VARS_RUNTIME'].next_purge} F(12*10) 
+    G0 E{printer['gcode_macro _SP_VARS_RUNTIME'].next_purge} F(60*12)
   {% endif %}
   ```
 
