@@ -570,6 +570,10 @@ gcode:
   {% endif %}
   ```
 
+<br>
+
+* A `printer['gcode_macro _SP_VARS_RUNTIME'].print_start_change` variable is also available to query in your PRINT_START macro.
+  This is set to **1** if a filament change was done at print start, otherwise it is **0**  
 
 <br>
 
