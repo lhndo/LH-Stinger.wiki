@@ -11,6 +11,8 @@
 - [Assembly](#assembly)
   - [MMU Unit](#mmu-unit)
   - [Belt Drive](#belt-drive)
+    - [Belt Preparation](#belt-preparation)
+    - [Belt Installation](#belt-installation)
   - [Filament Sensor](#filament-sensor)
 - [Software](#software)
   - [Klipper](#klipper)
