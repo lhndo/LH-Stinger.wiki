@@ -218,37 +218,45 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
 ## Belt Drive
 
-1. Cut a 25cm section of belt and trim it down to 4mm with a pair of scissors (takes 10 seconds), or by using the [Belt Cutting Jig](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni) 
+### Belt Preparation
+
+* Cut a 25cm section of belt and trim it down to 4mm with a pair of scissors (takes 10 seconds), or by using the [Belt Cutting Jig](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni) 
 
     ![](Images/MMU/beltcut.png)
 
     ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni/Assets/1.png)
 
-2. Move the adjustable sliding servo mount to the right, as close to the unit as possible
-3. Install the servo pulley for a test fit and trim the belt to the correct length (~18.5cm)   
+<br>
+
+### Belt Installation
+
+1. Move the adjustable sliding servo mount to the right, as close to the unit as possible
+<br>
+
+2. Install the servo pulley for a test fit and trim the belt to the correct length (~18.5cm)   
  
   > :exclamation: **At this point, it's good to remind you never to backdrive or stall the servo, as doing so can cause damage and strip its internal gears!**  
   > **If you hear the servo buzz during operation then it means it's stalling while trying to reach or maintain an angle.  
   > Check that the belt is not at its movement limit, make adjustments to the camshaft by backing off the pressure, lube the cams and the idler arms.**  
    
-![](Images/MMU/belt0.png)
+  ![](Images/MMU/belt0.png)
 
-1. Remove the servo pulley from the shaft. Insert a filament strand in the last right lane and rotate the cam shaft so that the last right lane is selected as in the image below.
+3. Remove the servo pulley from the shaft. Insert a filament strand in the last right lane and rotate the cam shaft so that the last right lane is selected as in the image below.
   
-      ![](Images/MMU/belt2.png)
+  ![](Images/MMU/belt2.png)
 
-2. Command the servo to 135 degrees using the `SP_TEST_SERVO` macro  
+4. Command the servo to 135 degrees using the `SP_TEST_SERVO` macro  
     While holding the cam shaft in position with the last lane selected, reposition the belt and insert the servo pulley back into the shaft matching the position in the image below (1)
 
-   ![](Images/MMU/belt1.png) 
+      ![](Images/MMU/belt1.png) 
 
-3. Add the pulley cover and secure it with the M3 10mm countersunk screw onto the servo shaft (1)
+5. Add the pulley cover and secure it with the M3 10mm countersunk screw onto the servo shaft (1)
 
-4. Slide the servo mount to the left so that the belt is tensioned (not too tight) and tighten the screw (2)
+6. Slide the servo mount to the left so that the belt is tensioned (not too tight) and tighten the screw (2)
 
     ![](Images/MMU/belt3.png) 
 
-5. Home the servo by running the `SP_HOME` macro and proceed adjusting the cam shaft pressure and calibrating the servo selection angles which are then set in **sp_mmu.cfg**
+7. Home the servo by running the `SP_HOME` macro and proceed adjusting the cam shaft pressure and calibrating the servo selection angles which are then set in **sp_mmu.cfg**
 
 <br>
 
