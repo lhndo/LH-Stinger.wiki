@@ -10,7 +10,7 @@
     - [Accessories](#accessories)
 - [Assembly](#assembly)
   - [MMU Unit](#mmu-unit)
-  - [Order of Assembly:](#order-of-assembly)
+  - [Order of Assembly](#order-of-assembly)
   - [Belt Drive](#belt-drive)
     - [Belt Preparation](#belt-preparation)
     - [Belt Installation](#belt-installation)
