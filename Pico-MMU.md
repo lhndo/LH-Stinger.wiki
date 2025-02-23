@@ -197,7 +197,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 ## Order of Assembly
 1. Post process the parts if needed 
 2. Add the heat inserts. Be careful around areas with very thin walls
-3. Insert the small bearings onto each Idler Arm
+3. Insert the small idler bearings into each Idler Arm and secure them with the M3 10mm countersunk screws
 4. Attach the Idler Arms to the Base Lane Modules. The screws act like shafts, so make sure the arms can fall down by themselves without much pressure.
    Note, the outmost right Idler is not secured with a screw at this stage.
 5. Secure the Front Bracket piece that sits on the stepper face to the Base Plate
