@@ -10,6 +10,7 @@
     - [Accessories](#accessories)
 - [Assembly](#assembly)
   - [MMU Unit](#mmu-unit)
+  - [Assembly:](#assembly-1)
   - [Belt Drive](#belt-drive)
     - [Belt Preparation](#belt-preparation)
     - [Belt Installation](#belt-installation)
@@ -189,13 +190,41 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 **Notes**   
 
 * Please reference the CAD model for assembly and part reference
-* The entire assembly can be done off the stepper motor, and then mounting it on in the end
-* The following screw (1), along with the rest of the in-line screws acting as shafts, should not be torqued all the way. Just enough so that it allows the idler arm to fall by itself  
- <br>
+* The entire assembly will be done off the stepper motor, and then mounting it on in the end
 
- ![](Images/MMU/atips.png)
+## Assembly:
+1. Post process the parts if needed 
+2. Add the heat inserts. Be careful around areas with very thin walls
+3. Insert the small bearings onto each Idler Arm
+4. Attach the Idler Arms to the Base Lane Modules. The screws act like shafts, so make sure the arms can fall down by themselves without much pressure.
+   Note, the outmost right Idler is not secured with a screw at this stage.
+5. Secure the Front Bracket piece that sits on the stepper face to the Base Plate
+6. Proceed attaching the Lane Modules to the Base Plate
+7. Secure the Module Clamps that hold the Lanes onto the base plate
+8. Attach the large A Back Plate (at the other end from the gears) onto the base and secure the screws. 
+   - The following screw (1), along with the rest of the in-line screws acting as shafts, should not be torqued all the way. Just enough so that it allows the idler arm to fall by itself 
 
-* Don't forget to insert a filament strand that goes though all the lanes at (2)
+   ![](Images/MMU/atips.png)
+
+<br>
+
+9. Insert a piece of filament to finish securing the Lane Modules to the Base Plate (2)
+10. Insert the lower shaft with the stack of bearings, spacers, herringbone gear, and extruder gears
+11. Insert the upper shaft with the bearings, camshaft, and spacers
+12. Attach the large A Front Plate and temporarily secure it with the two M3 30mm screws, and the M3 22mm screw that has the PTFE bushing
+13. Attach the herringbone gear onto the Stepper Motor shaft
+14. Position the Pico Assembly onto the Stepper Motor and secure it with the two long M3 30mm screws
+15. Align the extruder gears and lock them in place
+16. Align the stepper herringbone gear to the upper one
+17. Secure the Servo motor onto the Servo Slider Mount and attach it to the main assembly
+18. Attach the ECAS PTFE Collets
+19. Insert the Pressure Tabs with the compression belt patch described in the section [below](#pressure-tabs). Don't tension the pressure adjustment screws at this stage
+20. Proceed with the [Belt Drive Setup](#belt-drive) and remember to attach the Upper Tie Bar after completing that step. 
+
+<br>
+
+#### Notes:
+
 * Lube the printed herringbone gears and the tip of the cams with Super Lube, or a plastic save grease such as silicone
 * It is expected for the assembly to settle in place after some days of operation, and you should go over to check and fine tune things after that period. The rubber tabs might relax and the partial creep/position of the plastic parts might reach their final state. 
 
@@ -210,7 +239,7 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
 
 
-*TIP: You can secure them temporarily with tape so they don't fall during installation, or insert them in the end before securing the top tie beam.*
+*TIP: Adding a touch of superglue on the backside of the pressure tabs and gluing the belt patches makes installation easier*
 
 ![](Images/MMU/tabs.png)
 
