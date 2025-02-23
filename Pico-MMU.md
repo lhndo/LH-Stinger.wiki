@@ -192,7 +192,9 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 * Please reference the CAD model for assembly and part reference
 * The entire assembly will be done off the stepper motor, and then mounting it on in the end
 
-## Order of Assembly:
+<br>
+
+## Order of Assembly
 1. Post process the parts if needed 
 2. Add the heat inserts. Be careful around areas with very thin walls
 3. Insert the small bearings onto each Idler Arm
