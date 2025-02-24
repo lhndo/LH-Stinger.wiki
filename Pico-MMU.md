@@ -864,14 +864,21 @@ You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/
 ![](Images/MMU/purge1.png)
 
 
+3. Make sure your G-code flavor is set to `Klipper` and your extrusions are you use `relative E distances`  
+  Remove any `G82` commands from you custom macros/G-code
 
-3. Set most fields of the `Multimaterial` tab to 0, and set the changing time to 20, or to your measured time later on.
+<br>
+
+![](Images/MMU/orca.png)
+
+
+4. Set most fields of the `Multimaterial` tab to 0, and set the changing time to 20, or to your measured time later on.
  
 ![](Images/MMU/orca_printer.png)
 
 <br>
 
-4. Set `Retraction when switching material` to 0 
+5. Set `Retraction when switching material` to 0 
 
 ![](Images/MMU/orca_extruder.png)
 
