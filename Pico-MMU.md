@@ -849,7 +849,7 @@ You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/
 
 #### Printer
 
- 1. Add: `_SP_PRINT_START LANE=[initial_tool] TEMP=[nozzle_temperature_initial_layer]` to your slicer's **Machine Start G-code** before the **PRINT_START** macro 
+ 1. Add: `_SP_PRINT_START LANE=[initial_tool] TEMP=[nozzle_temperature_initial_layer]` to your slicer's **Machine Start G-code** **before** the your **PRINT_START** macro or start G-code
 
 2. Add: `_SP_PRINT_END` to your slicer's **Machine end G-code** after the **PRINT_END** macro
 
