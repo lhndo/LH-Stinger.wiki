@@ -599,7 +599,8 @@ To use this feature with your own purge macros such as **Blobifier** do the foll
       Example:  `BLOBIFIER PURGE_LENGTH={printer['gcode_macro _SP_VARS_RUNTIME'].next_purge}`  
       This will probably go in the **[gcode_macro _SP_AFTER_CHANGE]** user macro section
 
-4. If you want to use a custom purge routine for the PRINT_START filament change, then implement a condition such as this example:
+4. If you want to use a custom purge routine for the PRINT_START filament change, then implement a condition such as in the example below.  
+   Note: The PRINT_START condition is called only if a filament change is required before the print start
 
 ```
 [gcode_macro _SP_AFTER_CHANGE]
@@ -621,7 +622,7 @@ gcode:
 
 <br>
 
-* A `printer['gcode_macro _SP_VARS_RUNTIME'].print_start_change` variable is also available to query in your PRINT_START macro.
+* For more advanced implementations a `printer['gcode_macro _SP_VARS_RUNTIME'].print_start_change` variable is also available to query in your PRINT_START macro.
   This is set to **1** if a filament change was done at print start, otherwise it is **0**  
 
 <br>
