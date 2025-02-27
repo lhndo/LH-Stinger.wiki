@@ -277,7 +277,7 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
 <br>
 
-3. Remove the servo pulley from the shaft. Insert a filament strand in the last right lane and rotate the cam shaft so that the last right lane is selected as in the image below.
+1. Remove the servo pulley from the shaft. Insert a filament strand in the last right lane (farthest from the gears) and rotate the cam shaft so that the last right lane is selected as in the image below.
   
    ![](Images/MMU/belt2.png)
 
@@ -954,9 +954,10 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 * :exclamation: Never operate with the servo motor buzzing trying to reach its target angle. It will kill it!
 *  Adjust the pressure screws
-*  Insert a TPU tab that has a lower hardness
 *  Print thinner pressure tabs (the ones that go over the TPU tab) 
 *  In the slicer, move the arms -0.2mm on Z under the bed surface and reprint them. This will space them farther away from the cams
+*  Insert a TPU tab that has a lower hardness
+*  Lube the cam shaft tips with super lube or silicone based grease
 
 *Note: New builds might require a bit of time for the parts and tolerances to settle in place*   
 
