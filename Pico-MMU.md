@@ -121,13 +121,19 @@ Filament: PLA, PETG, etc.
 
 ### Filament Hub and Sensor 
 
-GitHub: 
-* *[Orbiter V2.0, V2.5](https://s.click.aliexpress.com/e/_oop9Ovv)* - 3, 4 Lanes Hub or Standalone Filament Sensor - https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH
+GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH
+
+Supports:
+
+* *[Orbiter V2.0, V2.5](https://s.click.aliexpress.com/e/_oop9Ovv)* 
+
+* Floating Hub version with ECAS connector for other printers
+  
 
 *Please ask in the community if there's an existing hub solution for your extruder of choice.*
 
+![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH/Assets/5.png)
 
-![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH/Assets/3.png)
 
 <br>
 
