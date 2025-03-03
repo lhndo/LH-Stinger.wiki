@@ -18,6 +18,8 @@
 - [Software](#software)
   - [Klipper](#klipper)
 - [Hardware](#hardware)
+  - [LH Stinger](#lh-stinger)
+  - [BTT EBB 42](#btt-ebb-42)
 - [Calibration](#calibration)
   - [MMU Calibration](#mmu-calibration)
   - [Distance Calibration](#distance-calibration)
@@ -368,20 +370,32 @@ max_extrude_cross_section: 5
 
 * Set up your pins corresponding to your hardware in **sp_mmu.cfg**
 
-The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Klipper) and the wiring example below is for a [**BTT EBB42**](https://s.click.aliexpress.com/e/_DlhszCV) board connected to a Raspberry Pi though USB and being fed 24V from the PSU
+
+## LH Stinger 
+
+#### LH Stinger Breakbeat with Fysetc Spyder FYSETC Spider H7 
+
+
+![](Images/MMU/breakbeat_pico_fysetc.png)
+
+***Diagram by Zemlos01***
+
+<br>
+
+
+## BTT EBB 42
+
+The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Klipper) and the wiring example below is for a [**BTT EBB42**](https://s.click.aliexpress.com/e/_DlhszCV) board connected to a Raspberry Pi though USB and being supplied with 24V from the main PSU
 
 [**EBB 42 Firmware Flashing Instructions**](#mcu-protocol-error-firmware-mismatch-on-btt-ebb42)
 
 ![](Images/MMU/ebb_wiring.png)
 
-*Diagram by Nick1*
-
-
+***Diagram by Nick1***
 
 <br>
 
 <br>
-
 
 
 # Calibration
