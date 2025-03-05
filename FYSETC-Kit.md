@@ -179,7 +179,9 @@ https://github.com/FYSETC/FYSETC-SPIDER-H7
 
 
 * :warning: It is advised to not install the supplied PEI sheet **due to the difficulty of removing the adhesive**! 
-Printing on the bare CF plate works well with or without a bit of glue. It is recommended to try this method, at least in the beginning.  
+  This will most probably lead to a few hours of scraping the adhesive off, including a high chance of damaging the CF surface.    
+
+* Printing on the bare CF plate works well with or without a bit of glue. It is recommended to try this method, at least in the beginning.  
 
 * Do not attach any bed surface sheet until you are absolutely sure you don't have to disassemble the bed soon enough, otherwise you will have to cut access holes for the screws. 
 
@@ -201,7 +203,7 @@ Printing on the bare CF plate works well with or without a bit of glue. It is re
 
 <br>
 
-### E Driver Wiring
+### E Driver Wiring - Optional
 
 * For ease of cable routing, on the EBox side, instead of using the E plug from the sensor harness you can use the X1 plug from the motor harness to connect the E motor driver.  
 Then on the breakout board side you connect the E motor cable from the toolhead to the X1 port.
