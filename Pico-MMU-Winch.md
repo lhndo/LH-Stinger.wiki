@@ -31,7 +31,20 @@ Video:
 https://github.com/user-attachments/assets/9c9595f5-44c6-4c4d-97ec-6a70c5e83886
 
 
-## Troubleshooting
+<br>
+
+# Updating to Belt Drive
+
+The following (*encircled*) parts are required to update to the belt drive version, depending on the 3 or 4 lane variant:
+
+https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH
+
+
+![](Images/MMU/winchtobelt.png)
+
+<br>
+
+# Troubleshooting
 
 #### Winch wires becoming loose 
 
