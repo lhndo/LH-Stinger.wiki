@@ -33,7 +33,7 @@ https://github.com/user-attachments/assets/9c9595f5-44c6-4c4d-97ec-6a70c5e83886
 
 <br>
 
-# Updating to Belt Drive
+# Switching to Belt Drive
 
 The following (*encircled*) parts are required to update to the belt drive version, depending on the 3 or 4 lane variant:
 
