@@ -15,6 +15,8 @@
 - [Extruder Rotation Distance](#extruder-rotation-distance)
 - [Z Offset](#z-offset)
 - [Bed Tramming](#bed-tramming)
+    - [Coarse Tune](#coarse-tune)
+    - [Advanced Fine Tune](#advanced-fine-tune)
     - [Troubleshooting](#troubleshooting-1)
 - [Bed Mesh](#bed-mesh)
 - [Resonance Testing](#resonance-testing)
@@ -276,7 +278,7 @@ This procedure will require adjusting the cart mounts position or shimming the b
 
 
 
-#### Coarse Tune
+### Coarse Tune
 
 * Run a home and tilt process by using the "**QD HOME TILT**" macro
 * Generate a bed mesh
@@ -323,7 +325,7 @@ _If the bed twist comes back after some use, then it's most probably caused by t
 
 <br>
 
-#### Fine Tune
+### Advanced Fine Tune
 
 The following procedure is meant for bringing the deviation range under 0.2 or 0.1mm 
 
