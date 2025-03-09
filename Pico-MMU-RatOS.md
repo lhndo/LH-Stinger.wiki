@@ -91,13 +91,9 @@ This needs to get taken into account. So let´s have a look at the needed change
     ....
     endstop_pin: ^toolboard_t0: PB3             # Filament Sensor pin - keep ^ pullup symbol
     ....
-
-    [gcode_button sp_sensor]
-    pin: ^toolboard_t0: PB3    # Filament Sensor pin - keep ^ pullup symbol
-    ....
             
     [filament_switch_sensor sp_sensor_runout]
-    switch_pin: ^toolboard_t0: PB3    # Filament Sensor pin - keep ^ pullup symbol
+    switch_pin: ^toolboard_t0: PB3              # Filament Sensor pin - keep ^ pullup symbol
     ....
     ```
 
