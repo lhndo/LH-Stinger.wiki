@@ -967,9 +967,9 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 #### Cam not applying enough pressure on the lane selectors
 *  Adjust the pressure screws
+*  Print a thicker pressure tab (the one under the adjustment screws)
 *  Insert a TPU tab that has a higher hardness
-*  Or a layer or two of tape (kapton) on the top smooth surface of the arm
-*  Print the optional idler arms with increased dimensions  
+*  Add a layer or two of tape (kapton) on the top smooth surface of the arm
        
 #### Cam applying too much pressure / Servo motor buzzing when trying to reach position 
 
