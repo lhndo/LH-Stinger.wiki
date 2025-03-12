@@ -682,10 +682,12 @@ Notes:
 
 ## Filament Cutter
 
-If you are using a filament cutter, set the following:
+**Note: The filament cutter has to be positioned between the hotend and the extruder, and not above the extruder.**
 
-* `variable_dist_filament_park` - mm - distance from the extruder gears to the cutting point 
-* `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting point (below dist_filament_park) - set it to 5mm if unsure. 
+Set the following variables:
+
+* `variable_dist_filament_park` - mm - distance from the extruder gears to the cutting blade 
+* `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting point (below dist_filament_park) - set it to 5mm if unsure 
   * this value is automatically subtracted during the hotend loading stage
  
 <br>
@@ -1150,9 +1152,11 @@ Failed to flash
 <br>
 
 #### Q: Do I need a filament cutter?
-> A: No. I've been having great success with tip forming. Conical shaped tips are less prone to snagging during in the filament path during the extruder uptake stage compared to sharply cut tips.   
-> For this to function properly you will need a fast extruder and a hotend resilient to heat creep.  
-> Filament cutters are good at preventing issues occurring inside the hotend such as blobs and heat creep.
+> A: While I had good success with tip forming, this has proved hard to replicate by other users with various printer setups.   
+> Even so, it's impossible to beat the reliability of a filament cutter setup, and it's highly recommended if you plan to do unattended MMU prints, or prints with many filament swaps.  
+> For the tip forming process you will need a fast extruder and a hotend resilient to heat creep.  
+> Filament cutters are good at preventing the issues occurring inside the hotend such as blobs and heat creep.  
+> If you plan on installing a filament cutter, then make sure it cuts the filament below the extruder gears!
 
 <br>
 
