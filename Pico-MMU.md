@@ -687,7 +687,7 @@ Notes:
 Set the following variables:
 
 * `variable_dist_filament_park` - mm - distance from the extruder gears to the cutting blade 
-* `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting point (below dist_filament_park) - set it to 5mm if unsure 
+* `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting blade (below dist_filament_park) - set it to 5mm if unsure 
   * this value is automatically subtracted during the hotend loading stage
  
 <br>
