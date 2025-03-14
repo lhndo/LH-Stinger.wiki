@@ -262,7 +262,7 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
 ### Belt Preparation
 
-* Cut a 25cm section of belt and trim it down to 4mm with a pair of scissors (takes 10 seconds).
+* Cut a 25cm section of belt and trim it down to ~4mm with a pair of scissors (takes 10 seconds).
 
     ![](Images/MMU/beltcut.png)
 
