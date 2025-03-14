@@ -281,9 +281,11 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 2. Install the servo pulley for a test fit and trim the belt to the correct length (~18.5cm)   
 <br>
  
-  > :exclamation: **At this point, it's good to remind you never to backdrive or stall the servo, as doing so can cause damage and strip its internal gears!**  
-  > **If you hear the servo buzz during operation then it means it's stalling while trying to reach or maintain an angle.  
-  > Check that the belt is not at its movement limit, make adjustments to the camshaft by backing off the pressure, lube the cams and the idler arms.**  
+  > :exclamation: **At this point, it is good to remind you to never backdrive or stall the servo, as doing so can cause damage and strip its internal gears!**  
+  >
+  > **If you hear the servo buzz during operation then it means it's stalling while trying to reach or maintain an angle.**  
+  >
+  > **Check that the belt is not at its movement limit, make adjustments to the camshaft by backing off the pressure, lube the cams and the idler arms.**  
 
    ![](Images/MMU/belt0.png)
 
