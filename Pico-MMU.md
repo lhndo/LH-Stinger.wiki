@@ -1052,8 +1052,8 @@ default_metadata_parser_timeout: 30
 #### Klipper Error: "Section 'servo sp_servo' is not a valid config section"
 
 * This error was encountered in proprietary versions of klipper such as Creality. 
-* Make sure servo.py is present in \klipper\klippy\extras, and if not, copy that file from the official [Klipper repository](https://github.com/Klipper3d/klipper/blob/master/klippy/extras/servo.py)
-* If you are running an older version of klipper, you might require an [older servo.py version](https://raw.githubusercontent.com/Klipper3d/klipper/d7d9092a920b3bd2bede4b570c66ddaa52df3f19/klippy/extras/servo.py) 
+* Make sure servo.py is present in /klipper/klippy/extras *(CR K1Max - /usr/share/klipper/klippy/extras)*, and if not, copy the file onto your klipper host from here: [Klipper repository](https://github.com/Klipper3d/klipper/blob/d7d9092a920b3bd2bede4b570c66ddaa52df3f19/klippy/extras/servo.py)
+* 
 
 
 #### Klipper Error: "No such file ... sp_mmu_data.cfg' on Creality Klipper printers"
