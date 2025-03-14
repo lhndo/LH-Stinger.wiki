@@ -262,9 +262,12 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
 ### Belt Preparation
 
-* Cut a 25cm section of belt and trim it down to 4mm with a pair of scissors (takes 10 seconds), or by using the [Belt Cutting Jig](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni) 
+* Cut a 25cm section of belt and trim it down to 4mm with a pair of scissors (takes 10 seconds).
 
     ![](Images/MMU/beltcut.png)
+
+
+    Alternatively, print and use the following [Belt Cutting Jig](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni) 
 
     ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/PICO%20MMU%20MODS/4mm%20Belt%20Cutting%20Jig-%20%40zwirbel%20%40Rigattoni/Assets/1.png)
 
