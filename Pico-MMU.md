@@ -206,10 +206,10 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 1. Post process the parts if needed 
 2. Add the heat inserts. Be careful around areas with very thin walls
 3. Insert the small idler bearings into each Idler Arm and secure them with the M3 10mm countersunk screws
-4. Attach the Idler Arms to the Base Lane Modules. The screws act like shafts, so make sure the arms can fall down by themselves without much pressure.
-   Note, the outmost right Idler is not secured with a screw at this stage.
-5. Secure the Front Bracket piece that sits on the stepper face to the Base Plate
-6. Attach the Lane Modules to the Base Plate
+4. Attach the Idler Arms to the Base Lane Modules. The screws act like shafts, so make sure the arms can fall down by themselves without much pressure.  
+   Note: the outmost right Idler is not secured with a screw at this stage.
+5. Secure the lower Front Bracket piece that sits on the stepper face to the Base Plate
+6. Attach all the Lane Modules to the Base Plate
 7. Secure the Module Clamps that hold the Lanes onto the Base Plate
 8. Attach the large A Back Plate (opposite end from the gears) onto the base and secure the screws 
    - The following screw (1), along with the rest of the in-line screws acting as shafts, should not be torqued all the way. Just enough so that it allows the idler arm to fall by itself 
@@ -219,13 +219,14 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 <br>
 
 9. Insert a piece of filament to finish securing the Lane Modules to the Base Plate (2)
-10. Insert the lower shaft with the stack of bearings, spacers, herringbone gear, and extruder gears
+10. Insert the lower shaft with the stack of bearings, spacers, herringbone gear, and extruder gears.  
+    Note: leave the BMG gears loose at this point.
 11. Insert the upper shaft with the bearings, camshaft, and spacers
-12. Attach the large A Front Plate and temporarily secure it with the two M3 30mm screws, and the M3 22mm screw that has the PTFE bushing
+12. Attach the large A Front Plate and temporarily secure it with the two M3 30mm screws, and the M3 22mm screw with the PTFE bushing *(the screw on which the belt rides on is covered with a piece of PTFE tube)*
 13. Attach the herringbone gear onto the Stepper Motor shaft
 14. Position the Pico Assembly onto the Stepper Motor and secure it with the two long M3 30mm screws
-15. Align the extruder gears and lock them in place
-16. Align the stepper herringbone gear to the upper one
+15. Align the extruder gears with the filament path and lock them in place
+16. Align the stepper herringbone gear to the upper gear
 17. Secure the Servo motor onto the Servo Slider Mount and attach it to the main assembly
 18. Attach the ECAS PTFE Collets
 19. Insert the Pressure Tabs with the compression belt patch described in the section [below](#pressure-tabs). Don't tension the pressure adjustment screws at this stage
