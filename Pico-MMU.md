@@ -454,6 +454,7 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
 
 ![](Images/MMU/toolhead.png)
 
+***Diagram by Zemlos01***
 
 <br>
 
