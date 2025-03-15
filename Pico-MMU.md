@@ -452,6 +452,13 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
 
 *Note: The filament tips usually breaks off at the transition point between the coldzone and the hotzone*
 
+Tip Forming Example: 
+
+![](Images/MMU/toolhead0.png)
+
+
+Filament Cutter Example: 
+
 ![](Images/MMU/toolhead.png)
 
 ***Diagram by Zemlos01***
