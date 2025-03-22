@@ -216,7 +216,12 @@ To disable this behavior by default, change `variable_link_aux` from **mymacros.
 
 #### QMODE
 
-Quiet mode which can be toggled during print, by setting **QUIETMODE=1** in the slicer print start parameters, or by choosing the print profile named "**Quiet**"   
+Quiet mode which can be enable in the following ways:
+* During print by activating the `QMODE` macro
+* By setting **QUIETMODE=1** in the slicer print start G-code parameters
+* By choosing a print profile that contains the word "**Quiet**" in its name.   
+
+<br>
 
 The default behavior can be configured **mymacros.cfg**
 
