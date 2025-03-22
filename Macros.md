@@ -210,6 +210,10 @@ To control the Aux fan independently and set its speed directly from the slicer'
 
 <br>
 
+To disable this behavior by default, change `variable_link_aux` from **mymacros.cfg** to **False**
+
+<br>
+
 #### QMODE
 
 Quiet mode which can be toggled during print, by setting **QUIETMODE=1** in the slicer print start parameters, or by choosing the print profile named "**Quiet**"   
