@@ -1110,6 +1110,22 @@ Failed to flash
 
 <br>
 
+#### Extruder not moving in sync with the Pico MMU. Move happens after the Pico is done jamming the filament into the extruder gears
+
+This issues have been reported on printers running a older versions of Klipper (below v0.12.00).  
+To solve this issue you need to update Klipper.
+<br>
+
+#### Blobs or excess extrusion after filament change
+
+If the slicer settings are correct, then this is usually caused by some distance variables being too long, especially those below the sensor such as `variable_dist_extruder_to_meltzone`
+Adjust the distance until no filament comes out of the nozzle after the lane is loaded.  
+You can test this by running `SP_FILAMENT_CHANGE LANE=1 PURGE=0`   
+
+If using a filament cutter, than make sure * `variable_dist_filament_park` and `variable_tip_length_below_cut` are set correctly.
+
+<br>
+
 # FAQ
 
 #### Q: What is LH Stinger?
