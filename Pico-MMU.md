@@ -1026,13 +1026,10 @@ default_metadata_parser_timeout: 30
     - in **printer.cfg** add:
     ```
     [danger_options]
+    single_mcu_trsync_timeout: 0.45
     multi_mcu_trsync_timeout: 0.05
     ```
-  - edit **klipper/klippy/mcu.py** on your Pi and change the following variables:
-  
-  ```
-    TRSYNC_SINGLE_MCU_TIMEOUT = 0.45
-  ```
+
 
 <br>
 
