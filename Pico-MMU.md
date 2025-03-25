@@ -1263,10 +1263,10 @@ If using a filament cutter, than make sure * `variable_dist_filament_park` and `
 <br>
 
 #### Q: Where can I find 3 Lane variant or the winch drive version?
-> A: 
-> The files can be found here: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Legacy
-> The winch drive was retired to simplify the choice process and get rid of the confusion for new users
-> The previous assembly guide can be found here:  [Pico-MMU-Winch](Pico-MMU-Winch)  
+> A:   
+> The files can be found here: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Legacy   
+> The winch drive was retired to simplify the choice process and get rid of the confusion for new users   
+> The previous assembly guide can be found here:  [Pico-MMU-Winch](Pico-MMU-Winch)    
 
 
 <br>
