@@ -59,8 +59,6 @@
 
 ## BOM
 
-## BOM
-
 Item | Quantity
 -|- 
 [EMAX ES3004 Servo](https://s.click.aliexpress.com/e/_oDr5to3) [(EMAX)](https://emaxmodel.com/products/emax-es3004-17g-3-5kg-0-13sec-23t-metal-gear-analog-servo-for-rc-airplane-es3104-upgrade)  | 1
