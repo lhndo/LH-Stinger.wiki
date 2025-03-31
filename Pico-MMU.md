@@ -97,7 +97,7 @@ Screw Grub M3 6mm (optional)  | 2
 * A toolhead filament cutter (below the extruder) is ***highly recommended*** for reliability.  
   You can find an example [below](#filament-cutters), or other variations on [Printables](https://www.printables.com/search/models?ctx=models&q=filament+cutter+for).
 
-*Feel free to ask in the [LH Stinger Discord](https://discord.gg/EzssCfnEDS) if there's an existing solution or mod for your extruder or toolhead of choice.*  
+*Feel free to ask in the* [LH Stinger Discord | multi-material](https://discord.gg/EzssCfnEDS)  *if there's an existing solution or mod for your extruder or toolhead of choice.*  
 
 ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Assets/4.png)
 
