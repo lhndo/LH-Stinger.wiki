@@ -85,18 +85,19 @@ Screw Grub M3 6mm (optional)  | 2
 <br>
 
 
-**Notes:**  
-* You will need a free stepper driver on your mainboard, or an [ERCF EASY BRD](https://s.click.aliexpress.com/e/_DB2wsgZ) or [EBB 42](https://s.click.aliexpress.com/e/_DlhszCV) board (connected though USB, Max31865 not required)    
+**Note:**  
+ * You will need a free stepper driver on your mainboard, or an [ERCF EASY BRD](https://s.click.aliexpress.com/e/_DB2wsgZ) or [EBB 42](https://s.click.aliexpress.com/e/_DlhszCV) board (connected though USB, Max31865 not required)    
   *Any board that can be flashed with klipper should also work, such as a spare Ender 3 board.*
 
 
-* [A filament hub and a toolhead filament sensor are also required](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH)
-*Please ask in the community if there's an existing hub solution for your extruder of choice.*
-*If you can't find a built-in solution, then you can use the **Floating Hub Variants with ECAS connector** which is universal*
+* [A filament hub and a toolhead filament sensor are also required](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH)   
+  *If you can't find a [built-in solution](https://www.printables.com/search/models?ctx=models&q=pico+mmu+hub), then you can use the [Floating Hub Variants with ECAS connector](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH) which is universal*
 
 
 * A toolhead filament cutter (below the extruder) is ***highly recommended*** for reliability.  
+  You can find an example [below](#flament-cutters), or other variations on [Printables](https://www.printables.com/search/models?ctx=models&q=extruder+filament+cutter).
 
+*Feel free to ask in the [LH Stinger Discord](https://discord.gg/EzssCfnEDS) if there's an existing hub solution for your extruder of choice.*  
 
 ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Assets/4.png)
 
