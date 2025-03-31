@@ -91,11 +91,11 @@ Screw Grub M3 6mm (optional)  | 2
 
 
 * [A filament hub and a toolhead filament sensor are also required](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH)   
-  *If you can't find a [built-in solution](https://www.printables.com/search/models?ctx=models&q=pico+mmu+hub), then you can use the [Floating Hub Variants with ECAS connector](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH) which is universal*
+  *If you can't find a [built-in solution](https://www.printables.com/search/models?ctx=models&q=pico+mmu+hub), then you can use the [Floating Hub Variant with ECAS connector](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH) which is universal*
 
 
 * A toolhead filament cutter (below the extruder) is ***highly recommended*** for reliability.  
-  You can find an example [below](#flament-cutters), or other variations on [Printables](https://www.printables.com/search/models?ctx=models&q=extruder+filament+cutter).
+  You can find an example [below](#filament-cutters), or other variations on [Printables](https://www.printables.com/search/models?ctx=models&q=extruder+filament+cutter).
 
 *Feel free to ask in the [LH Stinger Discord](https://discord.gg/EzssCfnEDS) if there's an existing hub solution for your extruder of choice.*  
 
