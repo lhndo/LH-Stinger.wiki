@@ -844,15 +844,21 @@ Loads and unloads the filament previously parked in the coldzone. It automatical
 
 `SP_LOAD_LANE` and `SP_UNLOAD_LANE`
 
-Loads the filament from the HUB to the nozzle, chaining LOAD EXTRUDER and LOAD HOTEND and doing some error checks in between
+Loads the filament from the HUB to the nozzle, chaining LOAD EXTRUDER and LOAD HOTEND and doing some error checks in between  
+
+>[!WARNING] 
+> By default this macro will **PURGE** filament during the unload and load process dictated by variable_print_start_change_purge.  
+> You can disable purging in the macro dropdown menu or by running it with **PURGE=0**. 
 
 <br>
 
 `SP_FILAMENT_CHANGE` 
 
-Replicates the entire unloading and loading procedure that is usually encountered during print time.  
-*Note that by default this macro will purge filament during the unload and load process dictated by variable_print_start_change_purge.*  
-*You can disable purging in the macro dropdown menu.*
+Replicates the entire unloading and loading procedure that is usually encountered during print time. 
+
+>[!WARNING]
+> By default this macro will **PURGE** filament during the unload and load process dictated by variable_print_start_change_purge.  
+> You can disable purging in the macro dropdown menu or by running it with **PURGE=0**. 
  
 <br>
 
