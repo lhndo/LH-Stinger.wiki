@@ -365,7 +365,7 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 2. Adjust the following parameters in your **printer.cfg** to allow for fast retractions during the tip forming procedure
 
 >[!CAUTION]
-> If your extruder is not capable of these speeds, then set them to the maximum it can reach.
+> If your extruder is not capable of these speeds, then set them to the maximum it can reach.  
 > For a standalone/non UART extruder driver running in Stealthchop mode (i.e. Creality printers), **max_extrude_only_velocity** would be around 40 to 45 mm/s 
 
 ```
