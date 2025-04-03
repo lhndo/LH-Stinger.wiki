@@ -1071,6 +1071,16 @@ default_metadata_parser_timeout: 30
 * Try fine tuning the initial pushing distances in the tip forming macro
 
 
+#### Blobs or excess extrusion after filament change
+
+If the slicer settings are correct, then this is usually caused by some distance variables being too long, especially those below the sensor such as `variable_dist_extruder_to_meltzone`
+Adjust the distance until no filament comes out of the nozzle after the lane is loaded.  
+You can test this by running `SP_FILAMENT_CHANGE LANE=1 PURGE=0`   
+
+If using a filament cutter, than make sure * `variable_dist_filament_park` and `variable_tip_length_below_cut` are set correctly.
+
+
+
 #### Klipper Error: "Pin PB6 used multiple times in config"
 
 * Make sure you have a only one [duplicate_pin_override] section in your config, and consolidate all the pins in that one.
@@ -1138,16 +1148,6 @@ Then in **printer.cfg** under the **[extruder]** section set min_temp and min_ex
 
 ![](Images/MMU/leg2.png)
 
-
-<br>
-
-#### Blobs or excess extrusion after filament change
-
-If the slicer settings are correct, then this is usually caused by some distance variables being too long, especially those below the sensor such as `variable_dist_extruder_to_meltzone`
-Adjust the distance until no filament comes out of the nozzle after the lane is loaded.  
-You can test this by running `SP_FILAMENT_CHANGE LANE=1 PURGE=0`   
-
-If using a filament cutter, than make sure * `variable_dist_filament_park` and `variable_tip_length_below_cut` are set correctly.
 
 <br>
 
