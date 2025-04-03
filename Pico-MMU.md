@@ -1014,40 +1014,6 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 *Note: New builds might require a bit of time for the parts and tolerances to settle in place*   
 
-#### "Timer too close" or "Unhandled exception during run" Klipper errors
-*  :exclamation:  Make sure to have your sensor wired to a pin that has a hardware pullup.  
-On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Octopus Pro all of the endstops are pulled up.  
-
-#### "Timer too close" or "Homing failed due to printer shutdown" triggered during "Unloading Extruder" stage
-
-* This error happens due to a klipper bug  on short homing moves along with a possible overloaded system
-* Increase variable_dist_sensor_to_synced_move and variable_overshoot_factor
-* In **moonraker.cfg** set the following values and restart moonraker:
-
-```
-[file_manager]
-enable_object_processing: True
-default_metadata_parser_timeout: 30
-```
-#### ***Advanced:***
-* **Klipper Firmware:**  
-  - edit **klipper/klippy/mcu.py** on your Pi and change the following variables:
-  ```
-    TRSYNC_TIMEOUT = 0.05
-    TRSYNC_SINGLE_MCU_TIMEOUT = 0.45
-  ```
-<br>
-
-* **Kalico firmware**
-    - in **printer.cfg** add:
-    ```
-    [danger_options]
-    single_mcu_trsync_timeout: 0.45
-    multi_mcu_trsync_timeout: 0.05
-    ```
-
-
-<br>
 
 #### Some lanes don't work properly during print
 
@@ -1080,7 +1046,6 @@ You can test this by running `SP_FILAMENT_CHANGE LANE=1 PURGE=0`
 If using a filament cutter, than make sure * `variable_dist_filament_park` and `variable_tip_length_below_cut` are set correctly.
 
 
-
 #### Klipper Error: "Pin PB6 used multiple times in config"
 
 * Make sure you have a only one [duplicate_pin_override] section in your config, and consolidate all the pins in that one.
@@ -1094,11 +1059,9 @@ If using a filament cutter, than make sure * `variable_dist_filament_park` and `
 * You can find your klipper path by running this over ssh: `sudo find / -type d -name "klippy" 2>/dev/null`
 
 
-
 #### Klipper Error: "No such file ... sp_mmu_data.cfg' on Creality Klipper printers"
 
 * change the [save_variables] path to `filename: /usr/data/sp_mmu_data.cfg`
-
 
 
 #### MCU Protocol Error: Firmware mismatch on BTT EBB42
@@ -1148,6 +1111,41 @@ Then in **printer.cfg** under the **[extruder]** section set min_temp and min_ex
 
 ![](Images/MMU/leg2.png)
 
+
+<br>
+
+
+#### "Timer too close" or "Unhandled exception during run" Klipper errors
+*  :exclamation:  Make sure to have your sensor wired to a pin that has a hardware pullup.  
+On the Fysetc Spider these can be found on the Z Max and Z Min ports. The BTT Octopus Pro all of the endstops are pulled up.  
+
+#### "Timer too close" or "Homing failed due to printer shutdown" triggered during "Unloading Extruder" stage
+
+* This error happens due to a klipper bug  on short homing moves along with a possible overloaded system
+* Increase variable_dist_sensor_to_synced_move and variable_overshoot_factor
+* In **moonraker.cfg** set the following values and restart moonraker:
+
+```
+[file_manager]
+enable_object_processing: True
+default_metadata_parser_timeout: 30
+```
+#### ***Advanced:***
+* **Klipper Firmware:**  
+  - edit **klipper/klippy/mcu.py** on your Pi and change the following variables:
+  ```
+    TRSYNC_TIMEOUT = 0.05
+    TRSYNC_SINGLE_MCU_TIMEOUT = 0.45
+  ```
+<br>
+
+* **Kalico firmware**
+    - in **printer.cfg** add:
+    ```
+    [danger_options]
+    single_mcu_trsync_timeout: 0.45
+    multi_mcu_trsync_timeout: 0.05
+    ```
 
 <br>
 
