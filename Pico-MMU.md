@@ -1127,8 +1127,18 @@ Failed to flash
 
 #### Extruder not moving in sync with the Pico MMU. Move happens after the Pico is done jamming the filament into the extruder gears
 
-This issues have been reported on printers running a older versions of Klipper (below v0.12.00).  
-To solve this issue you need to update Klipper.
+This issues have been reported on printers running a older versions of Klipper (below **v0.12.00**).  
+The best way to solve this issue is to update Klipper.  
+
+If you can't update klipper, then you can try running Pico in Legacy Klipper mode by setting **variable_legacy_klipper** to 1:  
+
+![](Images/MMU/leg1.png)
+
+Then in **printer.cfg** under the **[extruder]** section set min_temp and min_extruder_temp to 0  
+
+![](Images/MMU/leg2.png)
+
+
 <br>
 
 #### Blobs or excess extrusion after filament change
