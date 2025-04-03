@@ -1008,9 +1008,8 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 * :exclamation: Never operate with the servo motor buzzing trying to reach its target angle. It will kill it!
 *  Adjust the pressure screws
-*  Print thinner pressure tabs (the ones that go over the TPU tab) 
+*  If that's not enough, print thinner pressure tabs (the ones that go over the Belt/TPU tab) 
 *  In the slicer, move the arms -0.2mm on Z under the bed surface and reprint them. This will space them farther away from the cams
-*  Insert a TPU tab that has a lower hardness
 *  Lube the cam shaft tips with super lube or silicone based grease
 
 *Note: New builds might require a bit of time for the parts and tolerances to settle in place*   
