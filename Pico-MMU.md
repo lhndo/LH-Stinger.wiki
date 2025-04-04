@@ -1061,7 +1061,8 @@ If using a filament cutter, than make sure * `variable_dist_filament_park` and `
 
 #### Klipper Error: "No such file ... sp_mmu_data.cfg' on Creality Klipper printers"
 
-* change the [save_variables] path to `filename: /usr/data/sp_mmu_data.cfg`
+* try changing the [save_variables] path to `filename: /usr/data/sp_mmu_data.cfg`
+* for Sonic Pad users: `/mnt/UDISK/printer_config/sp_mmu_data.cfg`
 
 
 #### MCU Protocol Error: Firmware mismatch on BTT EBB42
