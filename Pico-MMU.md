@@ -479,6 +479,8 @@ Filament Cutter Example:
 
 ## Tip Forming Calibration
 
+>[!Note]
+ Skip this step if using a filament cutter.
 
 * This step should be performed after calibrating the sections above and ensuring the distance variables are set correctly.
 * This process doesn't use the Pico unit itself. You will be doing the operations by hand
@@ -765,6 +767,13 @@ gcode:
   M400
 
   ```
+
+>[!Note]
+> The cut and clear positions are defined as the toolhead/nozzle coordinates.  
+> You can get them from the mainsail/fluidd UI by positioning the toolhead using the dashboard controls.  
+> The **cut position** defines the location of the toolhead when the cutting lever is fully engaged.  
+> The **clear position** defines the location of the toolhead when the cutting lever is fully released.  
+> The macro executes a **Clear** > **Cut** > **Clear** move sequence
 
 
 <br>
