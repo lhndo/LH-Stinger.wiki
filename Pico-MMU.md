@@ -210,6 +210,14 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 <br>
 
 ## Order of Assembly
+
+
+>[!TIP]
+> Open the [**Online CAD Viewer**](http://tiny.cc/lhs-pico-mu) to reference the parts required    
+> Have the **Properties** window open, and click on the components to view their name  
+
+<br>
+
 1. Post process the parts if needed 
 2. Add the heat inserts. Be careful around areas with very thin walls
 3. Insert the small idler bearings into each Idler Arm and secure them with the M3 10mm countersunk screws
