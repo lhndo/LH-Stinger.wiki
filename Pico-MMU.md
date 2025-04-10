@@ -975,8 +975,9 @@ In the Filament **Multimaterial** tab set all fields to 0
 #### Flushing Volumes
 
 * The Flushing Volumes for filament transitions can be adjusted here in the dialog before.   
-* These are dependent on the saturation and brightness of the color swatch you choose for the material, and the Multiplier you set. 
-* Adjust these here if you see color bleed on prints after color changes 
+* These are **automatically computed** by Orca Slicer and dependent on the **saturation and brightness of the color swatch** you choose for the material, and the Multiplier you set in this dialog box. 
+* Adjust these here if you see color bleed on prints after color changes.  
+* Alternatively you can set a **Minimum purge on wipe tower** in the filament tab (image above) to cap the minimum purge amount.
 
 ![](Images/MMU/orca_purge.png)
 
