@@ -920,6 +920,9 @@ You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/
 
 <br>
 
+>[!WARNING]
+> Do not upgrade to `Orca Slicer 2.3.0`  until the [Purge Tower Bug](https://github.com/SoftFever/OrcaSlicer/issues/8798) is fixed!
+
 #### Printer
 
  1. Add: `_SP_PRINT_START LANE=[initial_tool] TEMP=[nozzle_temperature_initial_layer]` to your slicer's **Machine Start G-code** **before** the your **PRINT_START** macro or start G-code
@@ -945,13 +948,14 @@ You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/
 ![](Images/MMU/orca.png)
 
 
-4. Set most fields of the `Multimaterial` tab to 0, and set the changing time to 20, or to your measured time later on.
+4. Set most fields of the `Multimaterial` tab to **0**, and set the `Tool Changing Time` to **20**, or to your measured time later on.  
+   Make sure `Manual Filament Change` is disabled and all the other fields match the image below.
  
 ![](Images/MMU/orca_printer.png)
 
 <br>
 
-5. Set `Retraction when switching material` to 0 
+1. Set `Retraction when switching material` to 0 
 
 ![](Images/MMU/orca_extruder.png)
 
