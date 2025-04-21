@@ -1199,11 +1199,12 @@ default_metadata_parser_timeout: 30
 
 #### Q: I have printer X, can I use this?
 > A: There are a few prerequisites for this:
->  * Your printer runs up to date mainline Klipper, or Kalico firmware (Creality OS and other proprietary variants not recommended)
+>  * Your printer runs up to date mainline Klipper, or Kalico firmware (Creality OS and other proprietary variants are not recommended)
 >  * You can connect an additional board (EBB42, ERCF EASY BRD, etc.) to your Klipper host (Raspberry Pi USB), or you  have a free stepper driver slot, a servo port, and a filament sensor/endstop port on your printer's mainboard
 > * You have UART control over the extruder stepper driver and to run it in spreadcycle mode
 > * You can install a toolhead filament sensor on your direct drive extruder (above the extruder and preferably integrated with an toolhead hub)
 > * Your printer prints exceptionally well with no extrusion or heat creep issues, you use well calibrated filament profiles, and you dry your filament.
+> * You have basic knowledge of custom Klipper setups and configurations
 > * A toolhead with a filament cutter (positioned under the extruder) is highly recommended
 
 <br>
