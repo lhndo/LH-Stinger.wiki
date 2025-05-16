@@ -227,7 +227,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 5. Attach the Idler Arms to the Base Lane Modules. The screws act like shafts, so make sure the arms can fall down by themselves without much pressure.  
    *Note: the outmost right Idler is not secured with a screw at this stage.*
 6. Secure the lower Front Bracket piece that sits on the stepper face to the Base Plate
-7. Attach all the Lane Modules to the Base Platetot
+7. Attach all the Lane Modules to the Base Plate
 8. Secure the Module Clamps that hold the Lanes onto the Base Plate
 9. Attach the large A Back Plate (opposite end from the gears) onto the base and secure the screws 
    - The following screw (1), along with the rest of the in-line screws acting as shafts, should not be torqued all the way. Just enough so that it allows the idler arm to fall by itself 
