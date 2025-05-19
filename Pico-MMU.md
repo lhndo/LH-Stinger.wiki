@@ -131,14 +131,19 @@ Filament: PLA, PETG, etc.
 
 ### Filament Hub and Sensor 
 
-GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH
 
-Supports:
 
-* *[Orbiter V2.0, V2.5](https://s.click.aliexpress.com/e/_oop9Ovv)* 
+* *[Orbiter V2.0, V2.5](https://s.click.aliexpress.com/e/_oop9Ovv)* - [Hub and Mount](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH) 
+
+* [CNC Sherpa Mini](https://s.click.aliexpress.com/e/_oDqJU55) - [Hub Mount For O2 Hubs](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/CNC%20Sherpa%20mini%20-%20Filament%20Hub%20Holder%20-%20%40RPi)
+
+* Printed Sherpa Mini - Hub and Hub Mount:
+  * https://www.printables.com/model/1251202-sherpa-mini-filament-hub-for-pico-mmu
+  * https://www.printables.com/model/1151620-sherpa-mini-extruder-with-pico-mmu-runout-filament
+  
 
 * [Universal Floating Hub version with ECAS connector for other printers](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH)
-  
+
 
 *Please ask in the community if there's an existing hub solution for your extruder of choice.*
 
@@ -796,7 +801,7 @@ gcode:
 ![](Images/MMU/macros.png)
 
 **Note:**
-**Remember to use the dropdown arrow on the macro buttons for parameters** :arrow_down:.
+**Remember to use the dropdown arrow on the macro buttons for parameters** :arrow_down:.  
 **Lanes are counted from 0, so in a four lane setup you will have Lane 0,1,2,3, with the first one being closest to the belt drive.**
 
 <br>
