@@ -130,7 +130,7 @@ Finally press save and restart to overtake the settings.
 
 ### Slicer
 
-In addition to the slicer settings mentioned in the [Pico MMU Guide](https://github.com/lhndo/LH-Stinger/wiki/Pico-MMU#orca-slicer), in the **Change filament G-code** section, add `SP_CHANGE T=[next_extruder]` under the **_SP_SET_PURGE PURGE=[first_flush_volume]** line.
+In addition to the slicer settings mentioned in the [Pico MMU Guide](https://github.com/lhndo/LH-Stinger/wiki/Pico-MMU#orca-slicer), in the **Change filament G-code** section, add `_SP_CHANGE T=[next_extruder]` under the **_SP_SET_PURGE PURGE=[first_flush_volume]** line.
 
 		
 ![](Images/MMU/ros_slice.png)
