@@ -753,6 +753,7 @@ variable_z_hop: 0.4
 gcode:  
   {% set sp = printer['gcode_macro _SP_VARS'] %}
   {% set hop = [printer.toolhead.axis_maximum.z, printer.gcode_move.gcode_position.z+z_hop] | min  %} 
+  {% set saved_z = 0 %} 
   {% set fil_cut_position = sp.dist_extruder_to_meltzone - sp.dist_filament_park - sp.tip_length_below_cut %}
   
   RESPOND MSG="SP: Filament Cut"
@@ -764,6 +765,7 @@ gcode:
   M83
 
   {% if "z" in printer.toolhead.homed_axes and z_hop > 0 %}
+    {% set saved_z = printer.gcode_move.gcode_position.z %}
     G0 Z{hop}    ## Z Hop
   {% endif %}
   
@@ -780,6 +782,12 @@ gcode:
   G0 E-{fil_cut_position} F{60*filament_retract_speed}      ## Retract filament close to the cutter blade
   G0 {cut_move} F{60*cut_speed}                             ## Move to cut
   G0 {clear_move} F{60*cut_speed}                           ## Move back to clear position
+
+  ## Restore Z Position
+  {% if saved_z > 0 %}         
+    G0 Z{saved_z}
+  {% endif %}
+
   M400
 
   ```
