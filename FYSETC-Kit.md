@@ -20,6 +20,29 @@
 
 <br>
 
+#  Fysetc - LH Stinger Kit -  Rev 2 
+
+*A new batch of the **Fysetc - LH Stinger KIT** was released.*  
+***You can identify the kit variant based on the Breakout board version (v1.01), or by checking if the CFRP carriage plates are already epoxied.***  
+
+**Notable Changes:**
+- The CF carriage is now pre-epoxied
+- Stepper motor shafts are now 30mm for better double shearing support
+- Printer wiring is trimmed to specified lengths
+- BOM fastener and magnet quantities have been adjusted
+- Z foam pads changed to softer variants
+- FR4 PCB Y tensioner retainer plate is now included
+- 48V PSU changed to Delta
+- Breakout board updated to V1.01 specifications
+- Most wiring issues have been resolved
+
+**Possible issues:**
+- Fan A pin polarity needs to be reversed (Fan H and P are correct)
+- Z motor cable needs to be re-terminated with JST XH
+
+
+<br>
+
 # Printed Parts
 
 Ready made Orca slicer Plates are available:
@@ -255,9 +278,29 @@ More details can be found here: https://github.com/lhndo/LH-Stinger/wiki/Tuning#
 
 <br>
 
+# Revision 2 Kit
+
+<hr>
 
 
-# BOM Changes
+## Issues (Rev 2 Kit)
+
+**Possible issues:**
+- Fan A (Aux) pin polarity needs to be reversed (Fan H and P are correct)
+- Z motor cable might need to be re-terminated with a JST XH 4P connector on one side
+
+<br>
+
+<br>
+<br>
+
+
+
+# Revision 1 Kit
+
+<hr>
+
+## BOM Changes (Rev 1 Kit)
 
 The following list keeps track of BOM changes or differences from the main project since the FYSETC V1 Kit release. These differences are being communicated back to FYSETC.  
 The Kit includes extra fasteners but you might need to supplement with a few of your own.
@@ -280,7 +323,7 @@ The Kit includes extra fasteners but you might need to supplement with a few of 
 
 <br>
 
-# Issues
+## Issues (Kit - Rev 1 Kit)
 
 :large_orange_diamond: Please go though your FYSETC KIT content and verify the state of the following reported issues:
 
