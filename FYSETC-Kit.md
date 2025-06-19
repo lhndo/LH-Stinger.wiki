@@ -1,18 +1,23 @@
 
+- [Fysetc - LH Stinger Kit -  Rev 2](#fysetc---lh-stinger-kit----rev-2)
 - [Printed Parts](#printed-parts)
 - [Configuration](#configuration)
-  - [Firmware](#firmware)
-  - [Klipper](#klipper)
+    - [Firmware](#firmware)
+    - [Klipper](#klipper)
 - [Wiring](#wiring)
 - [Kit Notes](#kit-notes)
     - [PEI Sheet](#pei-sheet)
     - [Sherpa Mini](#sherpa-mini)
-    - [E Driver Wiring](#e-driver-wiring)
+    - [E Driver Wiring - Optional](#e-driver-wiring---optional)
     - [Phaetus Dragon UHF](#phaetus-dragon-uhf)
     - [UHF Aux Fan Aero Diverter](#uhf-aux-fan-aero-diverter)
     - [ADXL](#adxl)
-- [BOM Changes](#bom-changes)
-- [Issues](#issues)
+- [Revision 2 Kit](#revision-2-kit)
+  - [Issues (Rev 2 Kit)](#issues-rev-2-kit)
+- [V1 Kit](#v1-kit)
+  - [BOM Changes (V1 Kit)](#bom-changes-v1-kit)
+  - [Issues (V1 Kit)](#issues-v1-kit)
+  - [Issue 1010:](#issue-1010)
 
 
 
@@ -22,8 +27,7 @@
 
 #  Fysetc - LH Stinger Kit -  Rev 2 
 
-*A new batch of the **Fysetc - LH Stinger KIT** was released.*  
-***You can identify the kit variant based on the Breakout board version (v1.01), or by checking if the CFRP carriage plates are already epoxied.***  
+***You can identify the Rev 2 kit variant based on the Breakout board version (v1.01), or by checking if the CFRP carriage plates are already epoxied.***  
 
 **Notable Changes:**
 - The CF carriage is now pre-epoxied
@@ -296,11 +300,11 @@ More details can be found here: https://github.com/lhndo/LH-Stinger/wiki/Tuning#
 
 
 
-# Revision 1 Kit
+# V1 Kit
 
 <hr>
 
-## BOM Changes (Rev 1 Kit)
+## BOM Changes (V1 Kit)
 
 The following list keeps track of BOM changes or differences from the main project since the FYSETC V1 Kit release. These differences are being communicated back to FYSETC.  
 The Kit includes extra fasteners but you might need to supplement with a few of your own.
@@ -323,7 +327,7 @@ The Kit includes extra fasteners but you might need to supplement with a few of 
 
 <br>
 
-## Issues (Kit - Rev 1 Kit)
+## Issues (V1 Kit)
 
 :large_orange_diamond: Please go though your FYSETC KIT content and verify the state of the following reported issues:
 
