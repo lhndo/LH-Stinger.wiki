@@ -27,7 +27,7 @@
 - [Features](#features)
   - [Guest Lane](#guest-lane)
   - [Park Purge](#park-purge)
-  - [External Purge Macros](#external-purge-macros)
+  - [Purge Macros](#purge-macros)
   - [Infinite Spool](#infinite-spool)
   - [Filament Cutter](#filament-cutter)
 - [Macros](#macros)
@@ -651,37 +651,15 @@ variable_park_purge: 1
 ```
 <br>
 
-## External Purge Macros
+## Purge Macros
 
-To use this feature with your own purge macros such as **Blobifier** do the following:
+External Purge macros or Purge Routines can implemented be by editing the user macro `[gcode_macro _SP_PURGE]` from **sp_mmu.cfg**.  
 
-1. In your slicer set: `_SP_PRINT_START LANE=[initial_tool] TEMP=[nozzle_temperature_initial_layer] NO_START_PURGE=1`
-2. In sp_mmu.cfg set `variable_park_purge` to **0** to disable the built-in purge
-3. Use the **next_purge** variable for the purge length (mm): `printer['gcode_macro _SP_VARS_RUNTIME'].next_purge`  
-   
-      Example:  `BLOBIFIER PURGE_LENGTH={printer['gcode_macro _SP_VARS_RUNTIME'].next_purge}`  
-      This will probably go in the **[gcode_macro _SP_AFTER_CHANGE]** user macro section
+`_SP_PURGE` is called whenever a purge action is performed by the hotend during the changing process.  
 
-4. If you want to use a custom purge routine for the PRINT_START filament change, then implement a condition such as in the example below.  
-   Note: The PRINT_START condition is called only if a filament change is required before the print start
+An example of such macro which uses a brush and a purge shute can be found here: 
+https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Mini%20Purge%20Shute%20-%20%40LH#gcode
 
-```
-[gcode_macro _SP_AFTER_CHANGE]
-gcode:   
-  {% if params.PRINT_START | int == 1 %}
-    RESPOND MSG="SP: Performing Print Start Purge"
-    {% if "xyz" not in printer.toolhead.homed_axes %}
-      G28
-    {% endif %}
-    G0 X10 Y10 F{60*200}
-    G0 E{printer['gcode_macro _SP_VARS_RUNTIME'].next_purge} F(60*12)
-
-  {% else %}
-    RESPOND MSG="SP: Purging"
-    G0 X10 Y10 F{60*200}
-    G0 E{printer['gcode_macro _SP_VARS_RUNTIME'].next_purge} F(60*12)
-  {% endif %}
-  ```
 
 <br>
 
