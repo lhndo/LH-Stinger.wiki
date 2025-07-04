@@ -320,7 +320,7 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
 <br>
 
-4. Command the servo to 135 degrees using the `SP_TEST_SERVO` macro  
+4. Command the servo to 135 degrees using `SP_TEST_SERVO ANGLE=135` macro  
     While holding the cam shaft in position with the last lane selected, reposition the belt and insert the servo pulley back into the shaft matching the position in the image below (1)
 
     ![](Images/MMU/belt1.png) 
@@ -806,6 +806,7 @@ gcode:
 
 `SP_TEST_SERVO`
 Allows you to manually move the angle of the cam shaft to find the point where it engages with maximum force for each lane. Keep an eye it transitions smoothly between lanes, doesn't get stuck or makes noises while trying to hold position. This might damage your servo.  
+The angle value needs to be provided: i.e: **SP_TEST_SERVO ANGLE=135**
 
 `SP_TEST_MMU`
 Tests each lane in succession by moving the filament in an out for a tiny bit. Good for testing the mechanical operation of the unit stand alone
