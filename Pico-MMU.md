@@ -248,10 +248,10 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 12. Attach the large A Front Plate and temporarily secure it with the two M3 30mm screws, and the M3 22mm screw with the PTFE bushing *(the screw on which the belt rides on is covered with a piece of PTFE tube)*
 13. Attach the herringbone gear onto the Stepper Motor shaft
 14. Position the Pico Assembly onto the Stepper Motor and secure it with the two long M3 30mm screws
-15. Align the extruder gears with the filament path and lock them in place
-16. Align the stepper herringbone gear to the upper gear
-17. Secure the Servo motor onto the Servo Slider Mount and attach it to the main assembly
-18. Attach the ECAS PTFE Collets
+15. Attach the ECAS PTFE Collets
+16. Align the extruder gears with the filament path and lock them in place
+17. Align the stepper herringbone gear to the upper gear
+18. Secure the Servo motor onto the Servo Slider Mount and attach it to the main assembly
 19. Insert the Pressure Tabs with the compression belt patch described in the section [below](#pressure-tabs). Don't tension the pressure adjustment screws at this stage
 20. Proceed with the [Belt Drive Setup](#belt-drive) and remember to attach the Upper Tie Bar after completing that step. 
 
@@ -259,7 +259,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 #### Notes:
 
-* Lube the printed herringbone gears and the tip of the cams with Super Lube, or a plastic save grease such as silicone
+* Lube the printed herringbone gears and the tip of the cams with Super Lube, or a plastic safe grease such as silicone
 * It is expected for the assembly to settle in place after some days of operation, and you should go over to check and fine tune things after that period. The rubber tabs might relax and the partial creep/position of the plastic parts might reach their final state. 
 
 <br>
@@ -314,7 +314,7 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
 <br>
 
-1. Remove the servo pulley from the shaft. Insert a filament strand in the last right lane (farthest from the gears) and rotate the cam shaft so that the last right lane is selected as in the image below.
+1. Remove the servo pulley from the shaft. Insert a filament strand in the last right lane (furthest from the gears) and rotate the cam shaft so that the last right lane is selected as in the image below.
   
    ![](Images/MMU/belt2.png)
 
