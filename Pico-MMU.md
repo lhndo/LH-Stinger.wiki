@@ -1280,7 +1280,7 @@ default_metadata_parser_timeout: 30
 > * Digital or analog doesn't matter, the wiring and control is identical
 > * Don't buy hobby electronics servos or clones. Get a reputable RC brand that has been heavily tested on RC builds. Check with your local hobby store.
 > * Alternatively look at the TradRack BOM servo recommendations which use a similar format
-> * Don't run servos with higher specs/sizes than the recommended EMAX on an EBB42. Its 5V rail is specced for 1A, while larger servos high 1.5A+ when stalled.
+> * Don't run servos with higher specs/sizes than the recommended EMAX on an EBB42. Its 5V rail is specced for 1A, while larger servos draw 1.5A+ when stalled.
 > * Once you source your servo you will have to find its min and max pulse_width values to get the full motion range. You can do so with `SET_SERVO SERVO=config_name  WIDTH=<seconds>` 
 
 <br>
