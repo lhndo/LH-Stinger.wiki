@@ -27,6 +27,7 @@
 - [Features](#features)
   - [Guest Lane](#guest-lane)
   - [Park Purge](#park-purge)
+  - [Hybrid Purge](#hybrid-purge)
   - [Purge Macros](#purge-macros)
   - [Infinite Spool](#infinite-spool)
   - [Filament Cutter](#filament-cutter)
@@ -668,6 +669,28 @@ https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Mini%20Purge%20Shu
 
 <br>
 
+
+## Hybrid Purge
+
+Hybrid Purge enables using a park purge routine and a prime tower at the same time. 
+This is similar to the Bambu change routine which use a smaller purge tower to ensure a clean nozzle close to the printed part.  
+
+1. Enable `variable_use_park` and `variable_park_purge` in sp_mmu.cfg to purge into a "bucket"
+2. Enable Prime Tower in Orca slicer
+3. Set Machine Filament Change G-Code to `_SP_SET_PURGE PURGE={first_flush_volume * 9}`
+4. Set the Flush Volume multiplier to 0.1 
+   
+ ![](Images/MMU/fvolume.png)
+
+
+ This ratio will purge 90% of the volume into the purge bucket, and 10% into the Prime Tower
+
+ <br>
+
+
+
+
+
 ## Infinite Spool
 
 The Infinite Spool feature allows for automatic loading of a new lane when a runout sensor event is triggered.
@@ -707,13 +730,18 @@ Notes:
 
 Set the following variables:
 
-* `variable_dist_filament_park` - mm - distance from the extruder gears to the cutting blade 
-* `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting blade (below dist_filament_park) - set it to 5mm if unsure 
-  * this value is automatically subtracted during the hotend loading stage
+
+> [!IMPORTANT]
+> * `variable_dist_filament_park` - mm - distance from the extruder gears to the cutting blade 
+> * `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting blade (below dist_filament_park) - set it to 5mm if unsure 
+>   * this value is automatically subtracted during the hotend loading stage
+> 
+> ![](Images/MMU/cut.png)
+
  
 <br>
 
-* Change the `_SP_TIP_FORM` macro from **sp_mmu.cfg** to the example below, and modify it for your setup if needed:
+* Replace the `_SP_TIP_FORM` macro from **sp_mmu.cfg** to the one from the example below, and modify it for your setup:
 
 <br>
 
