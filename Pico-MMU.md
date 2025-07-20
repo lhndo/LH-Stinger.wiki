@@ -662,6 +662,8 @@ An example of such macro which uses a brush and a purge shute can be found here:
 https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Mini%20Purge%20Shute%20-%20%40LH#gcode
 
 
+![](Images/MMU/shute.png)
+
 <br>
 
 * For more advanced implementations a `printer['gcode_macro _SP_VARS_RUNTIME'].print_start_change` variable is also available to query in your PRINT_START macro.
