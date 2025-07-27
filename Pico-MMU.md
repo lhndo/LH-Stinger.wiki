@@ -15,6 +15,7 @@
     - [Belt Preparation](#belt-preparation)
     - [Belt Installation](#belt-installation)
   - [Filament Sensor and Hub](#filament-sensor-and-hub)
+    - [Notes](#notes-1)
 - [Software](#software)
   - [Klipper](#klipper)
 - [Hardware](#hardware)
