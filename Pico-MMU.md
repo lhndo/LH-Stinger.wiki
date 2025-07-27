@@ -476,11 +476,11 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
 
 1. With a piece of filament loaded up to the hub, disconnect the PTFE tube
 2. Command 10mm of distance on that lane with **SP_FORCE_MOVE_LANE** (use the dropdown macro arrow) to disable the anti backlash algorithm
-3. Type **_SP_OFF** in the console to disable the motor and ush the filament back by hand to the end of the PTFE tube
+3. Type **_SP_OFF** in the console to disable the motor and push the filament back by hand to the end of the PTFE tube
 4. Use **SP_FORCE_MOVE_LANE** again on the same lane and command 100mm of filament
 5. Measure the filament distance moved from the end of the PTFE tube
 6. Calculate the new rotation distance with the following calculator: https://www.service-uplink.de/esteps_cal/calculator.php (previous default rotation distance is 18.3)
-7. Update the rotation_distance variable in [manual_stepper sp_motor] section from sp_mmu.cfg and restart klipper for the new value the take effect
+7. Update the rotation_distance variable in **[manual_stepper sp_motor]** section from **sp_mmu.cfg** and restart klipper for the new value the take effect
 8. Repeat the **SP_FORCE_MOVE_LANE** 100mm move and verify that it moves the correct distance
 
 
