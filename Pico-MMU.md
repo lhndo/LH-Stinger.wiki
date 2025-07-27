@@ -362,7 +362,7 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 6. Secure the door with a M2 8mm Button Head screw
 7. Insert a zip tie though the holes to act as a cable strain relief
   
-Notes:
+**Notes**:
 
   * Make sure the hub is printed in the recommended orientation with the layer height set at 0.12 or lower
   * The print should be flawless with the flow ratio very well calibrated (definitely not over extruded)
