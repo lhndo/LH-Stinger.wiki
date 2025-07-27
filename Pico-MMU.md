@@ -1095,7 +1095,11 @@ If using a filament cutter, than make sure * `variable_dist_filament_park` and `
 
 #### Klipper Error: "Pin PB6 used multiple times in config"
 
-* Make sure you have a only one [duplicate_pin_override] section in your config, and consolidate all the pins in that one.
+* Make sure you have a only one [duplicate_pin_override] section in your config, and consolidate all the pins in that one. 
+* For example if you printer is already a [duplicate_pin_override] section in printer.cfg, move the filament sensor pin into that one, and delete the duplicate section form sp_mmu.cfg.
+  * There might be other issues with this due to the fact that the duplicate pin section usually sits below the MCU definition, so you might have to move that as well into printer.cfg, above the duplicate pin section, and then have the [include pico_mmu.cfg] underneath it. 
+  The normal configuration hierarchy is [mcu] > [duplicate_pin_override] > Other section using the pins.   
+
 
 
 #### Klipper Error: "Section 'servo sp_servo' is not a valid config section"
