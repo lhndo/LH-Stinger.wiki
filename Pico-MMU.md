@@ -368,7 +368,7 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 
 
 
-**Notes**:
+### Notes
 
   * Make sure the hub is printed in the recommended orientation with the layer height set at 0.12 or lower
   * The print should be flawless with the flow ratio very well calibrated (definitely not over extruded)
