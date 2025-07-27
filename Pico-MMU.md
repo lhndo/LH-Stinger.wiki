@@ -14,7 +14,7 @@
   - [Belt Drive](#belt-drive)
     - [Belt Preparation](#belt-preparation)
     - [Belt Installation](#belt-installation)
-  - [Filament Sensor](#filament-sensor)
+  - [Filament Sensor and Hub](#filament-sensor-and-hub)
 - [Software](#software)
   - [Klipper](#klipper)
 - [Hardware](#hardware)
@@ -349,7 +349,7 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 <br>
 
 
-## Filament Sensor
+## Filament Sensor and Hub
 
 1. Solder the wires to the outer microswitch pins (polarity does not matter)
    - It is recommended to have the top wire (further from the microswitch button) shorter
@@ -362,12 +362,21 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 6. Secure the door with a M2 8mm Button Head screw
 7. Insert a zip tie though the holes to act as a cable strain relief
   
+Notes:
 
+  * Make sure the hub is printed in the recommended orientation with the layer height set at 0.12 or lower
+  * The print should be flawless with the flow ratio very well calibrated (definitely not over extruded)
+  * Insert some dummy PTFE segments for testing and insert a filament strand into each lane and test for smoothness
+  * If there are any snagging points, try clearing them by inserting a ~2mm rounded allen key, or any other metal object to scrape the walls inside the hub
+  * Make sure the switch operates smoothly and you can hear the click.
+    * If too much force is present, you can try adding a piece of tape on the front face of the microswitch to distance it a bit from the ball
+    * If too little force is present and it fails to click in certain positions, then try cleaning the hub surface that meets the microswitch face
+  
 
 ![](Images/MMU/hub_sensor.png)
 
-8. Use a multimeter and a strand of filament to test the triggering function 
-9. Crimp the wires, attach a JST connector and plug it into an endstop port which has a hardware pull-up
+1. Use a multimeter and a strand of filament to test the triggering function 
+2. Crimp the wires, attach a JST connector and plug it into an endstop port which has a hardware pull-up
 
 <br>
 
