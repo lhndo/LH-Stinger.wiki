@@ -361,7 +361,13 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 5. With the microswitch sitting flush on the opposite side, slide the door between the microswitch and the hub body compressing everything inside
 6. Secure the door with a M2 8mm Button Head screw
 7. Insert a zip tie though the holes to act as a cable strain relief
-  
+8. Use a multimeter and a strand of filament to test the triggering function 
+9. Crimp the wires, attach a JST connector and plug it into an endstop port which has a hardware pull-up
+
+![](Images/MMU/hub_sensor.png)
+
+
+
 **Notes**:
 
   * Make sure the hub is printed in the recommended orientation with the layer height set at 0.12 or lower
@@ -373,10 +379,7 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
     * If too little force is present and it fails to click in certain positions, then try cleaning the hub surface that meets the microswitch face
   
 
-![](Images/MMU/hub_sensor.png)
 
-1. Use a multimeter and a strand of filament to test the triggering function 
-2. Crimp the wires, attach a JST connector and plug it into an endstop port which has a hardware pull-up
 
 <br>
 
