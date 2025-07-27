@@ -450,7 +450,7 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
    - Usually the ideal angle for each lane ends up in the position illustrated below, with a bit of gap showing between the cam tip and the idler arm cutout
    - :exclamation: If the servo motor buzzes and struggles to reach the angle due to high pressure, please check the Troubleshooting section. Overdriving the servo motor will kill it!
 4. Double check if the belt tension is still slightly firm at 0 angle. Usually during the initial setups this can loosen up up a bit due to slack and forces at play
-5. Set the found angle values in **sp_mmu.cfg** and restart Klipper
+5. Set the found angle values in **sp_mmu.cfg** under **variable_angles** and restart Klipper
 
 ![](Images/MMU/pressure.png)
 
