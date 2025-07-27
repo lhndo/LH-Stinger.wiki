@@ -22,13 +22,16 @@
   - [BTT EBB 42](#btt-ebb-42)
 - [Calibration](#calibration)
   - [MMU Calibration](#mmu-calibration)
-  - [Distance Calibration](#distance-calibration)
+    - [Angle Calibration](#angle-calibration)
+    - [Pressure Adjustment](#pressure-adjustment)
+    - [Rotation Distance Calibration](#rotation-distance-calibration)
+  - [Toolhead Distance Calibration](#toolhead-distance-calibration)
   - [Tip Forming Calibration](#tip-forming-calibration)
 - [Features](#features)
   - [Guest Lane](#guest-lane)
   - [Park Purge](#park-purge)
-  - [Hybrid Purge](#hybrid-purge)
   - [Purge Macros](#purge-macros)
+  - [Hybrid Purge](#hybrid-purge)
   - [Infinite Spool](#infinite-spool)
   - [Filament Cutter](#filament-cutter)
 - [Macros](#macros)
@@ -260,7 +263,7 @@ GitHub: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Accessories%
 
 #### Notes:
 
-* Lube the printed herringbone gears and the tip of the cams with Super Lube, or a plastic safe grease such as silicone
+* :exclamation: Lube the printed herringbone gears, the tip of the cams and the top of the idler arms with Super Lube, or a plastic safe silicone grease.
 * It is expected for the assembly to settle in place after some days of operation, and you should go over to check and fine tune things after that period. The rubber tabs might relax and the partial creep/position of the plastic parts might reach their final state. 
 
 <br>
@@ -439,32 +442,52 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
 
 <br>
 
-1. Use **SP_TEST_SERVO** and **SP_TEST_MMU** macros to verify that the motors are functional
-2. Load a strand of filament inside each lane. You will need to be able to move these by hand later on so make them approx. 20cm long
-3. Loosen up Pressure Adjustment screws and find your ideal servo engagement angles by using the **SP_TEST_SERVO** macro
+### Angle Calibration
+
+1. Load a strand of filament inside each lane (approx. 20cm long). You will need to be able to move these by hand later on.
+2. Use **SP_TEST_SERVO** and **SP_TEST_MMU** macros to verify that the motors are functional
+3. Loosen up Pressure Adjustment screws and find your ideal servo engagement angles by using the **SP_TEST_SERVO** macro and write them down  
    - Usually the ideal angle for each lane ends up in the position illustrated below, with a bit of gap showing between the cam tip and the idler arm cutout
    - :exclamation: If the servo motor buzzes and struggles to reach the angle due to high pressure, please check the Troubleshooting section. Overdriving the servo motor will kill it!
+4. Double check if the belt tension is still slightly firm at 0 angle. Usually during the initial setups this can loosen up up a bit due to slack and forces at play
+5. Set the found angle values in **sp_mmu.cfg** and restart Klipper
 
 ![](Images/MMU/pressure.png)
 
-2. Double check if the string tension is still tight at 0 angle. Usually during the initial setups these will loosen up up due to slack and forces at play.
-3. Set the found angle values in **sp_mmu.cfg** and restart Klipper
-4. Use the **SP_TEST_SERVO** macro to manually select a lane, and then move the filament strand by hand. 
+
+### Pressure Adjustment
+
+
+1. Use the **SP_TEST_SERVO** macro to manually select the first lane (closest to the belt) by typing its angle *(use the dropdown arrow next to the macro button to type the angle)*
+2. Move the filament strand by hand back and forth. 
      - If you can backdrive  the stepper motor without the filament skipping then your pressure is very good.
      - If needed, adjust the Pressure Adjustment screws, but be careful not to overdrive the servo. Switch the servo angle back and forth and listen to the motor. Back off the pressure if it struggles and you can hear it buzz.
-     - Proceed with the next lane
      - Don't overdo it. Too much pressure and extrusion force can wear out the unit, move the issues elsewhere, or hide certain symptoms, such as obstructions inside the toolhead's filament path. It is better to be a touch on the looser side
-     - Verify lanes once more at the end, then press SP HOME to home the unit and turn the servo off when done
+3. Move to the last lane and do the same adjustment as before. 
+4. Go back to first lane and check it still operates correctly in terms of pressure force
+5. Test the middle lanes
+   - If you have issue with these, then check the last point in the [troubleshooting section](#cam-not-applying-enough-pressure-on-the-lane-selectors)
+   - Fine tuning the angle by a few degrees while checking for filament grip can also help finding more grip 
 
-5. Calibrate the extruder rotation distance by using **SP_FORCE_MOVE_LANE** and measuring if the filament movement matches the commanded distance
-   - **Rotation Distance = (set_distance - distance_left)/set_distance * previous_rotation_distance**
-6. Align a few pieces of filament and use **SP_TEST_MMU**. Verify that the test finishes with the filaments in the same place between the lanes
+
+
+
+### Rotation Distance Calibration
+
+1. With a piece of filament loaded up to the hub, disconnect the PTFE tube
+2. Command 10mm of distance on that lane with **SP_FORCE_MOVE_LANE** (use the dropdown macro arrow) to disable the anti backlash algorithm
+3. Type **_SP_OFF** in the console to disable the motor and ush the filament back by hand to the end of the PTFE tube
+4. Use **SP_FORCE_MOVE_LANE** again on the same lane and command 100mm of filament
+5. Measure the filament distance moved from the end of the PTFE tube
+6. Calculate the new rotation distance with the following calculator: https://www.service-uplink.de/esteps_cal/calculator.php (previous default rotation distance is 18.3)
+7. Update the rotation_distance variable in [manual_stepper sp_motor] section from sp_mmu.cfg and restart klipper for the new value the take effect
+8. Repeat the **SP_FORCE_MOVE_LANE** 100mm move and verify that it moves the correct distance
 
 
 <br>
 
 
-## Distance Calibration
+## Toolhead Distance Calibration
 
 
 1. Cut a piece of filament long enough to cover the distance to the nozzle and remove the PTFE tubes
@@ -474,18 +497,18 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
    2. **Distance to the extruder gears**
 4. Heat up to hotend and manually insert the piece of filament down to the nozzle until filament comes out of the nozzle (hold the extruder lever open)
    1. Quickly pull the filament strand out and measure the **distance from the melted tip to your reference point**
-5. Use the previously measured distances to determine the distance variables set in **sp_mmu.cfg**   
+5. Using the previous three measured distances you can subtract and determine the distance variables required for the  **#Distances** section in **sp_mmu.cfg**   
 
 <br>
 
 *Note: The filament tips usually breaks off at the transition point between the coldzone and the hotzone*
 
-Tip Forming Example: 
+Tip Forming Distances Example: 
 
 ![](Images/MMU/toolhead0.png)
 
 
-Filament Cutter Example: 
+Filament Cutter Distances Example: 
 
 ![](Images/MMU/toolhead.png)
 
