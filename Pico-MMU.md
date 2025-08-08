@@ -526,7 +526,7 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
 ![](Images/MMU/toolhead0.png)
 
 
-**Filament Cutter Distances Setup Example:** 
+**Filament Cutter Distances Setup Example:**  
 *Sherpa Mini with Dragon UHF*
 
 ![](Images/MMU/toolhead.png)
