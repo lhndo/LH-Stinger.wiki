@@ -530,7 +530,7 @@ Screw Socket Head | M3 14mm | 1
 
 **Z Tensioner Assembly Video:**
 
-*Note: mounts have been updated to use built-in spacers and don't require shims anymore.*
+*Note: mounts have been updated to use built-in spacers and don't require shims around the idler anymore.*
 
 https://github.com/lhndo/LH-Stinger/assets/42773937/5f1b5af7-190c-4315-98bf-b5c965cf17c0
 
@@ -580,7 +580,7 @@ Screw Socket Head | M3 45mm | 1
 
 #### Y Motor Mount Assembly Video
 
-*Note: mounts have been updated to use built-in spacers and don't require shims anymore.*
+*Note: mounts have been updated to use built-in spacers and don't require shims around the idler anymore.*
 
 https://github.com/lhndo/LH-Stinger/assets/42773937/de9015c6-8e80-4405-b488-a564659e9774
 
@@ -1224,7 +1224,7 @@ The following steps will ensure that the probe dock is properly set to work with
 1. Install the probe dock **97mm** from the Z pillar (1)
 2. Move the bed fully towards the back of the printer
 3. Move the toolhead over the probe location, and lower the X gantry until the point where it touches the Z endswitch (3)
-   - For UHF hotends the adjustable Z endstop needs to be lifted to the high position.
+   - **For (Dragon) UHF hotends the adjustable Z endstop needs to be lifted to the high position**.
    - When triggering the endstop, the hotend nozzle has to be below the bed surface otherwise the Z endswitch will be triggered during printing
 4. Adjust the dock height (2) so that the probe magnets engage with the Toolhead dock (4)
 
