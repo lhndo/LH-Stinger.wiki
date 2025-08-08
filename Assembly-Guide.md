@@ -1224,7 +1224,7 @@ The following steps will ensure that the probe dock is properly set to work with
 1. Install the probe dock **97mm** from the Z pillar (1)
 2. Move the bed fully towards the back of the printer
 3. Move the toolhead over the probe location, and lower the X gantry until the point where it touches the Z endswitch (3)
-   - **For (Dragon) UHF hotends the adjustable Z endstop needs to be lifted to the high position**.
+   - :exclamation: **For (Dragon) UHF hotends the adjustable Z endstop needs to be lifted to the high position**.
    - When triggering the endstop, the hotend nozzle has to be below the bed surface otherwise the Z endswitch will be triggered during printing
 4. Adjust the dock height (2) so that the probe magnets engage with the Toolhead dock (4)
 
@@ -1244,6 +1244,7 @@ The following steps will ensure that the probe dock is properly set to work with
 The addition of the breakout box changed things a bit.  
 
 * The printed Cable Clips with the built in T-Nuts are set in place by inserting then into the extrusion channel and then twisting them into the final position  
+* :exclamation: **Do not route the Y motor cable though the bottom middle channel of the Y extrusion which is also used for the belt routing!**
 
 <br>
 
