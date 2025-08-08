@@ -1244,11 +1244,13 @@ The following steps will ensure that the probe dock is properly set to work with
 The addition of the breakout box changed things a bit.  
 
 * The printed Cable Clips with the built in T-Nuts are set in place by inserting then into the extrusion channel and then twisting them into the final position  
-* :exclamation: **Do not route the Y motor cable though the bottom middle channel of the Y extrusion which is also used for the belt routing!**
 
 <br>
 
 ![](Images/Guide/p1.JPEG)
+
+* :exclamation: **Do not route the Y motor cable though the bottom middle channel of the Y extrusion which is also used for the belt routing!**
+
 ![](Images/Guide/p2.JPEG)
 ![](Images/Guide/p3.JPEG)
 ![](Images/Guide/p4.JPEG)
