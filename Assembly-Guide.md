@@ -1249,8 +1249,9 @@ The addition of the breakout box changed things a bit.
 
 ![](Images/Guide/p1.JPEG)
 
-* :exclamation: **Do not route the Y motor cable though the bottom middle channel of the Y extrusion which is also used for the belt routing!**
+<br>
 
+* :exclamation: **Do not route the Y motor cable though the bottom middle channel of the Y extrusion which is also used for the belt routing!**
 ![](Images/Guide/p2.JPEG)
 ![](Images/Guide/p3.JPEG)
 ![](Images/Guide/p4.JPEG)
