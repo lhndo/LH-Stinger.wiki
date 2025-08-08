@@ -520,13 +520,13 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
 
 *Note: The filament tips usually breaks off at the transition point between the coldzone and the hotzone*
 
-Tip Forming Distances Example:
+**Tip Forming Distance Setup Example:**  
 *Orbiter 2 with Dragon HF + MZE extender*
 
 ![](Images/MMU/toolhead0.png)
 
 
-Filament Cutter Distances Example: 
+**Filament Cutter Distances Setup Example:** 
 *Sherpa Mini with Dragon UHF*
 
 ![](Images/MMU/toolhead.png)
