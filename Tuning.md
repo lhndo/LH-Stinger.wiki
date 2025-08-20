@@ -43,6 +43,23 @@
 
 <br>
 
+### Probe Troubleshooting
+
+**The probe logic operates in the following mode:**
+
+1. Toolhead Dock empty, continuity broken, pin pulled up, Probe **Triggered**
+2. Probe attached, continuity established, pin pulled down, Probe **Open**
+3. Probe clicked, connection broken, pin pulled up, Probe **Triggered**
+
+**Dock test:**
+
+1. Short the magnets with something conductive like a hex key
+2. Check endstops in mainsail and see if they report **Open**
+3. Use `FORCE UP` macro to move the gantry up if needed then try homing/probing(`PROBE SAMPLES=1`)  
+    **Make sure to remove the hex key quickly or EMERGENCY STOP before the toolhead reaches the bed!** 
+
+<br>
+
 ## Stepper Motors
 
 To verify that the motors move in the correct direction perform the following checks:
