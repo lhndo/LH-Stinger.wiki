@@ -49,11 +49,11 @@
 
 1. Toolhead Dock empty, continuity broken, pin pulled up, Probe **Triggered**
 2. Probe attached, continuity established, pin pulled down, Probe **Open**
-3. Probe clicked, connection broken, pin pulled up, Probe **Triggered**
+3. Probe clicked, continuity broken, pin pulled up, Probe **Triggered**
 
 **Dock test:**
 
-1. Short the magnets with something conductive like a hex key
+1. Short the toohead dock magnets with something conductive like a hex key
 2. Check endstops in mainsail and see if they report **Open**
 3. Use `FORCE UP` macro to move the gantry up if needed then try homing or probing(`PROBE SAMPLES=1`)  
     **Make sure to remove the hex key quickly or EMERGENCY STOP before the toolhead reaches the bed!** 
