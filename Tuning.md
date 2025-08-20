@@ -55,7 +55,7 @@
 
 1. Short the magnets with something conductive like a hex key
 2. Check endstops in mainsail and see if they report **Open**
-3. Use `FORCE UP` macro to move the gantry up if needed then try homing/probing(`PROBE SAMPLES=1`)  
+3. Use `FORCE UP` macro to move the gantry up if needed then try homing or probing(`PROBE SAMPLES=1`)  
     **Make sure to remove the hex key quickly or EMERGENCY STOP before the toolhead reaches the bed!** 
 
 <br>
@@ -78,6 +78,7 @@ To verify that the motors move in the correct direction perform the following ch
 `M84`  
 `FORCE_MOVE STEPPER=stepper_y DISTANCE=5 VELOCITY=10`  
   
+*Bed moves towards the front of the printer*  
 `M84`  
 `FORCE_MOVE STEPPER=stepper_y1 DISTANCE=5 VELOCITY=10`  
 
