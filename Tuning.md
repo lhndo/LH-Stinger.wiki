@@ -218,6 +218,8 @@ Bed:
 
 ## MPC
 
+*For Kalico firmware only*
+
 * Uncomment the **[include mpc_calibrate.cfg]** line in **printer.cfg** during the calibration process and turn it back off at the end
 * MPC doesn't require the calibration to be done at printing temperatures, and the values below have proved to perform well
   * The 90C bed temperature is at the lower end of what MPC can use for calibration
