@@ -1271,10 +1271,13 @@ default_metadata_parser_timeout: 30
 <br>
 
 #### Q: I have printer X, can I use this?
-> A: There are a few prerequisites for this:
+> A: The main challenges on newer commercial printers are usually:
+> - Installing a filament cutter (finding a toolhead that integrates one)
+> - Setting up the software with proprietary/locked klipper versions
+>
+> A: There general prerequisites for this using the Pico MMU are:
 >  * Your printer runs up to date mainline Klipper, or Kalico firmware (Creality OS and other proprietary variants are not recommended)
 >  * You can connect an additional board (EBB42, ERCF EASY BRD, etc.) to your Klipper host (Raspberry Pi USB), or you  have a free stepper driver slot, a servo port, and a filament sensor/endstop port on your printer's mainboard
-> * You have UART control over the extruder stepper driver and you run it in spreadcycle mode
 > * You can install a toolhead filament sensor on your direct drive extruder (above the extruder and preferably integrated with an toolhead hub)
 > * Your printer prints exceptionally well with no extrusion or heat creep issues, you use well calibrated filament profiles, and you dry your filament.
 > * You have basic knowledge of custom Klipper setups and configurations
