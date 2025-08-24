@@ -397,12 +397,32 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 **[Download the Configuration Files](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Klipper)**
  
 
-1. Place the files above in your config directory and add `[include sp_mmu.cfg]` to your **printer.cfg** :exclamation: `below` any other macro includes  
+1. Place the files above in your config directory and add `[include sp_mmu.cfg]` to your **printer.cfg** :exclamation: `below` :exclamation: any other macro includes  
 (This replaces the base RESUME macro)
 
 2. Adjust the following parameters in your **printer.cfg** to allow for fast retractions during the tip forming procedure
 
+<br>
+
+>[!WARNING]
+> **Note:** The latest Klipper release refactored **Manual Stepper** and other related modules which introduced new bugs, breaking the expected operation.
+> Please revert to a known working Klipper version using the commands below: 
+> I will post future updates once this issue is resolved and you can monitor the issue [here](https://github.com/lhndo/LH-Stinger/issues/39).
+
+<br>
+
+```
+cd ~/klipper
+sudo systemctl stop klipper
+git reset --hard 17ce45d2
+sudo systemctl start klipper
+```
+
+<br>
+<br>
+
 >[!CAUTION]
+> It is recommend to set your extruder to the following parameters in **printer.cfg**
 > If your extruder is not capable of these speeds, then set them to the maximum it can reach.  
 > For a standalone/non UART extruder driver running in Stealthchop mode (i.e. Creality printers), **max_extrude_only_velocity** would be around 40 to 45 mm/s 
 
