@@ -419,9 +419,6 @@ max_extrude_cross_section: 5
 > For a standalone/non UART extruder driver running in Stealthchop mode (i.e. Creality printers), **max_extrude_only_velocity** would be around 40 to 45 mm/s  
 
 <br>
-
-*  For Rat Rig printers running **RatOS** please consult this guide: [**Pico-MMU-RatOS**](Pico-MMU-RatOS)
-
 <br>
 
 
@@ -448,6 +445,14 @@ sudo systemctl start klipper
 ```
 
 <br>
+<br>
+
+
+*  For Rat Rig printers running **RatOS** please consult this guide: [**Pico-MMU-RatOS**](Pico-MMU-RatOS)
+  
+
+<br>
+
 
 
 # Hardware
