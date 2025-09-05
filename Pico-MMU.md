@@ -801,6 +801,7 @@ Notes:
 
 * Make sure your park positions are defined since parking is enforced during this procedure
 * For testing the feature during idle, enable the runout sensor from the dashboard, have a short piece of filament loaded and extrude extrude it until the end passes the sensor.
+* Prepare your filament spools so that they can freely release the end of the filament.
 
 <br>
 
