@@ -491,7 +491,7 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
    - Usually the ideal angle for each lane ends up in the position illustrated below, with a bit of gap showing between the cam tip and the idler arm cutout
    - :exclamation: If the servo motor buzzes and struggles to reach the angle due to high pressure, please check the Troubleshooting section. Overdriving the servo motor will kill it!
 4. Double check if the belt tension is still slightly firm at 0 angle. Usually during the initial setups this can loosen up up a bit due to slack and forces at play
-5. Set the found angle values in **sp_mmu.cfg** under **variable_angles** and restart Klipper
+5. Set the found angle values in **sp_mmu.cfg** under **variable_angles** and **restart Klipper**!
 
 ![](Images/MMU/pressure.png)
 
@@ -500,7 +500,7 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
 
 
 1. Use the **SP_TEST_SERVO** macro to manually select the **first lane** (lane 0 closest to the belt) by typing its angle *(use the dropdown arrow next to the macro button to type the angle)*
-2. Move the filament strand by hand back and forth. 
+2. Move a piece of filament by hand back and forth though the selected lane. 
      - If you can backdrive  the stepper motor without the filament skipping then your pressure is very good.
      - If needed, adjust the Pressure Adjustment screws, but be careful not to overdrive the servo. Switch the servo angle back and forth and listen to the motor. Back off the pressure if it struggles and you can hear it buzz.
      - Don't overdo it. Too much pressure and extrusion force can wear out the unit, move the issues elsewhere, or hide certain symptoms, such as obstructions inside the toolhead's filament path. It is better to be a touch on the looser side
@@ -509,6 +509,9 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
 5. Test the middle lanes
    - If you have issue with these, then check the last point in the [troubleshooting section](#cam-not-applying-enough-pressure-on-the-lane-selectors)
    - Fine tuning the angle by a few degrees while checking for filament grip can also help finding more grip 
+
+* Note: The procedure above requires that the angles calibration is done right.  
+      Feel free to go back and finding a better cam angle position for any lane that causes issues.  
 
 
 
@@ -1113,6 +1116,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 
 #### Cam not applying enough pressure on the lane selectors
 *  Adjust the pressure screws
+*  Make sure the servo angle set for that lane is at the optimum point, applying most pressure possible 
 *  Print a thicker pressure tab (the one under the adjustment screws)
 *  Insert a TPU tab that has a higher hardness
 *  Add a layer or two of tape (kapton) on the top smooth surface of the arm
