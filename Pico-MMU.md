@@ -510,8 +510,9 @@ The goals for the  MMU calibration process are the following:
      - If needed, adjust the Pressure Adjustment screws, but be careful not to overdrive the servo. Switch the servo angle back and forth and listen to the motor. Back off the pressure if it struggles and you can hear it buzz.
      - Don't overdo it. Too much pressure and extrusion force can wear out the unit, move the issues elsewhere, or hide certain symptoms, such as obstructions inside the toolhead's filament path. It is better to be a touch on the looser side
 3. Move to the **last lane** (lane 3) and do the same adjustment as before. 
-4. Go back to first lane and check it still operates correctly in terms of pressure force
-5. Test the middle lanes
+4. Go back to the **first lane** and check it still operates correctly in terms of pressure force
+5. A few rounds of back and forth might be required to ensure that equal pressure is applied between the first and last lanes.
+6. Test the middle lanes
    - If you have issue with these, then check the last point in the [troubleshooting section](#cam-not-applying-enough-pressure-on-the-lane-selectors)
    - Fine tuning the angle by a few degrees while checking for filament grip can also help finding more grip 
 
