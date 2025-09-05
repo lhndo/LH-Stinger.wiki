@@ -481,6 +481,11 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
 
 ## MMU Calibration
 
+The goals for the  MMU calibration process are the following:
+1. Find the cam shaft angles that provide most pressure for each lane.
+2. Ensure that the applied force is equal and sufficient on both sides of the unit (first and last lane)
+3. Troubleshoot the issues with the inner lanes if the pressure is not equal
+
 <br>
 
 ### Angle Calibration
