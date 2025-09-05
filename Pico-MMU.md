@@ -404,13 +404,39 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 
 <br>
 
+
+
+```
+[extruder] 
+max_extrude_only_velocity: 130
+max_extrude_only_accel: 3000
+max_extrude_only_distance: 1000.0
+max_extrude_cross_section: 5
+```
+
+>[!CAUTION]
+> If your extruder is not capable of these speeds, then set them to the maximum it can reach.  
+> For a standalone/non UART extruder driver running in Stealthchop mode (i.e. Creality printers), **max_extrude_only_velocity** would be around 40 to 45 mm/s  
+
+<br>
+
+*  For Rat Rig printers running **RatOS** please consult this guide: [**Pico-MMU-RatOS**](Pico-MMU-RatOS)
+
+<br>
+
+
 >[!WARNING]
-> **Note:** The latest Klipper release refactored **Manual Stepper** and other related modules which introduced new bugs, breaking the expected operation.
-> Please revert to a known working Klipper version using the commands below: 
-> I will post future updates once this issue is resolved and you can monitor the issue [here](https://github.com/lhndo/LH-Stinger/issues/39).
+> The latest Klipper release refactored **Manual Stepper** and other related modules which introduced new bugs, breaking the expected operation.  
+> To test if you are affected by this issue, please run: `SP_TEST_SYNC` and follow the instructions printed in the console.  
+>  
+>  
+> If you are impacted by this, then you have two options:
 > 
-> As a workaround you can try setting **variable_legacy_klipper: 1** in **sp_mmu.cfg**.    
-> Then in **printer.cfg** under the **[extruder]** section set min_temp and min_extruder_temp to 0 
+> **A:** Try setting **variable_legacy_klipper: 1** in **sp_mmu.cfg**.    
+> Then in **printer.cfg** under the **[extruder]** section set min_temp and min_extruder_temp to 0  
+> More information can be found [here](#extruder-not-moving-in-sync-with-the-pico-mmu-move-happens-after-the-pico-is-done-jamming-the-filament-into-the-extruder-gears)  
+>  
+> **B:** Revert to a known working Klipper version using the commands below:  
 
 <br>
 
@@ -422,27 +448,7 @@ sudo systemctl start klipper
 ```
 
 <br>
-<br>
 
->[!CAUTION]
-> It is recommend to set your extruder to the following parameters in **printer.cfg**
-> If your extruder is not capable of these speeds, then set them to the maximum it can reach.  
-> For a standalone/non UART extruder driver running in Stealthchop mode (i.e. Creality printers), **max_extrude_only_velocity** would be around 40 to 45 mm/s 
-
-```
-[extruder] 
-max_extrude_only_velocity: 130
-max_extrude_only_accel: 3000
-max_extrude_only_distance: 1000.0
-max_extrude_cross_section: 5
-```
-
-
-<br>
-
-*  For Rat Rig printers running **RatOS** please consult this guide: [**Pico-MMU-RatOS**](Pico-MMU-RatOS)
-
-<br>
 
 # Hardware
 
@@ -920,12 +926,18 @@ The angle value needs to be provided: i.e: **SP_TEST_SERVO ANGLE=135**
 `SP_TEST_MMU`
 Tests each lane in succession by moving the filament in an out for a tiny bit. Good for testing the mechanical operation of the unit stand alone
 
+`SP_TEST_SYNC`
+Tests if the extruder can move in sync with the Pico MMU stepper motor.  
+Please follow the printed instructions in the console.  
+
 `SP_TEST_LOAD_UNLOAD_EXTRUDER`
 Tests both operations in sequence between the HUB and the extruder
 
 `SP_TEST_MANUAL_TIP_FORMING`
 Helper macro for testing or calibrating the TIP FORMING variables (test later in the process)   
-Please see the [Tip Forming Calibration](https://github.com/lhndo/LH-Stinger/wiki/Pico-MMU#tip-forming-calibration) section above
+Please see the [Tip Forming Calibration](https://github.com/lhndo/LH-Stinger/wiki/Pico-MMU#tip-forming-calibration) section above  
+
+
 
 
 
@@ -1233,10 +1245,13 @@ Failed to flash
 
 #### Extruder not moving in sync with the Pico MMU. Move happens after the Pico is done jamming the filament into the extruder gears
 
-This issues have been reported on printers running a older versions of Klipper (below **v0.12.00**).  
-The best way to solve this issue is to update Klipper.  
+This issues have been reported on printers running certain Klipper version (below **v0.12.00**, or very recent **v0.13.xx**).  
 
-If you can't update klipper, then you can try running Pico in Legacy Klipper mode by setting **variable_legacy_klipper** to 1:  
+To test for this problem you can run: `SP_TEST_SYNC` in the console and follow the instructions printed in the console.  
+
+<br>
+
+To solve this, you can try an alternate sync move method by setting **variable_legacy_klipper** to 1:  
 
 ![](Images/MMU/leg1.png)
 
