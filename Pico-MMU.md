@@ -499,12 +499,12 @@ The [**provided configuration**](https://github.com/lhndo/LH-Stinger/tree/main/U
 ### Pressure Adjustment
 
 
-1. Use the **SP_TEST_SERVO** macro to manually select the first lane (closest to the belt) by typing its angle *(use the dropdown arrow next to the macro button to type the angle)*
+1. Use the **SP_TEST_SERVO** macro to manually select the **first lane** (lane 0 closest to the belt) by typing its angle *(use the dropdown arrow next to the macro button to type the angle)*
 2. Move the filament strand by hand back and forth. 
      - If you can backdrive  the stepper motor without the filament skipping then your pressure is very good.
      - If needed, adjust the Pressure Adjustment screws, but be careful not to overdrive the servo. Switch the servo angle back and forth and listen to the motor. Back off the pressure if it struggles and you can hear it buzz.
      - Don't overdo it. Too much pressure and extrusion force can wear out the unit, move the issues elsewhere, or hide certain symptoms, such as obstructions inside the toolhead's filament path. It is better to be a touch on the looser side
-3. Move to the last lane and do the same adjustment as before. 
+3. Move to the **last lane** (lane 3) and do the same adjustment as before. 
 4. Go back to first lane and check it still operates correctly in terms of pressure force
 5. Test the middle lanes
    - If you have issue with these, then check the last point in the [troubleshooting section](#cam-not-applying-enough-pressure-on-the-lane-selectors)
@@ -998,7 +998,7 @@ Initializes the MMU, clears the variables, homes and turns off the unit
 
 <br>
 <br>
-
+f
 # Slicer Setup
 
 <br>
@@ -1120,6 +1120,7 @@ Adjust your **Multimaterial** settings in the Process / Print Profile tab
 #### Cam applying too much pressure / Servo motor buzzing when trying to reach position 
 
 * :exclamation: Never operate with the servo motor buzzing trying to reach its target angle. It will kill it!
+*  Lube the camshaft tips and the top of the idler arms with silicone (or plastic friendly) grease
 *  Adjust the pressure screws
 *  If that's not enough, print thinner pressure tabs (the ones that go over the Belt/TPU tab) 
 *  In the slicer, move the arms -0.2mm on Z under the bed surface and reprint them. This will space them farther away from the cams
