@@ -409,7 +409,7 @@ For support please join the [LH Stinger Discord](https://discord.gg/EzssCfnEDS)
 > Please revert to a known working Klipper version using the commands below: 
 > I will post future updates once this issue is resolved and you can monitor the issue [here](https://github.com/lhndo/LH-Stinger/issues/39).
 > 
-> As a workaround you can try setting **variable_legacy_klipper: 1** in **sp_mmu.cfg**
+> As a workaround you can try setting **variable_legacy_klipper: 1** in **sp_mmu.cfg**.    
 > Then in **printer.cfg** under the **[extruder]** section set min_temp and min_extruder_temp to 0 
 
 <br>
