@@ -291,6 +291,17 @@ Note: You can also replace the tabs with two 5x10x2mm rubber or TPU pieces cut f
 
 <br>
 
+#### Video
+
+**mace-man** has done an excellent assembly overview video which you can view here:
+*you can turn on Japanese > English Subtitles*  
+https://www.youtube.com/watch?v=IR1lWgtxqaw
+
+[![](Images/MMU/mace-man.jpg)](https://www.youtube.com/watch?v=IR1lWgtxqaw)
+
+<br>
+
+
 ## Belt Drive
 
 ### Belt Preparation
