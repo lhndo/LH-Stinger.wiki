@@ -423,14 +423,14 @@ max_extrude_cross_section: 5
 
 
 >[!WARNING]
-> The latest **Klipper** releases ((post **Aug 1, 2025**)) refactored **Manual Stepper** and other related modules which introduced new bugs, breaking the expected operation.  
+> The latest **Klipper** releases (post **Aug 1, 2025**) refactored **Manual Stepper** and other related modules which introduced new bugs, breaking the expected operation.  
 > To test if you are affected by this issue, please run: `SP_TEST_SYNC` and follow the instructions printed in the console.  
 >  
 >  
 > If you are impacted by this, then you have two options:
 > 
 > **A:** Try setting **variable_legacy_klipper: 1** in **sp_mmu.cfg**.    
-> Then in **printer.cfg** under the **[extruder]** section set min_temp and min_extruder_temp to 0  
+> Then in **printer.cfg** under the **[extruder]** section set **min_temp** and **min_extruder_temp** to **0**  
 > More information can be found [here](#extruder-not-moving-in-sync-with-the-pico-mmu-move-happens-after-the-pico-is-done-jamming-the-filament-into-the-extruder-gears)  
 >  
 > **B:** Revert to a known working Klipper version using the commands below:  
