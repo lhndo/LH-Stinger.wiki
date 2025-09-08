@@ -928,6 +928,9 @@ gcode:
 > - They are listed in order of complexity and operation and **I recommend starting testing them from the top and progressing towards the bottom**
 > - All the printing operations should be automatically handled by the slicer **T** commands and automatically pause when an error is encountered. 
 > - The MMU system cannot detect an error past the extruder gears so I recommend monitoring the print and hitting PAUSE to fix the issue if something happens 
+> - :exclamation: Do not execute the **T0, T1, T2** ... macros by hand. Those are only to be sent by the slicer during print. Use `SP_LOAD_LANE` or other variants instead.
+
+
 
 
 <br>
@@ -1039,7 +1042,7 @@ Initializes the MMU, clears the variables, homes and turns off the unit
 
 <br>
 <br>
-f
+
 # Slicer Setup
 
 <br>
