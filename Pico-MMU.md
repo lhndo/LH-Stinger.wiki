@@ -423,7 +423,7 @@ max_extrude_cross_section: 5
 
 
 >[!WARNING]
-> The latest Klipper release refactored **Manual Stepper** and other related modules which introduced new bugs, breaking the expected operation.  
+> The latest **Klipper** releases ((post **Aug 1, 2025**)) refactored **Manual Stepper** and other related modules which introduced new bugs, breaking the expected operation.  
 > To test if you are affected by this issue, please run: `SP_TEST_SYNC` and follow the instructions printed in the console.  
 >  
 >  
