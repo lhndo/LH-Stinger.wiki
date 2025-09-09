@@ -12,12 +12,13 @@
     - [Phaetus Dragon UHF](#phaetus-dragon-uhf)
     - [UHF Aux Fan Aero Diverter](#uhf-aux-fan-aero-diverter)
     - [ADXL](#adxl)
-- [Revision 2 Kit](#revision-2-kit)
-  - [Issues (Rev 2 Kit)](#issues-rev-2-kit)
-- [V1 Kit](#v1-kit)
-  - [BOM Changes (V1 Kit)](#bom-changes-v1-kit)
-  - [Issues (V1 Kit)](#issues-v1-kit)
-  - [Issue 1010:](#issue-1010)
+- [Errata](#errata)
+  - [Rev 2 Kit](#rev-2-kit)
+    - [Issues](#issues)
+  - [Rev 1 Kit](#rev-1-kit)
+    - [BOM Changes](#bom-changes)
+    - [Issues](#issues-1)
+
 
 
 
@@ -278,35 +279,46 @@ More details can be found here: https://github.com/lhndo/LH-Stinger/wiki/Tuning#
 * The serial address from **adxl.cfg** needs to be updated to match your device
 
 <br>
-
-
+<br>
 <br>
 
-# Revision 2 Kit
+<br>
+<br>
+<br>
+
+
+# Errata
+<br>
+
+# Rev 2 Kit
 
 <hr>
 
 
-## Issues (Rev 2 Kit)
+## Issues 
 
 **Possible issues:**
 - Fan A (Aux) pin polarity needs to be reversed (Fan H and P are correct)
 - Z motor cable might need to be re-terminated with a JST XH 4P connector on one side
 
 <br>
-
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 
 
-
-# V1 Kit
-
+# Rev 1 Kit
 <hr>
 
-## BOM Changes (V1 Kit)
 
-The following list keeps track of BOM changes or differences from the main project since the FYSETC V1 Kit release. These differences are being communicated back to FYSETC.  
+## BOM Changes 
+
+The following list keeps track of BOM changes or differences from the main project since the FYSETC Rev1 Kit release. These differences are being communicated back to FYSETC.  
 The Kit includes extra fasteners but you might need to supplement with a few of your own.
 
 
@@ -327,15 +339,19 @@ The Kit includes extra fasteners but you might need to supplement with a few of 
 
 <br>
 
-## Issues (V1 Kit)
 
-:large_orange_diamond: Please go though your FYSETC KIT content and verify the state of the following reported issues:
+
+
+## Issues 
+<br>
+
+:large_orange_diamond: Please go though your FYSETC Rev1 KIT content and verify the state of the reported issues below:
 
 <br>
 
 
 
-## Issue 1001:
+### Issue 1001:
 
 <hr>
 
