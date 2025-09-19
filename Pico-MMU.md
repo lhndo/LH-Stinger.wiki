@@ -1439,6 +1439,15 @@ default_metadata_parser_timeout: 30
 
 <br>
 
+#### Q: Can I use the Orbiter 2 Filament Sensor (Official)?
+> A: The Orbiter 2 Smart Filament Sensor is not suited for mmu usage due to an internal 1s delay
+>  https://github.com/RobertLorincz/Orbiter-2-Smart-Sensor/issues/1
+>
+> There is a beta firmware here: https://github.com/RobertLorincz/Orbiter-2-Smart-Sensor/tree/main/Firmware
+> But requires a UPDI programmer to flash it
+
+<br>
+
 #### Q: Where can I find the STL files?
 > A: 
 > * The STL files are packed in a **.3mf** project file which can be opened in any Slic3r derivative software (Prusa Slicer, SuperSlicer, BambuLab etc.)
