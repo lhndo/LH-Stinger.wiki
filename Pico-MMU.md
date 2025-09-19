@@ -1010,7 +1010,9 @@ Loads the filament from the HUB to the nozzle, chaining LOAD EXTRUDER and LOAD H
 
 `SP_FILAMENT_CHANGE` 
 
-Replicates the entire unloading and loading procedure that is usually encountered during print time. 
+Replicates the entire unloading and loading procedure that is usually encountered during print time.
+- leave UNLOAD_LANE blank to automatically unload last loaded lane
+
 
 >[!WARNING]
 > By default this macro will **PURGE** filament during the unload and load process dictated by variable_print_start_change_purge.  
