@@ -440,7 +440,7 @@ max_extrude_cross_section: 5
 >  
 > If you are impacted by this, then you have two options:
 > 
-> **A:** Try setting **variable_legacy_klipper: 1** in **sp_mmu.cfg**.    
+> **A:** Try setting **variable_legacy_klipper: 1** in **sp_mmu.cfg**. (set by default)    
 > Then in **printer.cfg** under the **[extruder]** section set **min_temp** and **min_extruder_temp** to **0**  
 > More information can be found [here](#extruder-not-moving-in-sync-with-the-pico-mmu-move-happens-after-the-pico-is-done-jamming-the-filament-into-the-extruder-gears)  
 >  
