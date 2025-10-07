@@ -980,9 +980,9 @@ Lets you manually move the filament inside a lane. It is handy for calibrating d
 
 `SP_LOAD_HUB` and `SP_UNLOAD_HUB`  
 - Load or unloads a lane between the Pico MMU unit and the HUB
-  - If no filament is in the hub triggering the sensor when running SP_LOAD_HUB, then the macro can park the filament precisely inside the hub.
+  - If no filament is in the hub triggering the sensor when running SP_LOAD_HUB, then the macro can park the filament precisely inside the hub. Otherwise it will load the set configuration distance.
   - If you want to unload a lane and a filament is present in the hub, then use **SP_UNLOAD_HUB FORCE=1**  
-  - If you want to load the hub for a fixed distance, while skipping the sensor check, you can run **SP_LOAD_HUB NO_SENSOR_CHECK=1**
+  - If you want to load the hub for fixed distance bypassing the sensor check, you can run **SP_LOAD_HUB NO_SENSOR_CHECK=1**
 
 <br>
   
