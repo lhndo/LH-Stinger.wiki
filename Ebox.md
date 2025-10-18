@@ -142,6 +142,7 @@ Screw Socket Head| M3 8mm  |	8
 
 **Sections:**
 
+*Note: The heat inserts are set into the back of the fans depending on your screw size.*
 ![ebox glue](Images/Guide/ebox_A.png)
 
 ![ebox glue](Images/Guide/ebox_B.png)
