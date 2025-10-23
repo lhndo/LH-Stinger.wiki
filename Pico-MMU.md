@@ -835,10 +835,10 @@ Set the following variables:
 
 
 > [!IMPORTANT]
-> * `variable_dist_filament_park` - mm - distance from the extruder gears to the cutting blade
-> * `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting blade (below dist_filament_park) - set it to 5mm if unsure
->   * this value is automatically subtracted during the hotend loading stage
-> * If using parking, you might also want to set `variable_skip_first_park: 1` to avoid one extra unnecessary move
+> * `variable_dist_filament_park` - mm - distance from the extruder gears to the cutting blade  
+> * `variable_tip_length_below_cut` - mm - length of the filament tip left inside the hotend below the cutting blade (below dist_filament_park) - set it to 5mm if unsure  
+>   * this value is automatically subtracted during the hotend loading stage.  
+> * If using parking, you might also want to set `variable_skip_first_park: 1` to avoid one extra unnecessary move  
 >
 > ![](Images/MMU/cut.png)
 
@@ -903,12 +903,12 @@ gcode:
   ```
 
 >[!Note]
-> The cut and clear positions are defined as the toolhead/nozzle coordinates.
-> You can get them from the mainsail/fluidd UI by positioning the toolhead using the dashboard controls.
-> The **cut position** defines the location of the toolhead when the cutting lever is fully engaged.
-> The **clear position** defines the location of the toolhead when the cutting lever is fully released.
-> The macro executes a **Clear** > **Cut** > **Clear** move sequence
-> Since the lever is activated by a single axis move, one of your **variable_cut_position** axis should probably be set at -99
+> The cut and clear positions are defined as the toolhead/nozzle coordinates.  
+> You can get them from the mainsail/fluidd UI by positioning the toolhead using the dashboard controls.  
+> The **cut position** defines the location of the toolhead when the cutting lever is fully engaged.  
+> The **clear position** defines the location of the toolhead when the cutting lever is fully released.  
+> The macro executes a **Clear** > **Cut** > **Clear** move sequence  
+> Since the lever is activated by a single axis move, one of your **variable_cut_position** axis should probably be set at -99  
 
 
 <br>
