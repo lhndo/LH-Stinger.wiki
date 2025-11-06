@@ -650,7 +650,7 @@ max_extrude_cross_section: 5
   </li>
   <li><strong>variable_cooldown_pause: 0 </strong>- seconds<br>
     <em>pause after the first cooldown move</em>
-  <li><strong>variable_cooldown_secondary_moves: 1 </strong>- seconds<br>
+  <li><strong>variable_cooldown_secondary_moves: 1 </strong>- On/off<br>
     <em>enable secondary push retract cooldown moves </em>
   </li>
   <li><strong>variable_dip_melt_gap: 2 </strong>- mm<br>
