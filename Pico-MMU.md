@@ -1478,7 +1478,46 @@ default_metadata_parser_timeout: 30
 > The previous assembly guide can be found here:  [Pico-MMU-Winch](Pico-MMU-Winch)
 
 
+
+
+#### Q: Where can I find 3 Lane variant or the winch drive version?
+> A:
+> The files can be found here: https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Stinger%20Pico%20MMU%20-%20%40LH/Legacy
+> The winch drive was retired to simplify the choice process and get rid of the confusion for new users
+> The previous assembly guide can be found here:  [Pico-MMU-Winch](Pico-MMU-Winch)
+
 <br>
+
+
+#### Q: Any HueForge and Guest Lane Tips ?
+> A:
+> You can take advantage of the **Guest Lane** feature to have an N number of additional filaments fed though the guest lane, and triggered by layer filament changes. You can also use a zero purge setup to avoid any filament waste.
+> Perform the following changes to achieve the this:
+>
+> In **Orca Slicer**, in your printer profile, change the following settings and save it as a **ZeroPurge** variant: 
+>
+>  **Zero Purge :**
+> 1. At the bottom of **Machine start G-code** add the following to disable park purge (in case you use it):
+> `SET_GCODE_VARIABLE MACRO=_SP_VARS VARIABLE=park_purge VALUE=0`
+>
+> 2. In the **Change filament G-code** set: `_SP_SET_PURGE PURGE=0`
+>
+> 3. Disable **Prime Tower**
+>
+> **Guest Lanes :**
+>
+> 4. In the **Filament** section, hit the **+** button to add how many **Guest Lane** filaments you'd like. 
+> With a 4 Lane Pico MMU, materials **5, 6, 7 ...** will trigger **T4, T5, T6 ...** lane change commands which we'll set up as **Guest Lanes** in **sp_mmu.cfg**
+>
+> ![](Images/MMU/hueforge.png)
+>
+> In **sp_mmu.cfg** add additional T macros that all point to LANE 4 (the **Guest Lane**)
+> Make sure you have enough to reflect the slicer setup
+> 
+> ![](Images/MMU/guest.png)
+>
+> Now that everything is set up, switch to the slicer preview mode, right click on the right layer height bar and add filament change commands. When a **Guest Lane** change is triggered you will be prompted to insert the filament into the hub down to the extruder gears and the software will take care of the rest.
+
 
 # License
 
