@@ -1491,7 +1491,10 @@ default_metadata_parser_timeout: 30
 
 #### Q: Any HueForge and Guest Lane Tips ?
 > A:
-> You can take advantage of the **Guest Lane** feature to have an N number of additional filaments fed though the guest lane, and triggered by layer filament changes. You can also use a zero purge setup to avoid any filament waste.
+> 
+> You can take advantage of the **Guest Lane** feature to have an **N number** of additional filaments fed though the **Guest Lane**. 
+> A zero purge setup (recommended by **HueForge**) can also be used to avoid filament waste.
+> 
 > Perform the following changes to achieve the this:
 >
 > In **Orca Slicer**, in your printer profile, change the following settings and save it as a **ZeroPurge** variant: 
@@ -1516,7 +1519,9 @@ default_metadata_parser_timeout: 30
 > 
 > ![](Images/MMU/guest.png)
 >
-> Now that everything is set up, switch to the slicer preview mode, right click on the right layer height bar and add filament change commands. When a **Guest Lane** change is triggered you will be prompted to insert the filament into the hub down to the extruder gears and the software will take care of the rest.
+> Now that everything is set up, switch to the slicer preview mode, right click on the right layer height bar and add filament change commands. 
+> 
+> When a **Guest Lane** change is triggered you will be prompted to insert the filament into the hub down to the extruder gears and the software will take care of the rest. Similar with unloading.
 
 
 # License
