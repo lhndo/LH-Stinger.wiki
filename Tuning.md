@@ -241,9 +241,13 @@ Bed:
 * Load PLA and set the nozzle to a high temperature such as 235C to overcome potential backpressure  issues
 * Have a length of unspooled filament  Mark 120mm of filament from extruder entrance
 * Extrude with the settings below and measure the distance of the filament left between the extruder entrance and the mark.
-* If it's 20mm, your rotation distance is stop on.
+* If it's 20mm, your rotation distance is spot on.
   * If not, use to following formula to adjust the **[extruder]** rotation_distance  
    **RD = (120 - distance_left)/100 * previous_rotation_distance**
+  * Or use this [RD Calculator](https://www.service-uplink.de/esteps_cal/calculator.php)
+
+
+ 
 
 ![](Images/Guide/extrude.png)
 
