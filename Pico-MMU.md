@@ -423,6 +423,8 @@ max_extrude_only_velocity: 130
 max_extrude_only_accel: 3000
 max_extrude_only_distance: 1000.0
 max_extrude_cross_section: 5
+min_temp: 0
+min_extrude_temp: 0 
 ```
 
 >[!CAUTION]
@@ -430,34 +432,19 @@ max_extrude_cross_section: 5
 > For a standalone/non UART extruder driver running in Stealthchop mode (i.e. Creality printers), **max_extrude_only_velocity** would be around 40 to 45 mm/s
 
 <br>
-<br>
 
 
->[!WARNING]
-> The latest **Klipper** releases (post **Aug 1, 2025**) refactored **Manual Stepper** and other related modules which introduced new bugs, breaking the expected operation.
-> To test if you are affected by this issue, please run: `SP_TEST_SYNC` and follow the instructions printed in the console.
->
->
-> If you are impacted by this, then you have two options:
->
-> **A:** Try setting **variable_legacy_klipper: 1** in **sp_mmu.cfg**. (set by default)
-> Then in **printer.cfg** under the **[extruder]** section set **min_temp** and **min_extruder_temp** to **0**
-> More information can be found [here](#extruder-not-moving-in-sync-with-the-pico-mmu-move-happens-after-the-pico-is-done-jamming-the-filament-into-the-extruder-gears)
->
-> **B:** Revert to a known working Klipper version using the commands below:
+3. Depending on your **Klipper version** you will have to choose a **sync_mode** in **sp_mmu.cfg**
 
-<br>
+* sync_mode: 2  - Klipper Latest
+* sync_mode: 1  - Klipper Old 
+* sync_mode: 0  - Klipper v0.12.0 - v0.13.0 or Kalico 
 
-```
-cd ~/klipper
-sudo systemctl stop klipper
-git reset --hard 17ce45d2
-sudo systemctl start klipper
-```
+To determine the correct sync_mode for your Klipper version please refer to the [SP_TEST_SYNC](#tests) macro.
 
+ 
 <br>
 <br>
-
 
 *  For Rat Rig printers running **RatOS** please consult this guide: [**Pico-MMU-RatOS**](Pico-MMU-RatOS)
 
@@ -949,7 +936,15 @@ Tests each lane in succession by moving the filament in an out for a tiny bit. G
 
 `SP_TEST_SYNC`
 Tests if the extruder can move in sync with the Pico MMU stepper motor.
-Please follow the printed instructions in the console.
+Please follow the printed instructions in the console to determine the correct sync_mode.
+
+Run with **SP_TEST_SYNC SYNC_MODE=0** - Test all three sync modes **[0..2]**
+
+sync_mode: 2  - Klipper Latest
+sync_mode: 1  - Klipper Old 
+sync_mode: 0  - Klipper v0.12.0 - v0.13.0 or Kalico 
+
+<br>
 
 `SP_TEST_LOAD_UNLOAD_EXTRUDER`
 Tests both operations in sequence between the HUB and the extruder
@@ -1271,7 +1266,7 @@ Failed to flash
 
 This issues have been reported on printers running certain Klipper version (below **v0.12.00**, or very recent **v0.13.xx**).
 
-To test for this problem you can run: `SP_TEST_SYNC` in the console and follow the instructions printed in the console.
+To determine the correct sync_mode for your klipper version please refer to the [SP_TEST_SYNC](#tests) macro.
 
 <br>
 
