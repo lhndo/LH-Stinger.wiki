@@ -927,14 +927,14 @@ gcode:
 
 ### TESTS
 
-`SP_TEST_SERVO`
+`SP_TEST_SERVO`  
 Allows you to manually move the angle of the cam shaft to find the point where it engages with maximum force for each lane. Keep an eye it transitions smoothly between lanes, doesn't get stuck or makes noises while trying to hold position. This might damage your servo.  
 The angle value needs to be provided: i.e: **SP_TEST_SERVO ANGLE=135**
 
-`SP_TEST_MMU`
+`SP_TEST_MMU`  
 Tests each lane in succession by moving the filament in an out for a tiny bit. Good for testing the mechanical operation of the unit stand alone
 
-`SP_TEST_SYNC`
+`SP_TEST_SYNC`   
 Tests if the extruder can move in sync with the Pico MMU stepper motor.  
 Please follow the printed instructions in the console to determine the correct sync_mode.
 
@@ -946,11 +946,11 @@ sync_mode: 0  - Klipper v0.12.0 - v0.13.0 or Kalico
 
 <br>
 
-`SP_TEST_LOAD_UNLOAD_EXTRUDER`
+`SP_TEST_LOAD_UNLOAD_EXTRUDER`  
 Tests both operations in sequence between the HUB and the extruder
 
-`SP_TEST_MANUAL_TIP_FORMING`
-Helper macro for testing or calibrating the TIP FORMING variables (test later in the process)
+`SP_TEST_MANUAL_TIP_FORMING`  
+Helper macro for testing or calibrating the TIP FORMING variables (test later in the process)  
 Please see the [Tip Forming Calibration](https://github.com/lhndo/LH-Stinger/wiki/Pico-MMU#tip-forming-calibration) section above
 
 
