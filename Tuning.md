@@ -31,9 +31,14 @@
 
 # Post Build Checks
 
+## Troubleshooting
+* Klipper error containing **ShortToSupply** e.g. ("TMC 'stepper_x' reports error: DRV_STATUS: 601f2000 s2vsb=1(ShortToSupply_B!)"
+  * This is caused by a wiring motor phase mismatch. 
+  * On the Ebox side, with the power off, try flipping the middle two pins of the respective motor JST connector.
+
 ## Endstops
-1. Move the axis away from the endstops and have the QuickDraw probe docked on the printer
-2. Navigate to Mainsail>Machine tab and refresh the endstop status. 
+1. Move the axis away from the endstops and have the QuickDraw probe docked on the printer (not attached to the toolhead)
+2. Navigate to **Mainsail**>**Machine** tab and refresh the **Endstops** status (under the Update Manager section).   
    The result should be the following:
 ![](Images/Guide/end1.png)
 3. Attach the QuickDraw probe on the toolhead and refresh the endstop status:

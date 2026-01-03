@@ -859,7 +859,7 @@ Screw Countersunk | M3 22mm | 1
 
 <br>
 
-* At minimum use one 3mm CF spacer + 1mm washer and check for clearance. For extra safety you can use 2x 3mm CF spacers.
+* At minimum use one 3mm CF spacer + 1mm washer and check for clearance. 
 
 ![](Images/Guide/bedclearance.png)  
 
