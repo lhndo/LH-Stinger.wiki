@@ -40,6 +40,7 @@
 1. Move the axis away from the endstops and have the QuickDraw probe docked on the printer (not attached to the toolhead)
 2. Navigate to **Mainsail**>**Machine** tab and refresh the **Endstops** status (under the Update Manager section).   
    The result should be the following:
+   
 ![](Images/Guide/end1.png)
 3. Attach the QuickDraw probe on the toolhead and refresh the endstop status:
 ![](Images/Guide/end2.png)
