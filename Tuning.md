@@ -44,7 +44,7 @@
 ![](Images/Guide/end1.png)  
 3. Attach the QuickDraw probe on the toolhead and refresh the endstop status:  
 ![](Images/Guide/end2.png)  
-4. Move the toolhead and the bed so they would trigger the endstops and check if their status changes to TRIGGERED (you will need to hit the refresh button). 
+4. Move the toolhead and the bed so they would trigger the endstops and check if their status changes to TRIGGERED (you will need to hit the refresh button).  
 5. Finally, perform the same checks by activating the microswitches from the toolhead (QD Probe attached) and from the bottom of the Z rail by hand and check their status.
 
 <br>
