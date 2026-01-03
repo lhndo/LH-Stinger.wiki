@@ -928,21 +928,21 @@ gcode:
 ### TESTS
 
 `SP_TEST_SERVO`
-Allows you to manually move the angle of the cam shaft to find the point where it engages with maximum force for each lane. Keep an eye it transitions smoothly between lanes, doesn't get stuck or makes noises while trying to hold position. This might damage your servo.
+Allows you to manually move the angle of the cam shaft to find the point where it engages with maximum force for each lane. Keep an eye it transitions smoothly between lanes, doesn't get stuck or makes noises while trying to hold position. This might damage your servo.  
 The angle value needs to be provided: i.e: **SP_TEST_SERVO ANGLE=135**
 
 `SP_TEST_MMU`
 Tests each lane in succession by moving the filament in an out for a tiny bit. Good for testing the mechanical operation of the unit stand alone
 
 `SP_TEST_SYNC`
-Tests if the extruder can move in sync with the Pico MMU stepper motor.
+Tests if the extruder can move in sync with the Pico MMU stepper motor.  
 Please follow the printed instructions in the console to determine the correct sync_mode.
 
-Run with **SP_TEST_SYNC SYNC_MODE=0** - Test all three sync modes **[0..2]**
+Run with **SP_TEST_SYNC SYNC_MODE=0** - Test all three sync modes **[0..2]**  
 
-sync_mode: 2  - Klipper Latest
-sync_mode: 1  - Klipper Old 
-sync_mode: 0  - Klipper v0.12.0 - v0.13.0 or Kalico 
+sync_mode: 2  - Klipper Latest  
+sync_mode: 1  - Klipper Old   
+sync_mode: 0  - Klipper v0.12.0 - v0.13.0 or Kalico   
 
 <br>
 
