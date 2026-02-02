@@ -38,6 +38,12 @@ Screw Button Head| M3 8mm | 2
 
 ## Y Belt Routing
 
+
+>[!TIP]
+>
+>* If you haven't attached the bed carriage yet to the Y axis yet, then it's easier to route the belt thought the extrusion first, and to attach the rear belt clamp (img. 1) **before** mounting the carriage onto the rail cart mounts.
+
+
 1. Attach the Y belt and rear clamp to the carriage with two M3 8mm Button Head screws.
 
 ![](Images/Guide/yclamp.png)
