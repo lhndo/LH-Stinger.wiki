@@ -89,10 +89,11 @@ Screw Grub M3 6mm (optional)  | 2
 *The belt width used is non-standard ~4mm, which can be easily cut with scissors from a 6mm one
 ** Alternatively, you can use round shafts with the following [MOD](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/PICO%20MMU%20MODS/Cam%20Shafts%20-%20Round%20ID%20-%20%40LH)
 
+  
+Note: Some of the provided links above are affiliate links to this project.  
 <br>
 
-
-**Note:**
+**Requirements:**
  * You will need a free stepper driver on your mainboard, or an [ERCF EASY BRD](https://s.click.aliexpress.com/e/_DB2wsgZ) or [EBB 42](https://s.click.aliexpress.com/e/_DlhszCV) board (connected though USB, Max31865 not required)
   *Any board that can be flashed with klipper should also work, such as a spare Ender 3 board.*
 
