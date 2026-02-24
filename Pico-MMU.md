@@ -156,7 +156,8 @@ Filament: PLA, PETG, etc.
 * [Universal Floating Hub version with ECAS connector for other printers](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH)
 
 
-*Please ask in the community if there's an existing hub solution for your extruder of choice.*
+*Please ask in the community if there's an existing hub solution for your extruder of choice.*  
+Note: The two parts hub variants (red cap) are the latest released and highly recommended. 
 
 ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH/Assets/5.png)
 
