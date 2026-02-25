@@ -157,7 +157,7 @@ Filament: PLA, PETG, etc.
 
 
 *Please ask in the community if there's an existing hub solution for your extruder of choice.*  
-Note: The two parts hub variants (red cap) are the latest released and highly recommended. 
+Note: It is recommended to use the two parts hub variants (red cap) which are the latest ones released and feature a couple of improvements. 
 
 ![](https://github.com/lhndo/LH-Stinger/raw/main/User_Mods/MMU/Filament%20Hub%20-%20%40LH/Assets/5.png)
 
