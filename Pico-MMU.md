@@ -818,7 +818,7 @@ Notes:
 
 ## Filament Cutter
 
-**Note: The filament cutter has to be positioned between the hotend and the extruder, and not above the extruder.**
+**Note: The filament cutter has to be positioned between the hotend and the extruder, not above the extruder.**
 
 Set the following variables:
 
