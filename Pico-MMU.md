@@ -1056,8 +1056,7 @@ You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/
 
 <br>
 
->[!WARNING]
-> Do not upgrade to `Orca Slicer 2.3.0`  until the [Purge Tower Bug](https://github.com/SoftFever/OrcaSlicer/issues/8798) is fixed!
+
 
 #### Printer
 
