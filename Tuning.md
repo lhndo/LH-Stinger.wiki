@@ -454,11 +454,17 @@ If the probe reaches one of the holes it might not to trigger and will cause a t
 
 #### Things to know
 
+* Perform the Resonance test procedure only after the printer has been set up for a couple of days, and has been printing well.  
+* The default configuration IS values should perform well out of the box, but you can run this procedure for fine tuning or debugging your build.  
 * The X axis is tested with the ADXL probe mounted on the toolhead while the Y axis uses the provided bed mounts (part of **Other Parts.3mf**).
 * The ADXL **Y axis bed mount** is secured with double sided mounting tape which should be very strong and thin <= 0.1mm. 
   * When testing the Y axis, the ADXL cable should be taped on the bed as  well (using regular tape)
+* This test is very prone to false positives if not performed correctly!  
+  
+<br>
 
 ![](Images/Guide/bed_adxl.png)
+
 
 * When setting up **Resonance Testing**, the primary objective is to gather accurate and repeatable data. One crucial parameter to tune is the **"accel_per_hz"** which determines the intensity of vibrations during testing. This adjustment helps elevate the resonating peak above the noise floor level, revealing the system's true resonating frequency. Typically, stiffer or heavier systems require higher excitation to generate a peak resonant frequency. 
 
