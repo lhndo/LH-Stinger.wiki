@@ -1222,7 +1222,8 @@ Screw Button Head| M3 6mm | 1
 The following steps will ensure that the probe dock is properly set to work with the default parameters set in the configuration (**quickdrawprobe.cfg**)
 
 1. Install the probe dock **97mm** from the Z pillar (1)
-2. Move the bed fully towards the back of the printer
+2. :exclamation: **Move the bed fully towards the back of the printer.**
+    When the toolhead picks up the probe, the nozzle will end up being under the bed level. 
 3. Move the toolhead over the probe location, and lower the X gantry until the point where it touches the Z endswitch (3)
    - :exclamation: **For (Dragon) UHF hotends the adjustable Z endstop needs to be lifted to the high position**.
    - When triggering the endstop, the hotend nozzle has to be below the bed surface otherwise the Z endswitch will be triggered during printing
