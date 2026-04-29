@@ -262,10 +262,11 @@ https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/UHF_AUX_Aero_Di
 
 ### ADXL
 
-The Fysetc Nozzle ADXL is meant to be temporarily nozzle mounted only during the X axis resonance testing procedure.   
+The Fysetc Nozzle ADXL is meant to be temporarily mounted when testing for input shaping resonances.  
 
-When testing the Y axis, it is mounted on the bed with the following mount: [**FYSETC Nozzle ADXL Bed Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Fysetc%20Nozzle%20ADXL%20Bed%20Mount%20-%20%40LH), which is also included in the **Other Parts.3mf** plate.   
+During the X axis testing procedure, it is mounted on the nozzle.   
 
+When testing the Y axis, it is mounted on the bed using the following mount: [**FYSETC Nozzle ADXL Bed Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Fysetc%20Nozzle%20ADXL%20Bed%20Mount%20-%20%40LH), which is also included in the **Other Parts.3mf** plate.   
 The bed mount is then secured with a thin double sided mounting tape thinner than 0.1mm and the adxl PCB is secured with a spare V6 nozzle screwed into the mount.  
 
 More details can be found here: https://github.com/lhndo/LH-Stinger/wiki/Tuning#resonance-testing
