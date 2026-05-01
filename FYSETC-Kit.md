@@ -42,8 +42,7 @@
 - Most wiring issues have been resolved
 
 **Possible issues:**
-- Fan A pin polarity needs to be reversed (Fan H and P are correct)
-- Z motor cable needs to be re-terminated with JST XH
+- Check [Rev 2 Kit Errata](#rev-2-kit)
 
 
 <br>
@@ -299,7 +298,10 @@ More details can be found here: https://github.com/lhndo/LH-Stinger/wiki/Tuning#
 ## Issues 
 
 **Possible issues:**
-- Fan A (Aux) pin polarity needs to be reversed (Fan H and P are correct)
+- On the Ebox side, Fan A (Aux) pin polarity needs to be reversed (Fan H and P are correct)
+
+![](Images/Guide/rev2fana.png)
+
 - Z motor cable might need to be re-terminated with a JST XH 4P connector on one side
 
 <br>
