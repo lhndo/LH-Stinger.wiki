@@ -1051,10 +1051,6 @@ Initializes the MMU, clears the variables, homes and turns off the unit
 
 ## Orca Slicer
 
-The **LH Stinger** profiles have the following settings built-in and a "**LH Stinger- Pico MMU**" printer profile is available for selection in the drop-down.
-You can find the latest profiles here: https://github.com/lhndo/LH-Stinger/tree/main/Config/Orca_Slicer
-
-<br>
 
 
 
