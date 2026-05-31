@@ -930,7 +930,7 @@ gcode:
 ### TESTS
 
 `SP_TEST_SERVO`  
-Allows you to manually move the angle of the cam shaft to find the point where it engages with maximum force for each lane. Keep an eye it transitions smoothly between lanes, doesn't get stuck or makes noises while trying to hold position. This might damage your servo.  
+Allows you to manually move the angle of the cam shaft to find the point where it engages with maximum force for each lane. Keep an eye it transitions smoothly between lanes, doesn't get stuck or makes noises while trying to hold position. This might damage your servo. If so, adjust the pressure screws, lube the idler arms, and inspect the parts.  
 The angle value needs to be provided: i.e: **SP_TEST_SERVO ANGLE=135**
 
 `SP_TEST_MMU`  
