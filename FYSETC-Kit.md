@@ -59,14 +59,13 @@ Select the **FYSETC** labeled plates and omit the parts which these replace.
 
 
 
-If you prefer to download the individual parts, then the following ones are required to match the component configuration of the **FYSETC** kit:
+If you prefer to download the individual parts instead of the 3mf, then the following **additional** parts are required to match the component configuration of the **FYSETC** kit:
 
 * **Toolhead:**       [**Toolhead Dragon UHF + Sherpa Mini**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Toolhead/Toolhead%20Dragon%20UHF%20%2B%20Sherpa%20%20Mini%20-%20%40LH)  
 
-* **Aux Fan:**  [**Flap UHF x2**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Printer/Aux%20Fan/Flap%20UHF%20x2.stl)  
+* **Aux Fan:**  [**Flap UHF x2**](https://github.com/lhndo/LH-Stinger/blob/main/STL/Printer/Aux%20Fan/Flap%20UHF%20SUP%20x2.stl)  
 
 * **Ebox:** [**FYSETC Spider Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Ebox/FYSETC%20Spider%20V3%20Mount%20-%20%40MakerMylo)  
-
 
 
 * **ADXL:**  [**FYSETC Nozzle ADXL Bed Mount**](https://github.com/lhndo/LH-Stinger/tree/main/User_Mods/Other/Fysetc%20Nozzle%20ADXL%20Bed%20Mount%20-%20%40LH)  
