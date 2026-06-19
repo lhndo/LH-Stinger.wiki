@@ -1,5 +1,6 @@
 
 - [Fysetc - LH Stinger Kit -  Rev 2](#fysetc---lh-stinger-kit----rev-2)
+- [Overview](#overview)
 - [Printed Parts](#printed-parts)
 - [Configuration](#configuration)
     - [Firmware](#firmware)
@@ -13,11 +14,12 @@
     - [UHF Aux Fan Aero Diverter](#uhf-aux-fan-aero-diverter)
     - [ADXL](#adxl)
 - [Errata](#errata)
-  - [Rev 2 Kit](#rev-2-kit)
-    - [Issues](#issues)
-  - [Rev 1 Kit](#rev-1-kit)
-    - [BOM Changes](#bom-changes)
-    - [Issues](#issues-1)
+- [Rev 2 Kit](#rev-2-kit)
+  - [Issues](#issues)
+- [Rev 1 Kit](#rev-1-kit)
+  - [BOM Changes](#bom-changes)
+  - [Issues](#issues-1)
+
 
 
 
@@ -46,6 +48,18 @@
 
 
 <br>
+
+
+# Overview
+
+You can check out a great overview video of the unboxing and build process by [@LimboBuilds](https://www.youtube.com/@LimboBuilds)
+
+[![](Images/Guide/yt.png)](https://www.youtube.com/watch?v=kGeDKnkNh3M)
+
+https://www.youtube.com/watch?v=kGeDKnkNh3M
+
+<br>
+
 
 # Printed Parts
 
