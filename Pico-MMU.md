@@ -1052,7 +1052,9 @@ Initializes the MMU, clears the variables, homes and turns off the unit
 ## Orca Slicer
 
 
-
+:children_crossing: ***Note:*** 
+***For the LH Stinger printers please choose the 'LH Stinger MMU' printer profile in Orca Slicer.***    
+ ***The manual settings below are not required.***  
 
 #### Printer
 

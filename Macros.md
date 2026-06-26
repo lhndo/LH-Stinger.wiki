@@ -253,11 +253,20 @@ Scale acceleration value by factor. Default 1.0
 
 # Slicers
 
+### [Orca Slicer 2.4.0](https://github.com/OrcaSlicer/OrcaSlicer/releases) or newer includes the LH Stinger printer and filament profiles.
+
+![Orca Slicer](https://raw.githubusercontent.com/lhndo/LH-Stinger/refs/heads/main/Images/orca.png)
+
+
 ## Print Start G-code
 
 ### Orca Slicer
 
-If not using the provided [**LH Stinger- Orca Profiles**](https://github.com/lhndo/LH-Stinger/tree/main/Config/Orca_Slicer), then set the following G-code in Printer section:  
+
+
+
+***Note: The following settings are included in the provided LH Stinger - Orca Slicer Profiles***  
+
 
 Machine Start G-Code:  
 
@@ -288,6 +297,8 @@ End G-Code:
 <br>
 
 ## Bed Origin
+
+***Note: The following settings are included in the provided LH Stinger - Orca Slicer Profiles***  
 
 The printer supports multiple bed sizes. For ease of use, the bed position is defined in the slicer by changing the Origin Offsets, and **not in Klipper's printer.cfg** by changing position_endstop and position_min for the X/Y axis. 
 
