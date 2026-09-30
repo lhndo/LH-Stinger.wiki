@@ -248,6 +248,18 @@ Restarts Klipper.
 Scale acceleration value by factor. Default 1.0
 
 
+#### REQUEST_FILAMENT_CHANGE
+
+Request a filament change at print start.  
+Run this before starting the print and the printer will automatically unload the filament and pause.  
+After manually loading, press resume to continue with the print.  
+
+
+#### SET_SMOOTH_PLATE
+
+Adds a smooth plate Z offset as defined in the config. This is resets at print end.  
+
+
 <br>
 
 
